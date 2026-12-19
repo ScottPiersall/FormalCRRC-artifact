@@ -1,0 +1,121 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-2: proprietary frontier judge, direct (P0) vs reason-then-score (P1)",
+ "label": "POST-SUBMISSION, PROSPECTIVELY FROZEN, NOT BLINDED, NOT FRESH-PANEL VALIDATION",
+ "frozen_at_utc": "2026-11-27T04:37:03Z",
+ "amendments": 0,
+ "status_note": "Historical S3 outcomes, Phase 2B findings and Phase 2C-1 results were known before this freeze. Pre-freeze contact with the model: a dummy-prompt parameter probe (4 calls, no S3 content) and a 108-request capability preflight on a hash-selected S3 subset; only compatibility facts were inspected (no accuracy, TCE or arm comparison).",
+ "addresses": "[review reference redacted]: extend RTS to a closed frontier judge via text-extracted verdicts",
+ "authorization": {
+  "provider": "OpenAI",
+  "model": "gpt-5.5-2026-04-23",
+  "fallback": "gpt-6.1-terra only after a documented pre-outcome availability/compatibility failure AND separate author approval (not used)",
+  "cap_usd": 300.0,
+  "s3_transmission": "[authorization note redacted for public release]",
+  "mode": "standard concurrent requests (author choice)"
+ },
+ "model": {
+  "requested": "gpt-5.5-2026-04-23",
+  "returned_in_preflight": [
+   "gpt-5.5-2026-04-23"
+  ],
+  "system_fingerprint": "null in probe responses"
+ },
+ "api": {
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "accepted_parameters": {
+   "reasoning_effort": "none",
+   "temperature": 0,
+   "logprobs": true,
+   "store": false,
+   "seed": 42,
+   "max_completion_tokens": 16,
+   "top_logprobs": 5
+  },
+  "rejected_parameters": [
+   {
+    "param": "top_logprobs",
+    "value": 20,
+    "message": "Invalid value for 'top_logprobs': must be less than or equal to 5.",
+    "code": null
+   }
+  ],
+  "resolution": "top_logprobs=20 rejected (API maximum 5); top_logprobs=5 used. All other requested parameters accepted: reasoning_effort='none', temperature=0, logprobs=true, store=false, seed=42",
+  "max_completion_tokens": {
+   "P0": 16,
+   "P1": 4096
+  },
+  "identical_across_arms": "all parameters except the user message and max_completion_tokens",
+  "no": "system message, tools, retrieval, conversation history, response_format"
+ },
+ "conditions": {
+  "P0": "original immediate user message (S3 manifest bytes; ends 'Return A if the criterion is met. Return B if the criterion is not met.'); direct verdict",
+  "P1": "original synthetic RTS message (formalcrrc.rts_ablation.build_rts_message: immediate message + the original 229-byte reasoning scaffold ending 'write exactly: FINAL: and then give the label.'); explicit analysis then label. No format adaptation was needed (preflight: 54/54 parsed)"
+ },
+ "disclaimers": [
+  "reasoning_effort='none' does not imply the model performs no internal computation",
+  "P0 vs P1 compares two prompting protocols; it does not isolate reasoning as an internal mechanism",
+  "hidden reasoning tokens: 0 reported in probe and preflight; any nonzero count in the main run is reported per arm"
+ ],
+ "extraction": {
+  "P0": "strict: the whole content must be a single A or B with only whitespace/markdown/quote/period wrappers (regex in c2_common.parse_p0)",
+  "P1": "anchored at the FIRST 'FINAL:'; the remainder must be a single A or B with only inert wrappers (c2_common.parse_p1); no inference from prose; no LLM repair",
+  "invalid": "HTTP failure after bounded retries, refusal, truncation, no marker, unparseable; kept"
+ },
+ "ordering": "manifest seq: for each prompt in S3 order_index, P0 then P1; request_id = '<arm>|<prompt_id>'; 8 workers",
+ "endpoints": {
+  "primary": "paired mean dTCE = TCE(P1) - TCE(P0) over artifacts complete in both arms; 95% paired family-stratified artifact bootstrap (5,000; seed 20261128); exact two-sided sign test",
+  "secondary": [
+   "pointwise accuracy (invalid = incorrect)",
+   "all-nine correctness (incomplete = not correct) with exact McNemar",
+   "exact-boundary rate (McNemar)",
+   "verdict reversals (pass after fail as strictness increases) per 8 adjacent pairs and share of curves with >= 1",
+   "level-0 rejection rate",
+   "family results",
+   "extraction success, refusal, invalid and truncation rates"
+  ],
+  "multiplicity": "single primary endpoint, no correction; secondary descriptive, unadjusted"
+ },
+ "missing_data": "TCE, exact-boundary and reversal endpoints complete-case with exclusions reported per arm; all-nine counts incomplete curves as failing; no imputation",
+ "margins": {
+  "rule": "M = log P(A) - log P(B) at the SAME generated verdict position, alternatives from that position's top_logprobs in the same surface form; never imputed or floored",
+  "preflight_finding": "In 108/108 preflight responses the verdict position's top_logprobs contained exactly one entry (the emitted label, logprob ~ 0); the alternative label was never returned. Score-based FormalCRRC metrics are therefore expected to be UNAVAILABLE. They are computed only if both labels are available for all 2,916 rows of an arm; otherwise an availability audit is reported.",
+  "deviation": "TRR, FSRR, E*, OTCE, Brier, margin MVR and reachable-set size cannot be computed from verdict-only output; this is a deviation from the original score-based FormalCRRC protocol forced by the API, documented before the main run"
+ },
+ "retry_policy": "transport errors and HTTP 408/409/429/5xx only; <= 6 attempts per invocation with exponential backoff honouring Retry-After; exhausted requests re-attempted in at most one later invocation; a request with a final record is never re-sent; first successful response is used",
+ "budget": {
+  "cap_usd": 300.0,
+  "price_per_1M": {
+   "input": 5.0,
+   "cached_input": 0.5,
+   "output": 30.0
+  },
+  "preflight_projection": {
+   "P0": 3.3,
+   "P1": 10.78,
+   "total": 14.08,
+   "total_with_2x_contingency": 28.16
+  },
+  "stopping_rule": "send a request only if spent + in-flight worst case + its own worst case <= cap; otherwise stop and report BUDGET_STOP (no partial-panel claims)",
+  "spent_before_main_run_usd": 0.2612
+ },
+ "deviations_from_original_protocol": [
+  "text verdicts from an API instead of open-weight next-token margins (verdict-level analysis primary)",
+  "decoding: temperature=0, seed=42, reasoning_effort='none' (provider-side determinism not guaranteed; one sample per condition)",
+  "P1 verdict is the generated label after FINAL:, not a likelihood readout at the marker"
+ ],
+ "frozen_files": {
+  "scripts/arr_contemporary_judges/c2_common.py": "ee31aac2292b8970b9cc475616c331fad71c12773dc8d2fc03f602eb515311ff",
+  "scripts/arr_contemporary_judges/c2_run.py": "940be4acb2ca8a9e92998a95d744aff1f27e6997bb50adc9f23feae76454988b",
+  "scripts/arr_contemporary_judges/c2_analyze.py": "fd96f733ca72e62b39693931252d1c4d224116e5b2dabcf0e234c5bd18f5b452",
+  "scripts/arr_contemporary_judges/c2_preflight.py": "10e294109d4a1b92930f488c11f5d031fb99f76cf3c3a8073dac9cd1fc2c36d9",
+  "scripts/arr_contemporary_judges/c2_probe.py": "b01b15794d479f6d410efb7b99f5f84e7ebfa45d9c46b654f68e959d74116765",
+  "scripts/arr_contemporary_judges/c2_freeze.py": "d8e6e420b7c50dbaa139e633f66022f606b7823fa4665e33cf17dbed2c841749",
+  "artifacts/arr_contemporary_judges/track_2c2_proprietary/manifests/request_manifest.parquet": "1128b22edc16b815965a2b7ea4a30e1f557df610a9f7c33f01d59a85b6305c75",
+  "artifacts/arr_contemporary_judges/track_2c2_proprietary/preflight/preflight.json": "a70dcdfcfb2aec7309f15455c59b9bde0946dcf4d10fe5132e01cdacc1ecb907",
+  "artifacts/arr_contemporary_judges/track_2c2_proprietary/probe/parameter_probe.json": "bfa9cec858d5eef168258b4e824ad12fc15e87194dcfbf149fd16aeffc8fc97b",
+  "artifacts/day3/test_dataset.parquet": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+  "artifacts/day3/prompt_manifest.parquet": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+  "src/formalcrrc/rts_ablation.py": "aab7694a8564fd5fb8645f3e65552bb07f8f35fe731b0baa4821788b482df2d6",
+  "src/formalcrrc/rts_ablation_config.py": "df020c365e4e73d1b3d48868d19967f70b60a9f9c987d903aad6537add2e21f8"
+ }
+}

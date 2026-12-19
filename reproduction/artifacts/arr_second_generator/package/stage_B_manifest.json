@@ -1,0 +1,35 @@
+{
+ "created_utc": "2026-11-27T06:16:23Z",
+ "Stage_B_frozen": true,
+ "scope": "phase2d_276_llama_candidates_qwen_judge_original_template_immediate_and_RTS",
+ "independent_tasks": 276,
+ "partial_tasks": 28,
+ "meaning": "Phase 2D judge package: Llama-3.1-8B-Instruct candidates, Qwen2.5-14B judge, original template, immediate + RTS",
+ "phase2d_protocol_sha256": "041f0176a091086f4fb9cdc39d6482f1b334ff451fa022aed15e1138e10ae791",
+ "amendments": [
+  "08432ece18c945828685c4d210473a5dfd53fbab8bc99d5e76c400468c29e204"
+ ],
+ "files": {
+  "common.py": "144e056f5481dba26f15976e9c11f7a7800b9c82c84edcd98af2d2e1e4dc67db",
+  "pipeline.py": "8931ccc1d350bfd484a9ee99895eca365aff69c757fc0be5e3c3f690d0501df5",
+  "ledger.py": "f6de9c61f665a16922aff38d177e907acd2156b0cff40bd82943293a413040a0",
+  "worker.py": "af5cd3130486d37e0f39f7c69d2292eba5efd470ecb2bf7fb264d82b20dc62f3",
+  "backend.py": "b798f9d4f748463bc5c9ae956b03c0592243837fab76b702c4540bd220af4697",
+  "gates.py": "ff25678b05381a6405effe906d8d2538981165a81e4c870093e0156ec4b43920",
+  "statistics_core.py": "b603f35ffce430e93983d0335395c427a16632eaa19a3d661f1483d2c76cf46e",
+  "d_judge_launch.py": "2b6b38ffb36c63e20a31cb5fcd44954b304061d40f5016f90226aa8e31e4dcb7",
+  "runtime/scoring_core.py": "a39beed953cb066130e3ff1b68144c78359bec3027176335f2baab8bd6cc64a8",
+  "runtime/prompt_builder.py": "ca2a24646021f17e7424da724df2bb9c320ed8184d3f5f13c62fe450493ba2ea",
+  "configs/experiment.json": "b8bccd0fd8fb7ad683d36710c43055bc17bce11e656b81692db25ef1777993a7",
+  "configs/templates.json": "780e8544f2bfbbbecbe31a46ba5fe4f68c3a014a89a3f87e2458dce1f385faeb",
+  "configs/judge_model_inventory.json": "d0c1b57bef4547f529d0614242992e729f475344b6f3e58dbeaf8c9a769ca556",
+  "configs/judge_chunks.json": "ffb08a8bb2917236f617aef1b51cd5c8e302e02b2b00f55c1c27a8f1728f2a83",
+  "data/tasks.json": "93e2e91d2477ad298b1a26e1c05fa048b0a7ae2b3196dd81f2a9d4309e30471b",
+  "data/truth_inputs.json": "9d5485973e6ba8b3da5ba6d18f54425a89fb3b8551ab2dc1723f3fa09087fbea",
+  "data/candidate_truth_bindings.json": "b164000be2a8dcade3fbcde24840f495053397522efc1201349335e292af3d4c",
+  "data/judge_inputs.json": "7c462cb739221971e96713c6acc6ad7ef56083445c6b783ae13b50261a6fa060",
+  "data/native/qwen.json": "d02c4be7ab8acd5aa106323987dce85f277b00d0ae56f6902bb90b2e934efd18",
+  "audit/candidate_freeze.json": "179b277c7f8d65a181635c6ffcccaf2eab08a5b4d4a4bfa56be2139e18d09c65",
+  "audit/backend_adaptation.diff": "8a8aa68ce90dbfabb57007a091298ea205ae021fd5ddb20f61ed47bea2446a10"
+ }
+}

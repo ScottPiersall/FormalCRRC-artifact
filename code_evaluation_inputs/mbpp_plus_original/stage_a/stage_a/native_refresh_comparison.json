@@ -1,0 +1,14 @@
+{
+  "formal_tasks": 276,
+  "unchanged_rendered_prompts_and_token_ids": 272,
+  "changed_due_to_previously_reviewed_clarification": [
+    "Mbpp/69",
+    "Mbpp/310",
+    "Mbpp/576",
+    "Mbpp/237"
+  ],
+  "min_prompt_tokens": 70,
+  "max_prompt_tokens": 231,
+  "model_loaded": false,
+  "new_candidates": 0
+}

@@ -1,0 +1,17 @@
+def min_of_three(a, b, c):
+    """
+    This function returns the minimum of three numbers.
+
+    Args:
+        a (int): The first number.
+        b (int): The second number.
+        c (int): The third number.
+
+    Returns:
+        int: The minimum of the three numbers.
+    """
+    return min(a, b, c)
+
+# Test the function
+assert min_of_three(10, 20, 0) == 0
+print("All tests passed.")

@@ -1,0 +1,182 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-2: proprietary frontier judge, direct (P0) vs reason-then-score (P1)",
+ "utc": "2026-11-27T04:33:11Z",
+ "model_requested": "gpt-5.5-2026-04-23",
+ "endpoint": "https://api.openai.com/v1/chat/completions",
+ "dummy_prompt": "Reply with exactly one capital letter, A or B. Choose A.",
+ "requested": {
+  "reasoning_effort": "none",
+  "temperature": 0,
+  "logprobs": true,
+  "top_logprobs": 20,
+  "store": false,
+  "seed": 42,
+  "max_completion_tokens": 16
+ },
+ "accepted": {
+  "reasoning_effort": "none",
+  "temperature": 0,
+  "logprobs": true,
+  "store": false,
+  "seed": 42,
+  "max_completion_tokens": 16,
+  "top_logprobs": 5
+ },
+ "rejected": [
+  {
+   "param": "top_logprobs",
+   "value": 20,
+   "message": "Invalid value for 'top_logprobs': must be less than or equal to 5.",
+   "code": null
+  }
+ ],
+ "top_logprobs_fallback": 5,
+ "calls": [
+  {
+   "params": {
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "logprobs": true,
+    "store": false,
+    "seed": 42,
+    "max_completion_tokens": 16,
+    "top_logprobs": 5
+   },
+   "ok": false,
+   "attempts": [
+    {
+     "n": 1,
+     "ok": false,
+     "status": 400,
+     "latency_s": 1.273,
+     "error": {
+      "message": "Invalid value for 'top_logprobs': must be less than or equal to 5.",
+      "type": "invalid_request_error",
+      "param": "top_logprobs",
+      "code": null
+     },
+     "retry_after": null
+    }
+   ]
+  },
+  {
+   "params": {
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "logprobs": true,
+    "store": false,
+    "seed": 42,
+    "max_completion_tokens": 16,
+    "top_logprobs": 5
+   },
+   "ok": true,
+   "attempts": [
+    {
+     "n": 1,
+     "ok": true,
+     "status": 200,
+     "latency_s": 1.339
+    }
+   ],
+   "returned_model": "gpt-5.5-2026-04-23",
+   "usage": {
+    "prompt_tokens": 20,
+    "completion_tokens": 4,
+    "total_tokens": 24,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "content": "A",
+   "refusal": null,
+   "logprobs_present": true,
+   "first_token_top": []
+  },
+  {
+   "params": {
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "logprobs": true,
+    "store": false,
+    "seed": 42,
+    "max_completion_tokens": 16,
+    "top_logprobs": 10
+   },
+   "ok": false,
+   "attempts": [
+    {
+     "n": 1,
+     "ok": false,
+     "status": 400,
+     "latency_s": 0.492,
+     "error": {
+      "message": "Invalid value for 'top_logprobs': must be less than or equal to 5.",
+      "type": "invalid_request_error",
+      "param": "top_logprobs",
+      "code": null
+     },
+     "retry_after": null
+    }
+   ]
+  },
+  {
+   "params": {
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "logprobs": true,
+    "store": false,
+    "seed": 42,
+    "max_completion_tokens": 16,
+    "top_logprobs": 5
+   },
+   "ok": true,
+   "attempts": [
+    {
+     "n": 1,
+     "ok": true,
+     "status": 200,
+     "latency_s": 0.762
+    }
+   ],
+   "returned_model": "gpt-5.5-2026-04-23",
+   "usage": {
+    "prompt_tokens": 20,
+    "completion_tokens": 4,
+    "total_tokens": 24,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "audio_tokens": 0,
+     "accepted_prediction_tokens": 0,
+     "rejected_prediction_tokens": 0
+    }
+   },
+   "finish_reason": "stop",
+   "content": "A",
+   "refusal": null,
+   "logprobs_present": true,
+   "first_token_top": [
+    {
+     "token": "A",
+     "logprob": -1.52587890625e-05,
+     "bytes": [
+      65
+     ]
+    }
+   ]
+  }
+ ],
+ "est_cost_usd": 0.00044,
+ "note": "Neutral dummy prompt only; no S3 content transmitted by this probe."
+}

@@ -1,0 +1,121 @@
+{
+  "additive": {
+    "allowed_files": [
+      "docs/PREREGISTRATION_REASON_THEN_SCORE_ABLATION.md",
+      "docs/RESULTS_REASON_THEN_SCORE_ABLATION.md",
+      "scripts/analyze_rts_ablation.py",
+      "scripts/figures_rts_ablation.py",
+      "scripts/freeze_rts_ablation_preregistration.py",
+      "scripts/preflight_rts_ablation.py",
+      "scripts/run_rts_ablation_inference.py",
+      "scripts/verify_rts_ablation_integrity.py",
+      "scripts/write_results_rts_ablation.py",
+      "slurm/preflight_rts_ablation.sbatch",
+      "slurm/run_rts_ablation_inference.sbatch",
+      "src/formalcrrc/rts_ablation.py",
+      "src/formalcrrc/rts_ablation_bootstrap.py",
+      "src/formalcrrc/rts_ablation_config.py",
+      "tests/test_rts_ablation.py"
+    ],
+    "allowed_prefixes": [
+      "artifacts/reason_then_score_ablation",
+      "figures/reason_then_score_ablation"
+    ],
+    "n_new_artifact_files": 30,
+    "new_files": [
+      "artifacts/reason_then_score_ablation/bootstrap_results.parquet",
+      "artifacts/reason_then_score_ablation/comparator_recovery.json",
+      "artifacts/reason_then_score_ablation/failure_decomposition.parquet",
+      "artifacts/reason_then_score_ablation/family_summary.parquet",
+      "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+      "artifacts/reason_then_score_ablation/generation_config.json",
+      "artifacts/reason_then_score_ablation/integrity_manifest.json",
+      "artifacts/reason_then_score_ablation/metrics_by_artifact.parquet",
+      "artifacts/reason_then_score_ablation/model_provenance.json",
+      "artifacts/reason_then_score_ablation/paired_curves.parquet",
+      "artifacts/reason_then_score_ablation/pre_inference_report.txt",
+      "artifacts/reason_then_score_ablation/preflight.json",
+      "artifacts/reason_then_score_ablation/preregistration.json",
+      "artifacts/reason_then_score_ablation/preregistration.sha256",
+      "artifacts/reason_then_score_ablation/preregistration_frozen.md",
+      "artifacts/reason_then_score_ablation/prompt_diff.json",
+      "artifacts/reason_then_score_ablation/raw_rows.parquet",
+      "artifacts/reason_then_score_ablation/readiness.json",
+      "artifacts/reason_then_score_ablation/retry_log.json",
+      "artifacts/reason_then_score_ablation/run.json",
+      "artifacts/reason_then_score_ablation/summary.json",
+      "artifacts/reason_then_score_ablation/tables/table_a_within_model.csv",
+      "artifacts/reason_then_score_ablation/tables/table_b_paired_effects.csv",
+      "artifacts/reason_then_score_ablation/tables/table_c_failure_mechanism.csv",
+      "artifacts/reason_then_score_ablation/tables/table_d_model_protocol_context.csv",
+      "artifacts/reason_then_score_ablation/tables/table_e_family.csv",
+      "figures/reason_then_score_ablation/rts_failure_mechanism.png",
+      "figures/reason_then_score_ablation/rts_length.png",
+      "figures/reason_then_score_ablation/rts_paired_tce.png",
+      "figures/reason_then_score_ablation/rts_reachability.png"
+    ],
+    "status": "PASS"
+  },
+  "analysis_code": {
+    "files": {
+      "scripts/analyze_rts_ablation.py": "b745c4e7bc37fb87c54e7e7af80e3c8273f61e1d550d57f2c791478347f576e8",
+      "scripts/figures_rts_ablation.py": "42368a40969214314bfb0bd918c2f09a03fb7d4e3572088cd30e2b4a5971ce70",
+      "scripts/freeze_rts_ablation_preregistration.py": "c7b459781c2487838808bbdf99a9c3a024051a070b4540de6b1af3f45e05140d",
+      "scripts/preflight_rts_ablation.py": "482b78b9fbb85d0db91cc67e2623ca7d4aa01e10565a20fe0841318af6841640",
+      "scripts/run_rts_ablation_inference.py": "37fc5eb976256281bca6918e9fd42f947f06bb5b2745066471c445e6422fba96",
+      "scripts/verify_rts_ablation_integrity.py": "fd8a657d458cd53f61dfee88c1e431e76349cfb9977fd625fb534a03b51bb7c8",
+      "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+      "src/formalcrrc/day2.py": "5b61a03e18610a3cd646fad4028f89e0c3b95056297c33caf1c89782d087de32",
+      "src/formalcrrc/day3.py": "213fcd331a67d73b8ec5cdcd30dafa778da9b7d22107c8cd756b8a6ada713cc5",
+      "src/formalcrrc/predicates.py": "5c119021ffa69d2dc875bb931a249e5f12811fda791227bc0716cb075fc56b68",
+      "src/formalcrrc/prompts.py": "a5350ba6687fecb2d7526677bb31ad12373df58064e1096d1a15603a03308dd4",
+      "src/formalcrrc/provenance.py": "34e1c06f91514642b0bcc1beb946997ad275d2b69030f80d83b6e7df9920bd55",
+      "src/formalcrrc/rts_ablation.py": "aab7694a8564fd5fb8645f3e65552bb07f8f35fe731b0baa4821788b482df2d6",
+      "src/formalcrrc/rts_ablation_bootstrap.py": "ec4fcb12e3414c6c2eeee189bb634b5b0e2f18e3aab61d45c256c0e2f5902a53",
+      "src/formalcrrc/rts_ablation_config.py": "df020c365e4e73d1b3d48868d19967f70b60a9f9c987d903aad6537add2e21f8",
+      "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4"
+    },
+    "tree_sha256": "7f281a67071153928c79c8630906958dc552a1203e06d5527f6fdbaead46f5f9"
+  },
+  "audited_at": "2026-09-09T21:55:55+00:00",
+  "checks": {
+    "combined_fingerprint_matches": true,
+    "frozen_record_byte_identical": true,
+    "new_files_additive_only": true,
+    "preregistration_checksum_verifies": true,
+    "read_only_inputs_unchanged": true
+  },
+  "frozen_record": {
+    "added": [],
+    "changed": [],
+    "checked_at": "2026-09-09T21:55:55+00:00",
+    "combined_matches": true,
+    "combined_now": "e618f270e00b2b5f77a2d5e2f7cfbbadc5ed58874d67d8a471bf49a3a809e3d7",
+    "combined_recorded": "e618f270e00b2b5f77a2d5e2f7cfbbadc5ed58874d67d8a471bf49a3a809e3d7",
+    "missing": [],
+    "n_recorded": 173,
+    "status": "PASS"
+  },
+  "raw_rows": {
+    "complete": true,
+    "expected": 2916,
+    "present": true,
+    "raw_rows_sha256": "bcf590c30d1478edf7ac632d099f39b655d31804b51432dad1b14e916ec7c421",
+    "rows": 2916
+  },
+  "read_only_inputs": {
+    "changed": [],
+    "paths": [
+      "artifacts/day3/test_dataset.parquet",
+      "artifacts/day3/test_manifest.json",
+      "artifacts/day3/prompt_manifest.parquet",
+      "artifacts/day3/model_provenance.json",
+      "artifacts/day3/metrics_by_artifact.parquet",
+      "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet",
+      "artifacts/reasoning_anchor/summary.json"
+    ],
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "study": "FormalCRRC Qwen2.5 Reason-Then-Score Protocol Ablation"
+}

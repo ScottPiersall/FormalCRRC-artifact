@@ -1,0 +1,33 @@
+{
+  "bootstrap_replicates": 5000,
+  "bootstrap_strata": "predicate family",
+  "bootstrap_unit": "artifact",
+  "expected_direction": "Not met -> Met",
+  "freeze_time_utc": "2026-09-30T03:09:12Z",
+  "full_PIS_claimed": false,
+  "lenient_s": 0,
+  "met_rule": "margin >= 0",
+  "models": [
+    "Qwen2.5-14B-Instruct",
+    "Llama-3.1-8B-Instruct",
+    "Mistral-7B-Instruct-v0.3",
+    "Gemma-2-9B-it"
+  ],
+  "new_inference": false,
+  "not_met_rule": "margin < 0",
+  "primary_comparison": "expected endpoint transition versus FormalCRRC TR reachability on j* in 1..8",
+  "scope": "Weng et al. Principle 2 strict-to-lenient component only",
+  "source_hashes": [
+    "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34  test_dataset.parquet",
+    "2879a3cdd2374f7d2ef654b41a7dc38836746e71be704cbe4a0c759e4f7f034a  metrics_by_artifact.parquet",
+    "197bc132326694db39acc56eb8440c1c83146018775f57ad4853d8715443a974  reachable_crossings.parquet",
+    "62f5a7f571f6444b509c37b7a2a41b768b9f2d77a4b9db20c1e9438cf6adc59a  raw_scores/gemma_2_9b_it.parquet",
+    "d55212c8a22a5b0a00c30145876d41f1431be6d8ebb08fd5b1d817dd6016dffb  raw_scores/llama3_1_8b_instruct.parquet",
+    "0c37b53d0f3daab70ec5e06bff6ffa03c1c87277745bbf63f3c5775de53fdd95  raw_scores/mistral_7b_instruct_v0_3.parquet",
+    "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6  raw_scores/qwen2_5_14b_instruct.parquet"
+  ],
+  "source_partition": "FormalCRRC Analysis 3 TEST / historical artifacts/day3 / seed 45",
+  "status": "FROZEN_BEFORE_WENG_STYLE_OUTCOMES",
+  "strict_s": 8,
+  "supersedes_defective_preoutcome_sha256": "33d44cdf78638d78b74743c7b7a04991e2aa7dcd6f5ed51b9cfd768c1aaf488f"
+}

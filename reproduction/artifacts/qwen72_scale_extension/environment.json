@@ -1,0 +1,56 @@
+{
+  "accelerate_path": "/home/<USER>/FormalCRRC/pydeps/qwen72/accelerate",
+  "captured_at": "2026-10-15T08:10:23+00:00",
+  "cuda_runtime": "13.0",
+  "gpu": {
+    "available": true,
+    "cudnn_version": 92000,
+    "device_count": 2,
+    "devices": [
+      {
+        "capability": "9.0",
+        "index": 0,
+        "name": "NVIDIA H100 PCIe",
+        "total_memory_bytes": 85017493504
+      },
+      {
+        "capability": "9.0",
+        "index": 1,
+        "name": "NVIDIA H100 PCIe",
+        "total_memory_bytes": 85017493504
+      }
+    ],
+    "torch_cuda_version": "13.0",
+    "torch_version": "2.13.0+cu130"
+  },
+  "hostname": "<COMPUTE_NODE>",
+  "load_seconds_72b": [
+    191.7,
+    172.8
+  ],
+  "machine": "x86_64",
+  "packages": {
+    "accelerate": "1.15.0",
+    "matplotlib": "3.11.1",
+    "numpy": "2.3.5",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1",
+    "scipy": "1.17.1",
+    "tokenizers": "0.23.2",
+    "torch": "2.13.0",
+    "transformers": "5.16.1"
+  },
+  "peak_gpu_memory_gib_72b": {
+    "cuda:0": 66.133,
+    "cuda:1": 69.404
+  },
+  "platform": "Linux-4.18.0-553.123.1.el8_10.0.1.x86_64-x86_64-with-glibc2.28",
+  "python_implementation": "CPython",
+  "python_version": "3.11.16",
+  "slurm": {
+    "gpus": "0,1",
+    "job_id": "921938",
+    "node": "<COMPUTE_NODE>",
+    "partition": "normal"
+  }
+}

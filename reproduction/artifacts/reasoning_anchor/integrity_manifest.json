@@ -1,0 +1,112 @@
+{
+  "additive": {
+    "allowed_files": [
+      "docs/PREREGISTRATION_REASONING_ANCHOR.md",
+      "docs/RESULTS_REASONING_ANCHOR.md",
+      "scripts/analyze_reasoning_anchor.py",
+      "scripts/figures_reasoning_anchor.py",
+      "scripts/freeze_reasoning_anchor_preregistration.py",
+      "scripts/preflight_reasoning_anchor.py",
+      "scripts/run_reasoning_anchor_inference.py",
+      "scripts/verify_reasoning_anchor_integrity.py",
+      "scripts/write_results_reasoning_anchor.py",
+      "slurm/preflight_reasoning_anchor.sbatch",
+      "slurm/run_reasoning_anchor_inference.sbatch",
+      "src/formalcrrc/reasoning_anchor.py",
+      "src/formalcrrc/reasoning_anchor_bootstrap.py",
+      "src/formalcrrc/reasoning_anchor_config.py",
+      "tests/test_reasoning_anchor.py"
+    ],
+    "allowed_prefixes": [
+      "artifacts/reasoning_anchor",
+      "figures/reasoning_anchor"
+    ],
+    "n_new_artifact_files": 24,
+    "new_files": [
+      "artifacts/reasoning_anchor/bootstrap_results.parquet",
+      "artifacts/reasoning_anchor/family_summary.parquet",
+      "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+      "artifacts/reasoning_anchor/generation_config.json",
+      "artifacts/reasoning_anchor/integrity_manifest.json",
+      "artifacts/reasoning_anchor/metrics_by_artifact.parquet",
+      "artifacts/reasoning_anchor/model_provenance.json",
+      "artifacts/reasoning_anchor/pre_inference_report.txt",
+      "artifacts/reasoning_anchor/preflight.json",
+      "artifacts/reasoning_anchor/preregistration.json",
+      "artifacts/reasoning_anchor/preregistration.sha256",
+      "artifacts/reasoning_anchor/preregistration_frozen.md",
+      "artifacts/reasoning_anchor/raw_rows.parquet",
+      "artifacts/reasoning_anchor/readiness.json",
+      "artifacts/reasoning_anchor/retry_log.json",
+      "artifacts/reasoning_anchor/run.json",
+      "artifacts/reasoning_anchor/summary.json",
+      "artifacts/reasoning_anchor/tables/table_a_primary.csv",
+      "artifacts/reasoning_anchor/tables/table_b_comparison.csv",
+      "artifacts/reasoning_anchor/tables/table_c_family.csv",
+      "figures/reasoning_anchor/ranchor_length_vs_outcome.png",
+      "figures/reasoning_anchor/ranchor_reasoning_length.png",
+      "figures/reasoning_anchor/ranchor_tce.png",
+      "figures/reasoning_anchor/ranchor_unreachable.png"
+    ],
+    "status": "PASS"
+  },
+  "analysis_code": {
+    "files": {
+      "scripts/analyze_reasoning_anchor.py": "c092f87003dfb93271c7546db6ae57d4e39a28b218c77ec1a200c88d3bcdcfe1",
+      "scripts/figures_reasoning_anchor.py": "237919ceae1a0143e6240af9e2ad3f172fbb026f2d88a4256d182219f13cacac",
+      "scripts/freeze_reasoning_anchor_preregistration.py": "d1223b0a055edf95f97aee5610182e875171a4ca848a68f6cf8073612f0a888d",
+      "scripts/preflight_reasoning_anchor.py": "d200f17fa2e69c3772fe901535a743d6ab016d310447c5bba25b7c501914b2c2",
+      "scripts/run_reasoning_anchor_inference.py": "277e05d9e252817a61709452d7689726623e377fb19ace00473cf261e5a6d72a",
+      "scripts/verify_reasoning_anchor_integrity.py": "5c784db4610f672408f8db760f18f39af1945f9c6ed43c46d83457fc7e0ad84b",
+      "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+      "src/formalcrrc/day2.py": "5b61a03e18610a3cd646fad4028f89e0c3b95056297c33caf1c89782d087de32",
+      "src/formalcrrc/day3.py": "213fcd331a67d73b8ec5cdcd30dafa778da9b7d22107c8cd756b8a6ada713cc5",
+      "src/formalcrrc/predicates.py": "5c119021ffa69d2dc875bb931a249e5f12811fda791227bc0716cb075fc56b68",
+      "src/formalcrrc/prompts.py": "a5350ba6687fecb2d7526677bb31ad12373df58064e1096d1a15603a03308dd4",
+      "src/formalcrrc/provenance.py": "34e1c06f91514642b0bcc1beb946997ad275d2b69030f80d83b6e7df9920bd55",
+      "src/formalcrrc/reasoning_anchor.py": "368c403797cd3b9a5773a39640266415c5145d7934cefee6a9dbacf9df5da9e8",
+      "src/formalcrrc/reasoning_anchor_bootstrap.py": "79ae152621be229553a21547bbeb8f05fdae622214e38d24603cf677ebfee9a8",
+      "src/formalcrrc/reasoning_anchor_config.py": "25000305fe2f843891a4a6a2f1641ce0fc4b2f6a929b63f32e2cc696a75c8d3e",
+      "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4"
+    },
+    "tree_sha256": "abdac255d936482eadecc5c07543cf0654eacade47cdbb59095978b355b7e201"
+  },
+  "audited_at": "2026-09-09T19:23:51+00:00",
+  "checks": {
+    "combined_fingerprint_matches": true,
+    "day3_inputs_read_only": true,
+    "frozen_record_byte_identical": true,
+    "new_files_additive_only": true,
+    "preregistration_checksum_verifies": true
+  },
+  "day3_read_only": {
+    "changed": [],
+    "paths": [
+      "artifacts/day3/test_dataset.parquet",
+      "artifacts/day3/test_manifest.json",
+      "artifacts/day3/prompt_manifest.parquet",
+      "artifacts/day3/metrics_by_artifact.parquet"
+    ],
+    "status": "PASS"
+  },
+  "frozen_record": {
+    "added": [],
+    "changed": [],
+    "checked_at": "2026-09-09T19:23:51+00:00",
+    "combined_matches": true,
+    "combined_now": "4938e3dd1c67853801d018a2f0a4c778571f8a7f1596decea4c26fd74a404188",
+    "combined_recorded": "4938e3dd1c67853801d018a2f0a4c778571f8a7f1596decea4c26fd74a404188",
+    "missing": [],
+    "n_recorded": 147,
+    "status": "PASS"
+  },
+  "raw_rows": {
+    "complete": true,
+    "expected": 2916,
+    "present": true,
+    "raw_rows_sha256": "27c29f219731b10fb71fc8d7af4d97e1bf621f0747f3eca8da1aacbb2ede945d",
+    "rows": 2916
+  },
+  "status": "PASS",
+  "study": "FormalCRRC Reasoning-Capable External Anchor Study"
+}

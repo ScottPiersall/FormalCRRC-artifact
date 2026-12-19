@@ -1,0 +1,1963 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-1: matched open-weight immediate readout",
+ "label": "post-submission, prospectively frozen; not blinded; not fresh-panel validation",
+ "coverage": {
+  "granite_4_2_30b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "3f89174bf856e8e7e236df0eb6d6db5822c56d02279a62bba4aec472ae84d007"
+  },
+  "qwen2_5_14b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6"
+  },
+  "llama3_1_8b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "d55212c8a22a5b0a00c30145876d41f1431be6d8ebb08fd5b1d817dd6016dffb"
+  },
+  "mistral_7b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "0c37b53d0f3daab70ec5e06bff6ffa03c1c87277745bbf63f3c5775de53fdd95"
+  },
+  "gemma2_9b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "62f5a7f571f6444b509c37b7a2a41b768b9f2d77a4b9db20c1e9438cf6adc59a"
+  },
+  "qwen2_5_7b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5"
+  },
+  "qwen2_5_32b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613"
+  },
+  "qwen2_5_72b": {
+   "rows": 2916,
+   "finite": 2916,
+   "sha256": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4"
+  }
+ },
+ "new_judge": {
+  "model_id": "ibm-granite/granite-4.2-30b",
+  "revision": "9e668ce1c538387ef24d3644e9b0606647762636",
+  "summary": {
+   "n_artifacts": 324,
+   "n_nontrivial": 288,
+   "metrics": {
+    "accuracy": 0.7585733882030178,
+    "tce": 2.373456790123457,
+    "trr": 0.5833333333333334,
+    "fsrr": 0.5763888888888888,
+    "oracle_errors": 0.6215277777777778,
+    "mvr_05": 0.06635802469135803,
+    "mvr_0": 0.22800925925925927,
+    "oracle_errors_all": 0.5524691358024691,
+    "otce": 0.6049382716049383,
+    "reachable_count": 5.503086419753086,
+    "exact_boundary_rate": 0.22530864197530864,
+    "brier": 0.19744487195475155
+   },
+   "counts": {
+    "accuracy": [
+     2212,
+     2916
+    ],
+    "tce": [
+     769,
+     324
+    ],
+    "trr": [
+     168,
+     288
+    ],
+    "fsrr": [
+     166,
+     288
+    ],
+    "oracle_errors": [
+     179,
+     288
+    ],
+    "oracle_errors_all": [
+     179,
+     324
+    ],
+    "mvr_05": [
+     172,
+     2592
+    ],
+    "mvr_0": [
+     591,
+     2592
+    ]
+   }
+  },
+  "raw_counts": {
+   "tr_reachable": 168,
+   "tr_unreachable": 120,
+   "fs_recoverable": 166,
+   "fs_nonrecoverable": 122,
+   "n_nontrivial": 288,
+   "oracle_errors_total_nontrivial": 179,
+   "oracle_errors_total_all": 179,
+   "correct_conditions": 2212,
+   "n_conditions": 2916,
+   "tce_total": 769,
+   "mvr_05_violations": 172,
+   "mvr_0_violations": 591,
+   "n_adjacent_steps": 2592
+  },
+  "family": {
+   "coverage": {
+    "n_artifacts": 108,
+    "n_nontrivial": 96,
+    "accuracy": 0.8569958847736627,
+    "tce": 1.6481481481481481,
+    "trr": 0.5625,
+    "fsrr": 0.5520833333333334,
+    "oracle_errors": 0.4791666666666667,
+    "counts": {
+     "accuracy": [
+      833,
+      972
+     ],
+     "tce": [
+      178,
+      108
+     ],
+     "trr": [
+      54,
+      96
+     ],
+     "fsrr": [
+      53,
+      96
+     ],
+     "oracle_errors": [
+      46,
+      96
+     ]
+    }
+   },
+   "max_violation": {
+    "n_artifacts": 108,
+    "n_nontrivial": 96,
+    "accuracy": 0.574074074074074,
+    "tce": 4.064814814814815,
+    "trr": 0.28125,
+    "fsrr": 0.2708333333333333,
+    "oracle_errors": 1.2916666666666667,
+    "counts": {
+     "accuracy": [
+      558,
+      972
+     ],
+     "tce": [
+      439,
+      108
+     ],
+     "trr": [
+      27,
+      96
+     ],
+     "fsrr": [
+      26,
+      96
+     ],
+     "oracle_errors": [
+      124,
+      96
+     ]
+    }
+   },
+   "numeric_tolerance": {
+    "n_artifacts": 108,
+    "n_nontrivial": 96,
+    "accuracy": 0.8446502057613169,
+    "tce": 1.4074074074074074,
+    "trr": 0.90625,
+    "fsrr": 0.90625,
+    "oracle_errors": 0.09375,
+    "counts": {
+     "accuracy": [
+      821,
+      972
+     ],
+     "tce": [
+      152,
+      108
+     ],
+     "trr": [
+      87,
+      96
+     ],
+     "fsrr": [
+      87,
+      96
+     ],
+     "oracle_errors": [
+      9,
+      96
+     ]
+    }
+   }
+  },
+  "intervals": {
+   "accuracy": {
+    "point": 0.7585733882030178,
+    "ci_low": 0.7362825788751715,
+    "ci_high": 0.7801783264746227,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "tce": {
+    "point": 2.373456790123457,
+    "ci_low": 2.1666666666666665,
+    "ci_high": 2.5833333333333335,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "trr": {
+    "point": 0.5833333333333334,
+    "ci_low": 0.5344827586206896,
+    "ci_high": 0.6321428571428571,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "fsrr": {
+    "point": 0.5763888888888888,
+    "ci_low": 0.5270700579071064,
+    "ci_high": 0.6254416961130742,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "oracle_errors": {
+    "point": 0.6215277777777778,
+    "ci_low": 0.5413793103448276,
+    "ci_high": 0.7030743858464285,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "mvr_05": {
+    "point": 0.06635802469135803,
+    "ci_low": 0.05709876543209876,
+    "ci_high": 0.07600308641975309,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "mvr_0": {
+    "point": 0.22800925925925927,
+    "ci_low": 0.21257716049382716,
+    "ci_high": 0.24421296296296297,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "oracle_errors_all": {
+    "point": 0.5524691358024691,
+    "ci_low": 0.4783950617283951,
+    "ci_high": 0.6265432098765432,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "otce": {
+    "point": 0.6049382716049383,
+    "ci_low": 0.5185185185185185,
+    "ci_high": 0.6882716049382716,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "reachable_count": {
+    "point": 5.503086419753086,
+    "ci_low": 5.29320987654321,
+    "ci_high": 5.712962962962963,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "exact_boundary_rate": {
+    "point": 0.22530864197530864,
+    "ci_low": 0.18209876543209877,
+    "ci_high": 0.26851851851851855,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   },
+   "brier": {
+    "point": 0.19744487195475155,
+    "ci_low": 0.18026728609480092,
+    "ci_high": 0.21524287532213796,
+    "ci_level": 95.0,
+    "n_replicates": 5000
+   }
+  },
+  "family_intervals": {
+   "coverage": {
+    "accuracy": {
+     "point": 0.8569958847736627,
+     "ci_low": 0.8384773662551441,
+     "ci_high": 0.8744855967078189,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 1.6481481481481481,
+     "ci_low": 1.4256944444444444,
+     "ci_high": 1.8888888888888888,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.5625,
+     "ci_low": 0.4607647058823529,
+     "ci_high": 0.6597938144329897,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.5520833333333334,
+     "ci_low": 0.4489795918367347,
+     "ci_high": 0.65,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.4791666666666667,
+     "ci_low": 0.37,
+     "ci_high": 0.59375,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.11343058231789765,
+     "ci_low": 0.10047462048483187,
+     "ci_high": 0.12701983957390095,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.17592592592592593,
+     "ci_low": 0.1111111111111111,
+     "ci_high": 0.25,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "max_violation": {
+    "accuracy": {
+     "point": 0.574074074074074,
+     "ci_low": 0.5195473251028807,
+     "ci_high": 0.6244855967078188,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 4.064814814814815,
+     "ci_low": 3.5925925925925926,
+     "ci_high": 4.555555555555555,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.28125,
+     "ci_low": 0.1941747572815534,
+     "ci_high": 0.37623762376237624,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.2708333333333333,
+     "ci_low": 0.18556701030927836,
+     "ci_high": 0.36082474226804123,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 1.2916666666666667,
+     "ci_low": 1.098901098901099,
+     "ci_high": 1.4947368421052631,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.3554543545395848,
+     "ci_low": 0.3138132244791492,
+     "ci_high": 0.40077370063013845,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.08333333333333333,
+     "ci_low": 0.037037037037037035,
+     "ci_high": 0.1388888888888889,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "numeric_tolerance": {
+    "accuracy": {
+     "point": 0.8446502057613169,
+     "ci_low": 0.8106738683127571,
+     "ci_high": 0.8765432098765431,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 1.4074074074074074,
+     "ci_low": 1.1203703703703705,
+     "ci_high": 1.7314814814814814,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.90625,
+     "ci_low": 0.84375,
+     "ci_high": 0.9591836734693877,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.90625,
+     "ci_low": 0.84375,
+     "ci_high": 0.9591836734693877,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.09375,
+     "ci_low": 0.04081632653061224,
+     "ci_high": 0.15625,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.12344967900677224,
+     "ci_low": 0.09834371820714656,
+     "ci_high": 0.15057555921074536,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.4166666666666667,
+     "ci_low": 0.32407407407407407,
+     "ci_high": 0.5092592592592593,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   }
+  },
+  "failure_types": {
+   "tr_fail_inversions": 100,
+   "tr_fail_ties": 20,
+   "tr_fail_only_level0": 64,
+   "fs_fail_ties": 17,
+   "level0_fail_rate": 0.5277777777777778,
+   "level0_fail_count": 171
+  }
+ },
+ "independent_recompute": {
+  "granite_4_2_30b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     168,
+     168
+    ],
+    "fsrr": [
+     166,
+     166
+    ],
+    "estar_nontrivial": [
+     179,
+     179
+    ],
+    "correct": [
+     2212,
+     2212
+    ],
+    "tce_total": [
+     769,
+     769
+    ],
+    "mvr05_mean": [
+     0.066358024691,
+     0.066358024691
+    ],
+    "brier_mean": [
+     0.197444872,
+     0.197444872
+    ],
+    "exact_boundary": [
+     73,
+     73
+    ]
+   },
+   "tr_fail_inversions": 100,
+   "tr_fail_ties": 20,
+   "tr_fail_only_level0": 64,
+   "fs_fail_ties": 17,
+   "level0_fail_rate": 0.5277777777777778,
+   "level0_fail_count": 171
+  },
+  "qwen2_5_14b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     138,
+     138
+    ],
+    "fsrr": [
+     136,
+     136
+    ],
+    "estar_nontrivial": [
+     201,
+     201
+    ],
+    "correct": [
+     2239,
+     2239
+    ],
+    "tce_total": [
+     1093,
+     1093
+    ],
+    "mvr05_mean": [
+     0.05825617284,
+     0.05825617284
+    ],
+    "brier_mean": [
+     0.226833747,
+     0.226833747
+    ],
+    "exact_boundary": [
+     60,
+     60
+    ]
+   },
+   "tr_fail_inversions": 147,
+   "tr_fail_ties": 3,
+   "tr_fail_only_level0": 93,
+   "fs_fail_ties": 3,
+   "level0_fail_rate": 0.6296296296296297,
+   "level0_fail_count": 204
+  },
+  "llama3_1_8b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     78,
+     78
+    ],
+    "fsrr": [
+     50,
+     50
+    ],
+    "estar_nontrivial": [
+     414,
+     414
+    ],
+    "correct": [
+     1562,
+     1562
+    ],
+    "tce_total": [
+     1589,
+     1589
+    ],
+    "mvr05_mean": [
+     0.094521604938,
+     0.094521604938
+    ],
+    "brier_mean": [
+     0.351845065,
+     0.351845065
+    ],
+    "exact_boundary": [
+     1,
+     1
+    ]
+   },
+   "tr_fail_inversions": 173,
+   "tr_fail_ties": 37,
+   "tr_fail_only_level0": 57,
+   "fs_fail_ties": 26,
+   "level0_fail_rate": 0.9814814814814815,
+   "level0_fail_count": 318
+  },
+  "mistral_7b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     96,
+     96
+    ],
+    "fsrr": [
+     56,
+     56
+    ],
+    "estar_nontrivial": [
+     395,
+     395
+    ],
+    "correct": [
+     1949,
+     1949
+    ],
+    "tce_total": [
+     952,
+     952
+    ],
+    "mvr05_mean": [
+     0.105324074074,
+     0.105324074074
+    ],
+    "brier_mean": [
+     0.284618378,
+     0.284618378
+    ],
+    "exact_boundary": [
+     39,
+     39
+    ]
+   },
+   "tr_fail_inversions": 190,
+   "tr_fail_ties": 2,
+   "tr_fail_only_level0": 61,
+   "fs_fail_ties": 1,
+   "level0_fail_rate": 0.2962962962962963,
+   "level0_fail_count": 96
+  },
+  "gemma2_9b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     174,
+     174
+    ],
+    "fsrr": [
+     160,
+     160
+    ],
+    "estar_nontrivial": [
+     159,
+     159
+    ],
+    "correct": [
+     1843,
+     1843
+    ],
+    "tce_total": [
+     1089,
+     1089
+    ],
+    "mvr05_mean": [
+     0.011959876543,
+     0.011959876543
+    ],
+    "brier_mean": [
+     0.358331812,
+     0.358331812
+    ],
+    "exact_boundary": [
+     31,
+     31
+    ]
+   },
+   "tr_fail_inversions": 85,
+   "tr_fail_ties": 29,
+   "tr_fail_only_level0": 44,
+   "fs_fail_ties": 25,
+   "level0_fail_rate": 0.49691358024691357,
+   "level0_fail_count": 161
+  },
+  "qwen2_5_7b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     182,
+     182
+    ],
+    "fsrr": [
+     169,
+     169
+    ],
+    "estar_nontrivial": [
+     155,
+     155
+    ],
+    "correct": [
+     1887,
+     1887
+    ],
+    "tce_total": [
+     1323,
+     1323
+    ],
+    "mvr05_mean": [
+     0.059027777778,
+     0.059027777778
+    ],
+    "brier_mean": [
+     0.340224437,
+     0.340224437
+    ],
+    "exact_boundary": [
+     24,
+     24
+    ]
+   },
+   "tr_fail_inversions": 96,
+   "tr_fail_ties": 10,
+   "tr_fail_only_level0": 42,
+   "fs_fail_ties": 7,
+   "level0_fail_rate": 0.8302469135802469,
+   "level0_fail_count": 269
+  },
+  "qwen2_5_32b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     225,
+     225
+    ],
+    "fsrr": [
+     217,
+     217
+    ],
+    "estar_nontrivial": [
+     102,
+     102
+    ],
+    "correct": [
+     2465,
+     2465
+    ],
+    "tce_total": [
+     459,
+     459
+    ],
+    "mvr05_mean": [
+     0.007716049383,
+     0.007716049383
+    ],
+    "brier_mean": [
+     0.151556278,
+     0.151556278
+    ],
+    "exact_boundary": [
+     143,
+     143
+    ]
+   },
+   "tr_fail_inversions": 59,
+   "tr_fail_ties": 4,
+   "tr_fail_only_level0": 14,
+   "fs_fail_ties": 3,
+   "level0_fail_rate": 0.25,
+   "level0_fail_count": 81
+  },
+  "qwen2_5_72b": {
+   "match": true,
+   "pairs": {
+    "trr": [
+     275,
+     275
+    ],
+    "fsrr": [
+     274,
+     274
+    ],
+    "estar_nontrivial": [
+     14,
+     14
+    ],
+    "correct": [
+     2470,
+     2470
+    ],
+    "tce_total": [
+     466,
+     466
+    ],
+    "mvr05_mean": [
+     0.010030864198,
+     0.010030864198
+    ],
+    "brier_mean": [
+     0.147159363,
+     0.147159363
+    ],
+    "exact_boundary": [
+     140,
+     140
+    ]
+   },
+   "tr_fail_inversions": 11,
+   "tr_fail_ties": 2,
+   "tr_fail_only_level0": 3,
+   "fs_fail_ties": 2,
+   "level0_fail_rate": 0.33024691358024694,
+   "level0_fail_count": 107
+  }
+ },
+ "comparators": {
+  "qwen2_5_14b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.7678326474622771,
+     "tce": 3.373456790123457,
+     "trr": 0.4791666666666667,
+     "fsrr": 0.4722222222222222,
+     "oracle_errors": 0.6979166666666666,
+     "mvr_05": 0.058256172839506175,
+     "mvr_0": 0.30787037037037035,
+     "oracle_errors_all": 0.6203703703703703,
+     "otce": 0.8858024691358025,
+     "reachable_count": 4.962962962962963,
+     "exact_boundary_rate": 0.18518518518518517,
+     "brier": 0.22683374650488405
+    },
+    "counts": {
+     "accuracy": [
+      2239,
+      2916
+     ],
+     "tce": [
+      1093,
+      324
+     ],
+     "trr": [
+      138,
+      288
+     ],
+     "fsrr": [
+      136,
+      288
+     ],
+     "oracle_errors": [
+      201,
+      288
+     ],
+     "oracle_errors_all": [
+      201,
+      324
+     ],
+     "mvr_05": [
+      151,
+      2592
+     ],
+     "mvr_0": [
+      798,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.7678326474622771,
+     "ci_low": 0.7482767489711933,
+     "ci_high": 0.7866941015089163,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 3.373456790123457,
+     "ci_low": 3.123456790123457,
+     "ci_high": 3.626543209876543,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.4791666666666667,
+     "ci_low": 0.43109388327037895,
+     "ci_high": 0.5286243793870912,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.4722222222222222,
+     "ci_low": 0.4239084377302874,
+     "ci_high": 0.5223367697594502,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.6979166666666666,
+     "ci_low": 0.6190476190476191,
+     "ci_high": 0.7781572970244677,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.22683374650488405,
+     "ci_low": 0.20851479809176846,
+     "ci_high": 0.24596156611310943,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.18518518518518517,
+     "ci_low": 0.14506172839506173,
+     "ci_high": 0.22530864197530864,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.058256172839506175,
+     "ci_low": 0.050540123456790126,
+     "ci_high": 0.06674382716049383,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": 0.10416666666666667,
+     "ci_low": 0.053371351684418346,
+     "ci_high": 0.1541095890410959,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "fsrr": {
+     "point": 0.10416666666666667,
+     "ci_low": 0.05423728813559322,
+     "ci_high": 0.15518002924332877,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "accuracy": {
+     "point": -0.00925925925925926,
+     "ci_low": -0.03120713305898491,
+     "ci_high": 0.013031550068587102,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "tce": {
+     "point": -1.0,
+     "ci_low": -1.2746913580246915,
+     "ci_high": -0.7375771604938283,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": -0.0763888888888889,
+     "ci_low": -0.1448861737178875,
+     "ci_high": -0.0071149403758506945,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "brier": {
+     "point": -0.02938887455013246,
+     "ci_low": -0.049433344601126125,
+     "ci_high": -0.009035211068627022,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  },
+  "llama3_1_8b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.5356652949245542,
+     "tce": 4.904320987654321,
+     "trr": 0.2708333333333333,
+     "fsrr": 0.1736111111111111,
+     "oracle_errors": 1.4375,
+     "mvr_05": 0.09452160493827161,
+     "mvr_0": 0.35146604938271603,
+     "oracle_errors_all": 1.2777777777777777,
+     "otce": 1.1481481481481481,
+     "reachable_count": 3.9537037037037037,
+     "exact_boundary_rate": 0.0030864197530864196,
+     "brier": 0.3518450645365884
+    },
+    "counts": {
+     "accuracy": [
+      1562,
+      2916
+     ],
+     "tce": [
+      1589,
+      324
+     ],
+     "trr": [
+      78,
+      288
+     ],
+     "fsrr": [
+      50,
+      288
+     ],
+     "oracle_errors": [
+      414,
+      288
+     ],
+     "oracle_errors_all": [
+      414,
+      324
+     ],
+     "mvr_05": [
+      245,
+      2592
+     ],
+     "mvr_0": [
+      911,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.5356652949245542,
+     "ci_low": 0.508221879286694,
+     "ci_high": 0.5617283950617284,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 4.904320987654321,
+     "ci_low": 4.6265432098765435,
+     "ci_high": 5.191358024691358,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.2708333333333333,
+     "ci_low": 0.2222222222222222,
+     "ci_high": 0.32167832167832167,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.1736111111111111,
+     "ci_low": 0.1322018765133172,
+     "ci_high": 0.21724137931034482,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 1.4375,
+     "ci_low": 1.3208125720945167,
+     "ci_high": 1.54804534071438,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.3518450645365884,
+     "ci_low": 0.33362460174687203,
+     "ci_high": 0.37053298197780904,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.0030864197530864196,
+     "ci_low": 0.0,
+     "ci_high": 0.009259259259259259,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.09452160493827161,
+     "ci_low": 0.08179012345679013,
+     "ci_high": 0.10802469135802469,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": 0.3125,
+     "ci_low": 0.24818196988800714,
+     "ci_high": 0.3763167629230107,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "fsrr": {
+     "point": 0.4027777777777778,
+     "ci_low": 0.3470755312434252,
+     "ci_high": 0.45774647887323944,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "accuracy": {
+     "point": 0.22290809327846367,
+     "ci_low": 0.1910065157750343,
+     "ci_high": 0.25617283950617287,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "tce": {
+     "point": -2.5308641975308643,
+     "ci_low": -2.876543209876543,
+     "ci_high": -2.200617283950617,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": -0.8159722222222222,
+     "ci_low": -0.9270896410034603,
+     "ci_high": -0.7026865049981491,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "brier": {
+     "point": -0.15440019258183688,
+     "ci_low": -0.176688744854582,
+     "ci_high": -0.13323687025677,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  },
+  "mistral_7b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.6683813443072701,
+     "tce": 2.9382716049382718,
+     "trr": 0.3333333333333333,
+     "fsrr": 0.19444444444444445,
+     "oracle_errors": 1.3715277777777777,
+     "mvr_05": 0.10532407407407407,
+     "mvr_0": 0.38117283950617287,
+     "oracle_errors_all": 1.2191358024691359,
+     "otce": 1.1358024691358024,
+     "reachable_count": 4.666666666666667,
+     "exact_boundary_rate": 0.12037037037037036,
+     "brier": 0.2846183784244311
+    },
+    "counts": {
+     "accuracy": [
+      1949,
+      2916
+     ],
+     "tce": [
+      952,
+      324
+     ],
+     "trr": [
+      96,
+      288
+     ],
+     "fsrr": [
+      56,
+      288
+     ],
+     "oracle_errors": [
+      395,
+      288
+     ],
+     "oracle_errors_all": [
+      395,
+      324
+     ],
+     "mvr_05": [
+      273,
+      2592
+     ],
+     "mvr_0": [
+      988,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.6683813443072701,
+     "ci_low": 0.6440329218106996,
+     "ci_high": 0.6930727023319615,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 2.9382716049382718,
+     "ci_low": 2.7037037037037037,
+     "ci_high": 3.1666666666666665,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.3333333333333333,
+     "ci_low": 0.2867009315772567,
+     "ci_high": 0.37838072447447446,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.19444444444444445,
+     "ci_low": 0.15625,
+     "ci_high": 0.23076923076923078,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 1.3715277777777777,
+     "ci_low": 1.269618276387542,
+     "ci_high": 1.4756944444444444,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.2846183784244311,
+     "ci_low": 0.2636426763181059,
+     "ci_high": 0.3048083254486072,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.12037037037037036,
+     "ci_low": 0.08641975308641975,
+     "ci_high": 0.1574074074074074,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.10532407407407407,
+     "ci_low": 0.08950617283950617,
+     "ci_high": 0.12038001543209861,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": 0.25,
+     "ci_low": 0.17770034843205576,
+     "ci_high": 0.3220338983050847,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "fsrr": {
+     "point": 0.3819444444444444,
+     "ci_low": 0.3205574912891986,
+     "ci_high": 0.4452054794520548,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "accuracy": {
+     "point": 0.0901920438957476,
+     "ci_low": 0.06344307270233196,
+     "ci_high": 0.11729252400548687,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "tce": {
+     "point": -0.5648148148148148,
+     "ci_low": -0.8087191358024691,
+     "ci_high": -0.32708333333333445,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": -0.75,
+     "ci_low": -0.8788927335640139,
+     "ci_high": -0.6203357349554125,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "brier": {
+     "point": -0.08717350646967956,
+     "ci_low": -0.1106385757949886,
+     "ci_high": -0.06418476581958617,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  },
+  "gemma2_9b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.6320301783264746,
+     "tce": 3.361111111111111,
+     "trr": 0.6041666666666666,
+     "fsrr": 0.5555555555555556,
+     "oracle_errors": 0.5520833333333334,
+     "mvr_05": 0.011959876543209876,
+     "mvr_0": 0.19521604938271606,
+     "oracle_errors_all": 0.49074074074074076,
+     "otce": 0.4567901234567901,
+     "reachable_count": 6.598765432098766,
+     "exact_boundary_rate": 0.09567901234567901,
+     "brier": 0.35833181200796893
+    },
+    "counts": {
+     "accuracy": [
+      1843,
+      2916
+     ],
+     "tce": [
+      1089,
+      324
+     ],
+     "trr": [
+      174,
+      288
+     ],
+     "fsrr": [
+      160,
+      288
+     ],
+     "oracle_errors": [
+      159,
+      288
+     ],
+     "oracle_errors_all": [
+      159,
+      324
+     ],
+     "mvr_05": [
+      31,
+      2592
+     ],
+     "mvr_0": [
+      506,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.6320301783264746,
+     "ci_low": 0.6063100137174211,
+     "ci_high": 0.6577503429355281,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 3.361111111111111,
+     "ci_low": 3.123456790123457,
+     "ci_high": 3.5988425925925913,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.6041666666666666,
+     "ci_low": 0.5508721550497867,
+     "ci_high": 0.657439446366782,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.5555555555555556,
+     "ci_low": 0.5017182130584192,
+     "ci_high": 0.6091549295774648,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.5520833333333334,
+     "ci_low": 0.47735191637630664,
+     "ci_high": 0.6275899823810722,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.35833181200796893,
+     "ci_low": 0.3333139515338187,
+     "ci_high": 0.3837144780144971,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.09567901234567901,
+     "ci_low": 0.06782407407407409,
+     "ci_high": 0.12962962962962962,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.011959876543209876,
+     "ci_low": 0.0073302469135802465,
+     "ci_high": 0.016975308641975308,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": -0.020833333333333332,
+     "ci_low": -0.09375,
+     "ci_high": 0.05102040816326531,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "fsrr": {
+     "point": 0.020833333333333332,
+     "ci_low": -0.04967270391930428,
+     "ci_high": 0.08843537414965986,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "accuracy": {
+     "point": 0.12654320987654322,
+     "ci_low": 0.10218621399176954,
+     "ci_high": 0.1526063100137174,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "tce": {
+     "point": -0.9876543209876543,
+     "ci_low": -1.2222222222222223,
+     "ci_high": -0.7685185185185185,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": 0.06944444444444445,
+     "ci_low": -0.016837870227700735,
+     "ci_high": 0.15570934256055363,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "brier": {
+     "point": -0.16088694005321738,
+     "ci_low": -0.18459120571630036,
+     "ci_high": -0.13798967311594584,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  },
+  "qwen2_5_7b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.647119341563786,
+     "tce": 4.083333333333333,
+     "trr": 0.6319444444444444,
+     "fsrr": 0.5868055555555556,
+     "oracle_errors": 0.5381944444444444,
+     "mvr_05": 0.059027777777777776,
+     "mvr_0": 0.25810185185185186,
+     "oracle_errors_all": 0.4783950617283951,
+     "otce": 0.5740740740740741,
+     "reachable_count": 5.87962962962963,
+     "exact_boundary_rate": 0.07407407407407407,
+     "brier": 0.34022443741341973
+    },
+    "counts": {
+     "accuracy": [
+      1887,
+      2916
+     ],
+     "tce": [
+      1323,
+      324
+     ],
+     "trr": [
+      182,
+      288
+     ],
+     "fsrr": [
+      169,
+      288
+     ],
+     "oracle_errors": [
+      155,
+      288
+     ],
+     "oracle_errors_all": [
+      155,
+      324
+     ],
+     "mvr_05": [
+      153,
+      2592
+     ],
+     "mvr_0": [
+      669,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.647119341563786,
+     "ci_low": 0.6237911522633743,
+     "ci_high": 0.6704389574759946,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 4.083333333333333,
+     "ci_low": 3.8117283950617282,
+     "ci_high": 4.361111111111111,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.6319444444444444,
+     "ci_low": 0.5780141843971631,
+     "ci_high": 0.6843971631205674,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.5868055555555556,
+     "ci_low": 0.532871972318339,
+     "ci_high": 0.6423611111111112,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.5381944444444444,
+     "ci_low": 0.4564459930313589,
+     "ci_high": 0.6241379310344828,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.34022443741341973,
+     "ci_low": 0.3179922172585715,
+     "ci_high": 0.3627913945614927,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.07407407407407407,
+     "ci_low": 0.04938271604938271,
+     "ci_high": 0.10185185185185185,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.059027777777777776,
+     "ci_low": 0.05092592592592592,
+     "ci_high": 0.06790123456790123,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": -0.04861111111111111,
+     "ci_low": -0.10954063604240283,
+     "ci_high": 0.014238715788934632,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "fsrr": {
+     "point": -0.010416666666666666,
+     "ci_low": -0.0726643598615917,
+     "ci_high": 0.05208787020905917,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "accuracy": {
+     "point": 0.11145404663923184,
+     "ci_low": 0.08847736625514403,
+     "ci_high": 0.1361454046639232,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "tce": {
+     "point": -1.7098765432098766,
+     "ci_low": -2.009259259259259,
+     "ci_high": -1.4259259259259258,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": 0.08333333333333333,
+     "ci_low": 0.0,
+     "ci_high": 0.16838487972508592,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": false
+    },
+    "brier": {
+     "point": -0.14277956545866818,
+     "ci_low": -0.1646754332963645,
+     "ci_high": -0.12214302725116641,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  },
+  "qwen2_5_32b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.8453360768175582,
+     "tce": 1.4166666666666667,
+     "trr": 0.78125,
+     "fsrr": 0.7534722222222222,
+     "oracle_errors": 0.3541666666666667,
+     "mvr_05": 0.007716049382716049,
+     "mvr_0": 0.2847222222222222,
+     "oracle_errors_all": 0.3148148148148148,
+     "otce": 0.22530864197530864,
+     "reachable_count": 6.216049382716049,
+     "exact_boundary_rate": 0.44135802469135804,
+     "brier": 0.15155627821307677
+    },
+    "counts": {
+     "accuracy": [
+      2465,
+      2916
+     ],
+     "tce": [
+      459,
+      324
+     ],
+     "trr": [
+      225,
+      288
+     ],
+     "fsrr": [
+      217,
+      288
+     ],
+     "oracle_errors": [
+      102,
+      288
+     ],
+     "oracle_errors_all": [
+      102,
+      324
+     ],
+     "mvr_05": [
+      20,
+      2592
+     ],
+     "mvr_0": [
+      738,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.8453360768175582,
+     "ci_low": 0.8281893004115227,
+     "ci_high": 0.8624828532235939,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 1.4166666666666667,
+     "ci_low": 1.259182098765432,
+     "ci_high": 1.5741512345679003,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.78125,
+     "ci_low": 0.734896021264824,
+     "ci_high": 0.8245659251220835,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.7534722222222222,
+     "ci_low": 0.7058774345858745,
+     "ci_high": 0.7979103026108538,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.3541666666666667,
+     "ci_low": 0.2842465753424658,
+     "ci_high": 0.42663178798294715,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.15155627821307677,
+     "ci_low": 0.13473350147785876,
+     "ci_high": 0.16854509863805453,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.44135802469135804,
+     "ci_low": 0.3888888888888889,
+     "ci_high": 0.49074074074074076,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.007716049382716049,
+     "ci_low": 0.0038580246913580245,
+     "ci_high": 0.011959876543209876,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": -0.19791666666666666,
+     "ci_low": -0.2525960662902932,
+     "ci_high": -0.140893470790378,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "fsrr": {
+     "point": -0.17708333333333334,
+     "ci_low": -0.2323943661971831,
+     "ci_high": -0.12286689419795221,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "accuracy": {
+     "point": -0.08676268861454046,
+     "ci_low": -0.11042524005486969,
+     "ci_high": -0.06412894375857339,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "tce": {
+     "point": 0.9567901234567902,
+     "ci_low": 0.7314814814814815,
+     "ci_high": 1.1882716049382716,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": 0.2673611111111111,
+     "ci_low": 0.19322033898305085,
+     "ci_high": 0.3401378077003997,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "brier": {
+     "point": 0.045888593741674776,
+     "ci_low": 0.02563251100255893,
+     "ci_high": 0.0670774463033385,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  },
+  "qwen2_5_72b": {
+   "summary": {
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "metrics": {
+     "accuracy": 0.8470507544581619,
+     "tce": 1.4382716049382716,
+     "trr": 0.9548611111111112,
+     "fsrr": 0.9513888888888888,
+     "oracle_errors": 0.04861111111111111,
+     "mvr_05": 0.010030864197530864,
+     "mvr_0": 0.18287037037037038,
+     "oracle_errors_all": 0.043209876543209874,
+     "otce": 0.040123456790123455,
+     "reachable_count": 7.833333333333333,
+     "exact_boundary_rate": 0.43209876543209874,
+     "brier": 0.14715936333932494
+    },
+    "counts": {
+     "accuracy": [
+      2470,
+      2916
+     ],
+     "tce": [
+      466,
+      324
+     ],
+     "trr": [
+      275,
+      288
+     ],
+     "fsrr": [
+      274,
+      288
+     ],
+     "oracle_errors": [
+      14,
+      288
+     ],
+     "oracle_errors_all": [
+      14,
+      324
+     ],
+     "mvr_05": [
+      26,
+      2592
+     ],
+     "mvr_0": [
+      474,
+      2592
+     ]
+    }
+   },
+   "intervals": {
+    "accuracy": {
+     "point": 0.8470507544581619,
+     "ci_low": 0.8302383401920439,
+     "ci_high": 0.8638545953360769,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "tce": {
+     "point": 1.4382716049382716,
+     "ci_low": 1.2746913580246915,
+     "ci_high": 1.6049382716049383,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "trr": {
+     "point": 0.9548611111111112,
+     "ci_low": 0.9298183839881393,
+     "ci_high": 0.9761092150170648,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "fsrr": {
+     "point": 0.9513888888888888,
+     "ci_low": 0.9252669039145908,
+     "ci_high": 0.9752650176678446,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "oracle_errors": {
+     "point": 0.04861111111111111,
+     "ci_low": 0.024734982332155476,
+     "ci_high": 0.07473309608540925,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "brier": {
+     "point": 0.14715936333932494,
+     "ci_low": 0.13124492011805491,
+     "ci_high": 0.1636854650804409,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "exact_boundary_rate": {
+     "point": 0.43209876543209874,
+     "ci_low": 0.38271604938271603,
+     "ci_high": 0.48148148148148145,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    },
+    "mvr_05": {
+     "point": 0.010030864197530864,
+     "ci_low": 0.006558641975308642,
+     "ci_high": 0.013888888888888888,
+     "ci_level": 95.0,
+     "n_replicates": 5000
+    }
+   },
+   "paired_new_minus_this": {
+    "trr": {
+     "point": -0.3715277777777778,
+     "ci_low": -0.42105713770728187,
+     "ci_high": -0.32179628330147364,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "fsrr": {
+     "point": -0.375,
+     "ci_low": -0.4241379310344828,
+     "ci_high": -0.3255794443577338,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "accuracy": {
+     "point": -0.08847736625514403,
+     "ci_low": -0.11076817558299039,
+     "ci_high": -0.06790123456790123,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "tce": {
+     "point": 0.9351851851851852,
+     "ci_low": 0.7253086419753086,
+     "ci_high": 1.1574074074074074,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "oracle_errors": {
+     "point": 0.5729166666666666,
+     "ci_low": 0.4910789122494849,
+     "ci_high": 0.6546825919546053,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    },
+    "brier": {
+     "point": 0.05028550861542657,
+     "ci_low": 0.03202073743848454,
+     "ci_high": 0.0700248691314669,
+     "ci_level": 95.0,
+     "n_replicates": 5000,
+     "excludes_zero": true
+    }
+   }
+  }
+ },
+ "historical_reproduction": {
+  "qwen2_5_14b": {
+   "trr_count": 138,
+   "expected": 138,
+   "ok": true
+  },
+  "qwen2_5_72b": {
+   "trr_count": 275,
+   "expected": 275,
+   "ok": true
+  }
+ },
+ "bootstrap": {
+  "replicates": 5000,
+  "seed": 42,
+  "unit": "artifact curve",
+  "stratified_by": "family",
+  "ci": "percentile 95%",
+  "plan_order": "artifact_id"
+ }
+}

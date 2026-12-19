@@ -1,0 +1,23 @@
+{
+ "tasks_recorded": 276,
+ "tasks_reexecuted": 276,
+ "exact_matches": 276,
+ "mismatches": [],
+ "status_counts": {
+  "reliable": 276
+ },
+ "z_distribution": {
+  "0": 144,
+  "1": 8,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 1,
+  "6": 8,
+  "7": 4,
+  "8": 99
+ },
+ "partial_1_to_7": 33,
+ "verdict": "PASS",
+ "bindings_sha256": "a9d3c10c083faed01fc82eb4308e10ffaefdf0f58900f2d85a7326f5c5b605e9"
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "Anonymous unified reproducibility package for the manuscript-referenced FormalCRRC experiments only",
+  "source_a_role": "compact anonymous numerical-evidence and code package",
+  "source_a_sha256": "6dd01d83e485f309f9d7da49074cf28663dfd7bbbf6b4164e7f7a230ce2f4560",
+  "source_b_role": "complementary synthetic RTS implementation source",
+  "source_b_sha256": "23b24faf52c5a231ec02d706f97d260cd4b5e3be83b4357128686be2eb449d85",
+  "manuscript_reference_sha256": "a4750f56868109545c444d2d5b4ca7ce51059fe38ec51f010cba22a0485b45df",
+  "notes": [
+    "Git history and site-specific operational material were not carried into this package.",
+    "The missing synthetic RTS implementation was added from source_b.",
+    "Saved numerical evidence and compact analysis exports are derived from source_a.",
+    "Environment-specific SLURM account values were replaced with <SLURM_ACCOUNT>."
+  ]
+}

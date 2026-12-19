@@ -1,0 +1,44 @@
+{
+ "by_arm": {
+  "P0": {
+   "status": {
+    "alternative_missing": 2876,
+    "ok": 40
+   },
+   "available": 40,
+   "complete_for_arm": false,
+   "text_vs_margin_verdict_disagreements": 0
+  },
+  "P1": {
+   "status": {
+    "alternative_missing": 2916
+   },
+   "available": 0,
+   "complete_for_arm": false,
+   "text_vs_margin_verdict_disagreements": 0
+  }
+ },
+ "score_based": {
+  "P0": "UNAVAILABLE: alternative-label log-probability not returned at the verdict position for every row; not imputed",
+  "P1": "UNAVAILABLE: alternative-label log-probability not returned at the verdict position for every row; not imputed"
+ },
+ "posthoc_location": {
+  "label": "POST HOC, descriptive",
+  "p0_errors": 12,
+  "p0_error_offsets": {
+   "-1": 3,
+   "0": 9
+  },
+  "p0_error_labels": {
+   "A": 9,
+   "B": 3
+  },
+  "p0_margin_rows": 40,
+  "p0_margin_row_offsets": {
+   "-1": 10,
+   "0": 30
+  },
+  "p0_margin_rows_incorrect": 8,
+  "interpretation": "alternative-label log-probabilities were returned only at or next to the true boundary (missing not at random); the subset cannot stand in for the panel"
+ }
+}

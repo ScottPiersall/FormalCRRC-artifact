@@ -1,0 +1,24 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-1: matched open-weight immediate readout",
+ "finished_utc": "2026-11-27T04:04:58Z",
+ "protocol_sha256": "91bd8adcbd3f359dfcf3f5f2243499689ad206ca833fc112613486326baf8c3d",
+ "model_load_s": 77.8,
+ "scoring_s": 186.3,
+ "rows_scored_this_job": 2916,
+ "rows_total": 2916,
+ "versions": {
+  "torch": "2.13.0",
+  "transformers": "5.16.1",
+  "tokenizers": "0.23.2",
+  "safetensors": "0.8.0"
+ },
+ "gpu": "NVIDIA H100 PCIe",
+ "gpu_mem_peak_gib": 54.75,
+ "slurm": {
+  "job_id": "1253962",
+  "node": "<COMPUTE_NODE>"
+ },
+ "outputs": {
+  "c1_raw_scores.parquet": "3f89174bf856e8e7e236df0eb6d6db5822c56d02279a62bba4aec472ae84d007"
+ }
+}

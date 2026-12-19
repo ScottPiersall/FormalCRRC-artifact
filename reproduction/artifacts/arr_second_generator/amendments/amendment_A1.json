@@ -1,0 +1,28 @@
+{
+ "amendment": "A1",
+ "recorded_utc": "2026-11-27T05:37:51Z",
+ "protocol_sha256": "041f0176a091086f4fb9cdc39d6482f1b334ff451fa022aed15e1138e10ae791",
+ "materiality": "NON-MATERIAL (resources/infrastructure only). No change to generator, prompts, decoding, extraction, tasks, tests, truth rules, judge, templates, protocols, readout, endpoints, tests, multiplicity or missing-data rules.",
+ "outcomes_seen": "NONE. Candidate generation (job 1254261) had started; no candidate, truth or judge outcome had been inspected.",
+ "changes": [
+  {
+   "file": "scripts/arr_second_generator/d_build_package.py",
+   "before_sha256": "4953e0627ee3bc525e9c7d0c5ab46a24f4be01272764ae5115ea644ff1c99648",
+   "after_sha256": "3b9061aca80d695ed699044b9a6ccc6aef75b18930f1f74dc8a940612d649e65",
+   "what": "judge chunk walltime 04:00:00 -> 02:45:00",
+   "why": "4 concurrent chunks x 2.75 h + ~0.75 h generation = 11.75 GPU-h worst case, inside the author's 12 GPU-h hard cap; 04:00 would allow 16 h if all ran to limit"
+  },
+  {
+   "file": "scripts/arr_second_generator/d_judge_launch.py (new)",
+   "after_sha256": "2b6b38ffb36c63e20a31cb5fcd44954b304061d40f5016f90226aa8e31e4dcb7",
+   "what": "launcher that runs the UNCHANGED original worker.main() then os._exit(rc)",
+   "why": "Phase 2B lesson: vLLM EngineCore can keep a job alive with an idle GPU after the worker returns/raises"
+  },
+  {
+   "file": "slurm/arr_2d_judge.sbatch (new)",
+   "after_sha256": "bd9bf1863e3477186626ed2439bd610b183911e3e2c8616b133692d56ab52d48",
+   "what": "judge job script (2:45 limit, launcher, EngineCore cleanup)"
+  }
+ ],
+ "author_approval": "not required (non-material); disclosed in reports"
+}

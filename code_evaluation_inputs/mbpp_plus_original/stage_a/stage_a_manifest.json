@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN_BEFORE_FORMAL_CANDIDATE_GENERATION",
+  "frozen_at_utc": "2026-09-15T01:36:34.712783+00:00",
+  "scope": "Agreed Stage A scientific content and candidate request configuration; not a model execution authorization",
+  "model_requests_already_executed": 0,
+  "formal_Stage_B_frozen": false,
+  "files": {
+    "configs/candidate_run.json": "e5641ace6eee4c00bb29abca9ecf97cce0037447886975ab33c8f0cd42120257",
+    "configs/model_inventory.json": "2ad3fc912c75ef9977151f31612d5e9498b1184909f9b34b59126327648ca2cf",
+    "data/generation_native.json": "fcb3dfcccec936ddd21008022c44609dfe2374ee0ce92b1ba54e5d85540aa7ed",
+    "data/generation_prompts.json": "0ea6389516e8236859ad127480a5f725e90668d27fdc9073f3c7a95c50dcf01b",
+    "data/requests.json": "ec150baf24b7fd0ea65962cee9b9d5c828179448f2e7796b041661c3c9cd9694",
+    "stage_a/attribution_and_review_zh.md": "0ec8ace1e451da4d5dfa691f33750eea50c39b99d8b8ccd314898589d937adc9",
+    "stage_a/decision_record.json": "5125313128b594172bba76159d1974c48e4c453bdedb31f8f4b725c006ce0884",
+    "stage_a/development_exclusions.json": "6b70e58e3a3d2594191516a736898f704e78495e1e8a2247118347b22c4f1ac8",
+    "stage_a/historical_task_exclusions.csv": "f739e366b4a81d95ca7424e2a1e6d2cb8b3dcb2c46350e4924d0c925b46f50b2",
+    "stage_a/judge_templates.json": "780e8544f2bfbbbecbe31a46ba5fe4f68c3a014a89a3f87e2458dce1f385faeb",
+    "stage_a/main_tasks.json": "93e2e91d2477ad298b1a26e1c05fa048b0a7ae2b3196dd81f2a9d4309e30471b",
+    "stage_a/native_refresh_comparison.json": "97432273c8dd058bbca3546db5ebedce8425f0f7a7cf62520e4ba98639a6cf10",
+    "stage_a/prior_semantic_exclusions.json": "531db08d346d5a428e06a2c1934ab259b645ce86eee45a94446494deaaf24a17",
+    "stage_a/protocol_definition.json": "fee69bad4880c959843c223e8823de9a5d7ab4e5957c177a243d401d0540717a",
+    "stage_a/protocol_definition_zh.md": "d6b44ac2577a68b73ef156adfe5eac2c98a1cef8148461fccca2fef3cbe3a783",
+    "stage_a/reference_review_summary.json": "04d0961f048d5bbbc1b128a81db3b42dc0646a14bb17b96a373c3ee41bec5a57",
+    "stage_a/reporting_plan_zh.md": "c64e6ead2649f2a32e45513955937cf767816f360086d41fc4fbf9e3e8d8965c",
+    "stage_a/scientific_config.json": "da42dff39a2150224c2ecaeaa5239f373b7ac22ddb0f5d6dd3688a5aac385d91",
+    "stage_a/source_decisions.json": "9f34e56b9c8f0ff96e912b6810b7090e79ceb181ae8173438fbd646a4add8dc6",
+    "stage_a/source_notices/evalplus_LICENSE": "fcc1f77fe5443b21bfc4dfcc3d66f7654f599b91582df771850e5e876986a103",
+    "stage_a/source_notices/fetch_provenance.json": "d401bea28073364b3e98df03b4c51806e41ef3329b83c07500373202e9d8ceeb",
+    "stage_a/source_notices/mbpp_dataset_card.md": "6377d5c76ba46b9e650daa6d5eb592e671c9b15586e39f23f50ed9bf2ac54cf6",
+    "stage_a/source_notices/mbpp_README.md": "02d63a4ffdad806c3c87b5ea2aa91e946f6eec0c2869643b09831650883f41be",
+    "stage_a/source_split_counts.json": "ca3e499b6572ae699f48bc6d1d4c68cb7311ce1e624898dc970f22f3f9d9d9c8"
+  }
+}

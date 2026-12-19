@@ -1,0 +1,124 @@
+{
+ "study": "ARR RTS component ablation (post-submission, prospectively frozen)",
+ "frozen_at_utc": "2026-11-26T19:50:17Z",
+ "status": "Prospectively frozen POST-SUBMISSION ablation. NOT blinded: historical S3 immediate (H0) and RTS outcomes are known to the authors. Pre-freeze inference was limited to the preflight (identity checks; repeat scoring of 128-row C0 and C3 subsets for numerical tolerance).",
+ "addresses": [
+  "[review reference redacted]: composite RTS protocol",
+  "[review reference redacted]: stochasticity / single sampled trace"
+ ],
+ "amendments": 0,
+ "model": {
+  "id": "Qwen/Qwen2.5-14B-Instruct",
+  "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "tokenizer_revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "dtype": "bfloat16",
+  "quantization": null
+ },
+ "engine": {
+  "name": "vLLM",
+  "version": "0.28.0",
+  "settings": {
+   "dtype": "bfloat16",
+   "quantization": null,
+   "gpu_memory_utilization": 0.9,
+   "max_model_len": 10240,
+   "seed": 42,
+   "enforce_eager": false
+  },
+  "versions": {
+   "vllm": "0.28.0",
+   "torch": "2.13.0",
+   "transformers": "5.16.1",
+   "tokenizers": "0.23.2"
+  },
+  "scorer": "prompt log-probabilities (prompt_logprobs=0), M = log p(cand_A|ctx) - log p(cand_B|ctx); identical engine and call to the historical RTS Stage D"
+ },
+ "panel": {
+  "partition": "S3 (Day-3 TEST)",
+  "rows": 2916,
+  "artifacts": 324,
+  "primary_population": "288 nontrivial artifacts (true boundary j in 1..8)",
+  "truth": "Y(s)=1[z>=s]; z=m (coverage), z=8-v (max_violation), z=8-e (numeric_tolerance); verified against formal_truth for all rows in preflight"
+ },
+ "conditions": {
+  "H0": "historical immediate margins (HF single forward pass, bare A/B logits); no new inference",
+  "HRTS": "historical RTS margins (vLLM; saved traces); no new inference",
+  "C0": "original immediate prompt; bare 'A'/'B' (ids 32/33); common engine and scorer. Logit and log-prob differences coincide for single tokens, so C0 preserves immediate scoring semantics",
+  "C1": "original immediate prompt; ' A'/' B' (ids 362/425); common engine and scorer. Because C0 already uses the common scorer, C1-C0 isolates the label-token form only; the scorer/engine change relative to history is captured by C0 vs H0 (reproduction check)",
+  "C2": "RTS user message (original 229-byte scaffold) + forced assistant prefix 'FINAL:' (no analysis); ' A'/' B'. Scaffold and scoring position jointly. Off-distribution for the model",
+  "C3": "RTS user message + saved historical text through the first marker, re-tokenised from text (the historical Stage-D construction); ' A'/' B'",
+  "C4": "as C3 but the analysis is the donor's saved text through the marker (frozen donor map)",
+  "C4N": "as C3 but the analysis is length-matched neutral prose (token count of the recipient's reasoning text) followed by '\\n\\nFINAL:'",
+  "C5": "two new traces per row (replicates 1, 2) with original sampling (T=0.6, top-p 0.95, top-k 20, min-p 0, 8192-token cap, stop at first 'FINAL:'), frozen seeds; scored as C3. Replicate 0 = C3",
+  "D1": "diagnostic: regenerate the historical trace with its ORIGINAL seed for the first 128 rows in frozen order; token identity and margin difference vs history. Engine reproducibility only"
+ },
+ "deviation_from_brief": {
+  "C3_token_ids": "The brief asks C3 to use the saved generated token ids. The historical Stage D did not: it cut the generated TEXT at the first 'FINAL:' and re-tokenised, because a stop-string token can run past the marker. Preflight found saved ids == re-tokenised ids in 0/2916 rows, overshoot past the marker in 2916, other 0. Feeding raw ids would move the scoring position past the marker, changing the scientific meaning; C3 therefore uses the historical construction (exact saved text, not regenerated or normalised).",
+  "C1_nesting": "Scorer and label form are separable: C0 (common scorer, bare labels) and C1 (common scorer, spaced labels) differ only in label form; engine/scorer vs history = C0 vs H0."
+ },
+ "primary": {
+  "endpoint": "TRR over the 288 nontrivial artifacts",
+  "contrasts": [
+   "C1 - C0 (label-token form)",
+   "C2 - C1 (scaffold + scoring position)",
+   "C3 - C2 (incremental saved-analysis context)"
+  ],
+  "test": "exact two-sided McNemar (binomial on discordant artifacts), Holm across the three contrasts",
+  "interval": "paired artifact-clustered, family-stratified percentile bootstrap, 5000 replicates, seed 20261127",
+  "materiality": "a contrast is called material if Holm p < .05 AND |dTRR| >= 5 percentage points; otherwise 'no detectable difference' (never 'equivalent')"
+ },
+ "secondary": [
+  "FSRR",
+  "E* (oracle minimum errors)",
+  "TCE",
+  "pointwise accuracy",
+  "Brier (logistic of margin)",
+  "MVR (delta=.05)",
+  "exact-boundary rate (TCE=0)",
+  "TR failures: strict inversion vs tie",
+  "level-0 failure rate",
+  "per-family results (descriptive)"
+ ],
+ "reproduction_checks": {
+  "C0_vs_H0": "max/median |dM|, verdict agreement, TRR/FSRR/accuracy; quantifies engine+implementation differences; no gate",
+  "C3_vs_HRTS": "max/median |dM|, verdict agreement, TRR. 'Reproduced' if verdict agreement >= 99.5% and the TR count is within +/-3 of the historical count; otherwise a material discrepancy is investigated and every contrast involving C3 is reported with that qualification",
+  "repeat_tolerance_tau": 1.25,
+  "repeat_tolerance_preflight": {
+   "C0": {
+    "n": 128,
+    "max_abs_diff": 0.125,
+    "mean_abs_diff": 0.0009765625,
+    "verdict_flips": 0
+   },
+   "C3": {
+    "n": 128,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "verdict_flips": 0
+   }
+  }
+ },
+ "C4_C4N": "descriptive, outside the primary family: curve metrics; paired C4-C3 and C4N-C3 with McNemar and bootstrap CIs (unadjusted, labelled descriptive); row-level accuracy split by donor truth concordance with artifact-clustered CIs",
+ "C5": "descriptive. Per replicate (0=C3, 1, 2): TRR, FSRR, TCE, accuracy. Across replicates: row verdict agreement (all three equal), per-row margin SD, artifact-level TR pattern (3/3, 0/3, mixed), range of TRR across replicates (seed sensitivity). An ensemble (mean margin over replicates) is a separate protocol, reported descriptively. Replicates are never counted as independent artifacts",
+ "missing_data": {
+  "C0_C4N": "all 2,916 finite margins required; any failure is reported and the artifact is excluded from that condition only, with denominators shown",
+  "C5": "a row without a complete marker has no margin; PRIMARY C5 handling counts an incomplete curve as TR=0 and FS=0 (288 denominator kept); SENSITIVITY: complete-case. All raw outputs preserved"
+ },
+ "interpretation_rules": "as specified in the Phase 2B brief section 5; no additive attribution percentages; no claims about internal reasoning mechanisms",
+ "frozen_files": {
+  "code/arr_common.py": "0ccdfd69e23a2f2d5197ef1efae49ba661273c5b8f4a6844d4d4f51865c63115",
+  "code/cluster_run.py": "f96f245caa75ed19f4085eb3d17124afb0749ddc9b75f96c5cebb98995ccbf0f",
+  "code/cluster_preflight.py": "51247c04d11f92115cd62f4186a738089054c6b7055904e1e065c4fa94f5d25a",
+  "out/scoring_inputs.parquet": "947d2f5be0cbcaef56b3d0a7526c1114fffd2ecf9caf502459f5f09db2faa0d5",
+  "inputs/test_dataset.parquet": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+  "inputs/prompt_manifest.parquet": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+  "inputs/h0_qwen2_5_14b_instruct.parquet": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6",
+  "inputs/hrts_raw_rows.parquet": "bcf590c30d1478edf7ac632d099f39b655d31804b51432dad1b14e916ec7c421",
+  "inputs/c4_donor_assignment.parquet": "7bda2e5c85c6293479c774f1a0ff03555f6849b579401a1b28a3251a2d73a9bf",
+  "inputs/c5_seed_manifest.parquet": "05cdd6887b0aef1fd0f0ca42508fb6d4cfedd0819e46d9cd423f4405f5f44e9c",
+  "code/analyze.py": "9d1769459686616ca678bf58b95965c219cbce095a901b95dbedeadea759ca51",
+  "code/freeze.py": "022a29d28405c233d70c6aeb59420dedd836ca929753714d70ee65988c0607d5"
+ },
+ "preflight_sha256": "cee277e0f55702ddd310756b138466502b1dccff95185ba6d5a3fd5f4e93e4f6"
+}

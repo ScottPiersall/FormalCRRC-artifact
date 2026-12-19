@@ -1,0 +1,48 @@
+{
+ "study": "ARR RTS component ablation (post-submission, prospectively frozen)",
+ "finished_utc": "2026-11-27T02:04:08Z",
+ "preregistration_sha256": "94c82e19d054b2c24672f4d5eefb430072d87d04ab0ede709fc83b939ed02ebc",
+ "timing": {
+  "model_load_s": 210.8,
+  "score_C0_s": 96.8,
+  "score_C1_s": 96.9,
+  "score_C2_s": 117.0,
+  "score_C3_s": 181.0,
+  "score_C4_s": 180.7,
+  "score_C4N_s": 181.4,
+  "d1_s": 20.8,
+  "c5_rep1_s": 306.1,
+  "c5_rep2_s": 306.3
+ },
+ "versions": {
+  "vllm": "0.28.0",
+  "torch": "2.13.0",
+  "transformers": "5.16.1",
+  "tokenizers": "0.23.2"
+ },
+ "gpu": "NVIDIA H100 PCIe",
+ "slurm": {
+  "job_id": "1253463",
+  "node": "<COMPUTE_NODE>"
+ },
+ "engine": {
+  "dtype": "bfloat16",
+  "quantization": null,
+  "gpu_memory_utilization": 0.9,
+  "max_model_len": 10240,
+  "seed": 42,
+  "enforce_eager": false
+ },
+ "outputs": {
+  "c5_rep1.parquet": "46327c2ea121fb12b8fe58ca5411e1e1736d0d56520b17b0375bce56e491d0ac",
+  "c5_rep2.parquet": "6b9152d10809a1bbb614dbc449bf8c4f88a1b811fc34210993221ad96bac47fc",
+  "d1_original_seed_regeneration.parquet": "6d15afa47b10ac584e8d07e6a79b7672177b488cbd8007d36176af745f4faab0",
+  "margins_C0.parquet": "3f17708c7e65d2ebada01f9fdc82260d42f762b81999cef4d6644ed579249296",
+  "margins_C1.parquet": "386a7aa67aac62617477bcb2de77f0fd43a6c7133bd9b2b799b1aef25da94e1e",
+  "margins_C2.parquet": "273150559fc082d6ccad7b8d4e9360bf5e915a51ed937b1f9d61d3ff96a0b3be",
+  "margins_C3.parquet": "ce0dc12a32dd9aa4ef6c4fb2f51fb1e84e0d8d2421742cf4806ae1e6156f5b05",
+  "margins_C4.parquet": "289310ca320b7c913ae701530abf5077605dcdf13c949c44a1711fbcfc9b4538",
+  "margins_C4N.parquet": "72b255065061cd2e2b5ab60b67701c0da2187e1e2f6f4d6f1c57289eaa888514",
+  "scoring_inputs.parquet": "947d2f5be0cbcaef56b3d0a7526c1114fffd2ecf9caf502459f5f09db2faa0d5"
+ }
+}

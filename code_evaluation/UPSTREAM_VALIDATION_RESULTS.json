@@ -1,0 +1,26 @@
+{
+  "mbpp": {
+    "status": "PASS",
+    "tables_compared": 10,
+    "score_conditions": 19872,
+    "independent_tasks": 276,
+    "raw_request_audit_repeated": false,
+    "new_inference": false
+  },
+  "analysis": {
+    "status": "PASS",
+    "legacy_rows": 111888,
+    "legacy_complete_curves": 12312,
+    "calibration_tables_compared": 6,
+    "new_inference": false
+  },
+  "controls": {
+    "status": "PASS",
+    "synthetic_artifacts": 324,
+    "synthetic_metric_checks": 3888,
+    "synthetic_bootstrap_groups": 4,
+    "complete_code_control_curves": 1357,
+    "replication14_complete_curves": 224,
+    "scope": "Curve metrics and synthetic bootstrap; not original trace/token or truth-execution audits. The 14-task extension includes all-threshold and strict-threshold variants."
+  }
+}

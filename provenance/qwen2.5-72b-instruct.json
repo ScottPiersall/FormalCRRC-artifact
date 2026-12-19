@@ -1,0 +1,395 @@
+{
+ "note": "Sanitized provenance record for the Qwen2.5-72B-Instruct judge used in the prospectively specified scale extension (manuscript Tables 8, 34, 42; Appendix G.2). Every value is copied from the released records named in 'evidence'. Weight integrity was established at pin time (2026-10-14/15) on the compute cluster by comparing each shard's SHA-256 with the Hugging Face LFS hash; the weights and that cluster cache are not part of this release and were not re-hashed for it.",
+ "model_id": "Qwen/Qwen2.5-72B-Instruct",
+ "base_model": "Qwen/Qwen2.5-72B",
+ "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+ "tokenizer_revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+ "immutable_upstream": {
+  "tree": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct/tree/495f39366efef23836d0cfae4fbe635880d2be31",
+  "license": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct/blob/495f39366efef23836d0cfae4fbe635880d2be31/LICENSE"
+ },
+ "revision_rule": "The revision is the full commit hash the Hugging Face `main` ref of Qwen/Qwen2.5-72B-Instruct resolves to when the pre-flight runs. It is resolved once, recorded with its checksum in model_revision.json and model_revision.sha256 before the freeze, and used for both model and tokenizer. Inference loads that commit explicitly and refuses a branch name.",
+ "revision_resolved_at": "2026-10-14T23:40:34+00:00",
+ "license": {
+  "hub_tag": "other",
+  "LICENSE_sha256_at_revision": "8aff84e2629edb092f195c1d91bc368d8bb40eeb5fcedce2df19e405ee2cc876"
+ },
+ "files_at_revision_sha256": {
+  "config": "14ca217334fe0fd10148413592d68c99eeb33431ed89c1afa130fee560be2a29",
+  "generation_config_json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+  "tokenizer_json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "tokenizer_config_json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+  "vocab_json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+  "merges_txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+  "model_safetensors_index_json": "6c1d85cad4513d35273d05a4c7206c04b4c8aea0ebd35ef2b26cb88ec56dfe66"
+ },
+ "weights": {
+  "format": "safetensors",
+  "dtype_declared": "bfloat16",
+  "n_shards": 37,
+  "shard_files_total_bytes": 145412519312,
+  "index_total_size_tensor_bytes": 145412407296,
+  "parameter_count_if_bf16": 72706203648,
+  "pin_time_checks": {
+   "architecture_is_qwen2_causal_lm": true,
+   "declared_dtype_is_bfloat16": true,
+   "every_weight_file_matches_hub_lfs_sha256": true,
+   "no_quantization_config": true,
+   "no_quantized_files": true,
+   "repository_is_instruct_not_base": true,
+   "revision_is_full_commit_hash": true,
+   "weights_are_safetensors": true
+  },
+  "per_shard": {
+   "model-00001-of-00037.safetensors": {
+    "bytes": 3762345336,
+    "sha256_at_pin_time": "18d5d2b73010054d1c9fc4a1ba777d575e871b10f1155f3ae22481b7752bc425",
+    "hub_lfs_sha256": "18d5d2b73010054d1c9fc4a1ba777d575e871b10f1155f3ae22481b7752bc425"
+   },
+   "model-00002-of-00037.safetensors": {
+    "bytes": 3995200440,
+    "sha256_at_pin_time": "802a3abf41ccdeb01931c5e40eb177ea114a1c47f68cb251d75c2de0fe196677",
+    "hub_lfs_sha256": "802a3abf41ccdeb01931c5e40eb177ea114a1c47f68cb251d75c2de0fe196677"
+   },
+   "model-00003-of-00037.safetensors": {
+    "bytes": 3812769392,
+    "sha256_at_pin_time": "c3a2ab093723d4981dcc6b20c7f48c444ccd9d8572b59f0bf7caa632715b7d36",
+    "hub_lfs_sha256": "c3a2ab093723d4981dcc6b20c7f48c444ccd9d8572b59f0bf7caa632715b7d36"
+   },
+   "model-00004-of-00037.safetensors": {
+    "bytes": 3995183944,
+    "sha256_at_pin_time": "5f35d5475cc4730ca9a38f958f74b5322d28acbd4aec30560987ed12e2748d8f",
+    "hub_lfs_sha256": "5f35d5475cc4730ca9a38f958f74b5322d28acbd4aec30560987ed12e2748d8f"
+   },
+   "model-00005-of-00037.safetensors": {
+    "bytes": 3995183944,
+    "sha256_at_pin_time": "b7f066aef57e0fe29b516ef743fec7a90518151bd5a9df19263dfdee214dfe4d",
+    "hub_lfs_sha256": "b7f066aef57e0fe29b516ef743fec7a90518151bd5a9df19263dfdee214dfe4d"
+   },
+   "model-00006-of-00037.safetensors": {
+    "bytes": 3995200456,
+    "sha256_at_pin_time": "a1473de38b80322dae16603f76cf706509c0cf6bc4ef020b11f89272df89734c",
+    "hub_lfs_sha256": "a1473de38b80322dae16603f76cf706509c0cf6bc4ef020b11f89272df89734c"
+   },
+   "model-00007-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "e5ea29c1b8319f85b89aaa3ae801a6d291da8361dab5c6413a9d64b5970c960d",
+    "hub_lfs_sha256": "e5ea29c1b8319f85b89aaa3ae801a6d291da8361dab5c6413a9d64b5970c960d"
+   },
+   "model-00008-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "06550d13ac2049282536a364765f6f81855aa8b7d1cc9a0b1561675ddbbf1abc",
+    "hub_lfs_sha256": "06550d13ac2049282536a364765f6f81855aa8b7d1cc9a0b1561675ddbbf1abc"
+   },
+   "model-00009-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "e0a1998eb4c0d62c40858b96eaa9046c3af469cc8a7bd971a419a079b8ee67af",
+    "hub_lfs_sha256": "e0a1998eb4c0d62c40858b96eaa9046c3af469cc8a7bd971a419a079b8ee67af"
+   },
+   "model-00010-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "7efe4ecbd1f4368e3af4d0a1e02a731084948c928c1708b74e5ff62edd8e51b9",
+    "hub_lfs_sha256": "7efe4ecbd1f4368e3af4d0a1e02a731084948c928c1708b74e5ff62edd8e51b9"
+   },
+   "model-00011-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "cf12aa8e041c69bc8edfb94e811582e9080342f3b7ef438005d95a6d2148f97f",
+    "hub_lfs_sha256": "cf12aa8e041c69bc8edfb94e811582e9080342f3b7ef438005d95a6d2148f97f"
+   },
+   "model-00012-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "896275467b140f9a3447f5c7e7661d53b875287a46e434f98035d95215a18e1a",
+    "hub_lfs_sha256": "896275467b140f9a3447f5c7e7661d53b875287a46e434f98035d95215a18e1a"
+   },
+   "model-00013-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "091e0a428c3786c0fe75fb9f3445ea7173f0f6af35133a898bf817890d16bec3",
+    "hub_lfs_sha256": "091e0a428c3786c0fe75fb9f3445ea7173f0f6af35133a898bf817890d16bec3"
+   },
+   "model-00014-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "cdb3585244781534f601d22fbba8e2583fe0fc08d46846df86788bb08a4f9b9b",
+    "hub_lfs_sha256": "cdb3585244781534f601d22fbba8e2583fe0fc08d46846df86788bb08a4f9b9b"
+   },
+   "model-00015-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "8f6d40610c1470d4097c298a3ad6951ae06bf60458d743fb77be4b52753e0b9c",
+    "hub_lfs_sha256": "8f6d40610c1470d4097c298a3ad6951ae06bf60458d743fb77be4b52753e0b9c"
+   },
+   "model-00016-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "32b0cb30dcde0bd0a00c2191cd0ced6786aed1126b424e2827987d53cb412eb7",
+    "hub_lfs_sha256": "32b0cb30dcde0bd0a00c2191cd0ced6786aed1126b424e2827987d53cb412eb7"
+   },
+   "model-00017-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "9116ecb031259f72c2085de9c71591a592fb4c9590bedad42ef6dd0c6ca02de0",
+    "hub_lfs_sha256": "9116ecb031259f72c2085de9c71591a592fb4c9590bedad42ef6dd0c6ca02de0"
+   },
+   "model-00018-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "50c3e64805aefc412a2e3c24c9684e60cdfad5042a5879e237ed28c00a4323cd",
+    "hub_lfs_sha256": "50c3e64805aefc412a2e3c24c9684e60cdfad5042a5879e237ed28c00a4323cd"
+   },
+   "model-00019-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "9275ea7913f9f70c62ba13245318a196f04f8494336bc24f93f315a0a3a3d5b5",
+    "hub_lfs_sha256": "9275ea7913f9f70c62ba13245318a196f04f8494336bc24f93f315a0a3a3d5b5"
+   },
+   "model-00020-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "087dd3463d133700f2da7e9d8eb6a752cb4c3a9fcf968b2031f7c0a578e632f2",
+    "hub_lfs_sha256": "087dd3463d133700f2da7e9d8eb6a752cb4c3a9fcf968b2031f7c0a578e632f2"
+   },
+   "model-00021-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "cd59943f5e87c0ceb76cd5935d6ac5d37546a56ba922c6a0f32aef6ca69c2551",
+    "hub_lfs_sha256": "cd59943f5e87c0ceb76cd5935d6ac5d37546a56ba922c6a0f32aef6ca69c2551"
+   },
+   "model-00022-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "0e873a7920f6dc3cb7d77ea3461b5347f3cd4fd7d959d7031fd887cee774125d",
+    "hub_lfs_sha256": "0e873a7920f6dc3cb7d77ea3461b5347f3cd4fd7d959d7031fd887cee774125d"
+   },
+   "model-00023-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "6893234eee631eba0f2369a3662b06abbd6a3ffb3a071df270764b01cdece9d6",
+    "hub_lfs_sha256": "6893234eee631eba0f2369a3662b06abbd6a3ffb3a071df270764b01cdece9d6"
+   },
+   "model-00024-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "be18adbce7138854a03ce67c6d24b4b0335569469d75674d89a7c35bf1b1a94b",
+    "hub_lfs_sha256": "be18adbce7138854a03ce67c6d24b4b0335569469d75674d89a7c35bf1b1a94b"
+   },
+   "model-00025-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "b49167af857270e82644d70b5cb15bcc16fff110cecdc002019b086881653795",
+    "hub_lfs_sha256": "b49167af857270e82644d70b5cb15bcc16fff110cecdc002019b086881653795"
+   },
+   "model-00026-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "5c31de1f4370b1f5f151e6f1a0bbc3916fbc1efbaed4086ed503e9c85876762f",
+    "hub_lfs_sha256": "5c31de1f4370b1f5f151e6f1a0bbc3916fbc1efbaed4086ed503e9c85876762f"
+   },
+   "model-00027-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "9007ad8b748efd183aac5da812827af95ed06fb885aa986ed8d539d3f46c71b4",
+    "hub_lfs_sha256": "9007ad8b748efd183aac5da812827af95ed06fb885aa986ed8d539d3f46c71b4"
+   },
+   "model-00028-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "b66cf1a6d0017bb135f39062ff833f2e24fdf376ed4298e5cb866a1dc72803a0",
+    "hub_lfs_sha256": "b66cf1a6d0017bb135f39062ff833f2e24fdf376ed4298e5cb866a1dc72803a0"
+   },
+   "model-00029-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "9302f5f8a35c25dffe27e0a34ba50c41dd98f79c612e5012f321e4ca906fab0f",
+    "hub_lfs_sha256": "9302f5f8a35c25dffe27e0a34ba50c41dd98f79c612e5012f321e4ca906fab0f"
+   },
+   "model-00030-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "7b73b03e07b9d452b4728ae2ded5ad71f7f4c135fcb8d266286275852c68f3d4",
+    "hub_lfs_sha256": "7b73b03e07b9d452b4728ae2ded5ad71f7f4c135fcb8d266286275852c68f3d4"
+   },
+   "model-00031-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "c62718790b43c5f780502ea421adb5e70f9192a972713ca7e628eb5c4f1e759b",
+    "hub_lfs_sha256": "c62718790b43c5f780502ea421adb5e70f9192a972713ca7e628eb5c4f1e759b"
+   },
+   "model-00032-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "8b3e9f57b1e1a437ec54d9ef88ebd2b256b323f968f0de526fe4815a39e813f8",
+    "hub_lfs_sha256": "8b3e9f57b1e1a437ec54d9ef88ebd2b256b323f968f0de526fe4815a39e813f8"
+   },
+   "model-00033-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "8972bac3d98c35003329d695b1867a2e87a7938918773eef7cd62bfe21331eeb",
+    "hub_lfs_sha256": "8972bac3d98c35003329d695b1867a2e87a7938918773eef7cd62bfe21331eeb"
+   },
+   "model-00034-of-00037.safetensors": {
+    "bytes": 3995200464,
+    "sha256_at_pin_time": "0762d964ad4abe025edfd986db3798c88c1199b1e8105fb027f765909dbb07b3",
+    "hub_lfs_sha256": "0762d964ad4abe025edfd986db3798c88c1199b1e8105fb027f765909dbb07b3"
+   },
+   "model-00035-of-00037.safetensors": {
+    "bytes": 3812769424,
+    "sha256_at_pin_time": "84b7078fc68cdb4992a6de10bfb666117a32a8f6e7aef7a132b7033d83ec1d05",
+    "hub_lfs_sha256": "84b7078fc68cdb4992a6de10bfb666117a32a8f6e7aef7a132b7033d83ec1d05"
+   },
+   "model-00036-of-00037.safetensors": {
+    "bytes": 3995183968,
+    "sha256_at_pin_time": "ecfb653ff282bbde48fc27ec9680e82b4b4c51a9d5227a8a4c2c6797855110e8",
+    "hub_lfs_sha256": "ecfb653ff282bbde48fc27ec9680e82b4b4c51a9d5227a8a4c2c6797855110e8"
+   },
+   "model-00037-of-00037.safetensors": {
+    "bytes": 3460317640,
+    "sha256_at_pin_time": "d9e727663a5f18259d0cba4efaad8145732ea9f9c6794d5ef63a3ef1687768a1",
+    "hub_lfs_sha256": "d9e727663a5f18259d0cba4efaad8145732ea9f9c6794d5ef63a3ef1687768a1"
+   }
+  }
+ },
+ "run": {
+  "status": "COMPLETE",
+  "finished_at": "2026-10-15T17:37:51+00:00",
+  "partition": "DAY3_TEST",
+  "protocol": "immediate_next_token_readout",
+  "scoring_method": "single_token_next_logit",
+  "dtype": "bfloat16",
+  "quantization": "none",
+  "batch_size": 1,
+  "label_tokenization": {
+   "differs_from_naive_encoding": false,
+   "label_met": "A",
+   "label_not_met": "B",
+   "met_token_ids": [
+    32
+   ],
+   "naive_met_token_ids": [
+    32
+   ],
+   "naive_not_met_token_ids": [
+    33
+   ],
+   "not_met_token_ids": [
+    33
+   ],
+   "scoring_method": "single_token_next_logit",
+   "single_token_equivalence": true
+  },
+  "hardware": {
+   "gpu_count": 2,
+   "parallelism": "layer-wise model placement across 2 GPUs on one node via transformers device_map='auto' (Accelerate big-model inference); no tensor parallelism, no pipelining of micro-batches, no offload"
+  },
+  "completeness": {
+   "carried_from_partial": 0,
+   "completed": 2916,
+   "duplicates": 0,
+   "failed": 0,
+   "missing": 0,
+   "planned": 2916,
+   "scored_this_invocation": 2916
+  },
+  "amendments_in_force": 1
+ },
+ "bindings_sha256": {
+  "chat_template": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "prompt_template": "e5f3c5ba3dfd1ccaca0655307d8ad254598a17184c7ae40dfde63c1f660cae14",
+  "prompt_manifest_file": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+  "dataset_file": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+  "raw_scores": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4",
+  "model_revision_record": "1096efc011bbae92bd27bb7ddeb690be4010a132d1bbf3935e8e2ecdb69eaa09",
+  "preregistration": "69e71d81bbef795e04d974b2c92672cf14678395bf22963da431bad41e6aa3f1",
+  "inference_source_tree": "9132437abc3bcd88dc3dae7072b7118ec41d83e32a1fee45e526afbf3e031b57",
+  "analysis_code_tree": "2f635e8c2dd4ae890025633e34a3aad4018dea4ccea43af683c8d214236cfa8f"
+ },
+ "pairing": {
+  "rendered_prompts_byte_identical_to_14b": true,
+  "row_integrity_checks": {
+   "324_unique_artifacts": true,
+   "all_scores_finite": true,
+   "artifact_ids_identical_to_32b": true,
+   "artifact_ids_match_s3_panel": true,
+   "decision_agrees_with_margin_sign": true,
+   "every_row_status_scored": true,
+   "exactly_2916_rows": true,
+   "inference_order_identical_to_14b": true,
+   "margin_is_met_minus_not_met": true,
+   "nine_thresholds_per_artifact": true,
+   "no_duplicate_rows": true,
+   "prompt_ids_match_s3_panel": true,
+   "prompt_token_counts_identical_to_14b": true,
+   "rendered_prompts_byte_identical_to_14b": true,
+   "revision_is_frozen_revision": true,
+   "single_revision": true,
+   "single_scoring_method": true,
+   "threshold_ordering_identical_to_32b": true
+  },
+  "historical_scale_runs_rehashed": {
+   "14b": true,
+   "32b": true,
+   "7b": true
+  }
+ },
+ "evidence": {
+  "reproduction/artifacts/qwen72_scale_extension/model_revision.json": {
+   "release_sha256": "1096efc011bbae92bd27bb7ddeb690be4010a132d1bbf3935e8e2ecdb69eaa09",
+   "frozen_sha256": "1096efc011bbae92bd27bb7ddeb690be4010a132d1bbf3935e8e2ecdb69eaa09"
+  },
+  "reproduction/artifacts/qwen72_scale_extension/preregistration.json": {
+   "release_sha256": "bd49d64e280b231064bad553a3326055b189c4d1c394644cb6b96e82f47d4f39",
+   "frozen_sha256": "69e71d81bbef795e04d974b2c92672cf14678395bf22963da431bad41e6aa3f1"
+  },
+  "reproduction/artifacts/qwen72_scale_extension/results_72b_run.json": {
+   "release_sha256": "9d03b63b48b3e458d0482adc56c10d180f330d4b6ef491db74ba05acf02ad2bb",
+   "frozen_sha256": "a0935f3d0be949ef2f4077b2414d8279e18ea99d18e143ecf5f429554853081d"
+  },
+  "reproduction/artifacts/qwen72_scale_extension/run_manifest.json": {
+   "release_sha256": "92f9aefbb3d04dc83e7d9dd5c0aa53671ff5eeab7291a06b13a2f9a8af2fafe3",
+   "frozen_sha256": "560b118de3fb92dc9bd4fa940d1c349837becb500b7e6f407de0ef4db1d86955"
+  },
+  "reproduction/artifacts/qwen72_scale_extension/amendment_001.json": {
+   "release_sha256": "3ee3b195a0a5191926a85fe15bb7298fbc0c217fd5c0217c65cb31ea486ec649",
+   "frozen_sha256": "ace9590a8f4b73be48c535938a37b6b9ac844da24220af2075574034ead7c7f6"
+  },
+  "reproduction/artifacts/qwen72_scale_extension/results_72b.parquet": {
+   "release_sha256": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4",
+   "frozen_sha256": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4"
+  }
+ },
+ "verification_for_this_release": {
+  "date": "2026-12-19",
+  "checks": [
+   {
+    "check": "revision identical in model_revision.json, run record, manifest",
+    "result": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "tokenizer revision identical",
+    "result": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "model_revision.json bytes = hash bound in run record",
+    "result": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "preregistration.json bytes = hash bound in run record",
+    "result": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "released raw score file hashes to raw_scores_sha256",
+    "result": "PASS",
+    "detail": "['results_72b.parquet']"
+   },
+   {
+    "check": "37 shards; each file size == hub size; each pin-time SHA-256 == hub LFS SHA-256",
+    "result": "PASS",
+    "detail": "shard files total 145412519312 bytes; index total_size (tensor data) 145412407296"
+   },
+   {
+    "check": "pin-time per-shard check recorded true",
+    "result": "PASS",
+    "detail": "fields per shard: ['bytes', 'hub_bytes', 'hub_lfs_sha256', 'matches_hub', 'sha256']"
+   },
+   {
+    "check": "completeness 2916/2916, no failures",
+    "result": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "row integrity PASS (ids identical to 32b)",
+    "result": "PASS",
+    "detail": ""
+   },
+   {
+    "check": "private original model_revision.json hash = run record binding",
+    "result": "PASS",
+    "detail": ""
+   }
+  ],
+  "upstream": "Hugging Face model API for this repository returned this revision as an existing commit, and LICENSE at the revision hashed to the recorded value (read-only lookup)."
+ }
+}

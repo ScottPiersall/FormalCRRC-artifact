@@ -1,0 +1,52 @@
+[
+  {
+    "name": "MbppPlus-v0.2.0.jsonl.gz",
+    "url": "https://github.com/evalplus/mbppplus_release/releases/download/v0.2.0/MbppPlus.jsonl.gz",
+    "time_utc": "2026-09-14T16:17:12.458373+00:00",
+    "status": "directly_verified",
+    "http_status": 200,
+    "bytes": 336032,
+    "etag": "\"0x8DC5EBBE43DAB9F\"",
+    "sha256": "af43697e8791c4c149bdfd6b489d8b5412507551ac20e28a439f650b8225db63",
+    "uncompressed_bytes": 2592369,
+    "uncompressed_sha256": "b54e762755248ca411b523c917fa9f93c07b5ff2966bf60b3917b853926a3dad"
+  },
+  {
+    "name": "mbpp_README.md",
+    "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
+    "time_utc": "2026-09-14T16:17:13.438993+00:00",
+    "status": "directly_verified",
+    "http_status": 200,
+    "bytes": 1422,
+    "etag": "\"4b4821ba08600f81afe9162a9928a56de2b747be25c9bfab3c5c1f69b7374d51\"",
+    "sha256": "02d63a4ffdad806c3c87b5ea2aa91e946f6eec0c2869643b09831650883f41be"
+  },
+  {
+    "name": "evalplus_LICENSE",
+    "url": "https://raw.githubusercontent.com/evalplus/evalplus/e5d0ed0bab96280b60b637ec7f15b5e4841b0cb2/LICENSE",
+    "time_utc": "2026-09-14T16:17:13.973741+00:00",
+    "status": "directly_verified",
+    "http_status": 200,
+    "bytes": 11558,
+    "etag": "\"875d9bf7a4764f4ee27c86c5f21f41b33146e62726de39ebc9c60f4925681daf\"",
+    "sha256": "fcc1f77fe5443b21bfc4dfcc3d66f7654f599b91582df771850e5e876986a103"
+  },
+  {
+    "name": "mbpp_release.json",
+    "url": "https://api.github.com/repos/evalplus/mbppplus_release/releases/tags/v0.2.0",
+    "time_utc": "2026-09-14T16:17:14.110429+00:00",
+    "status": "directly_verified",
+    "http_status": 200,
+    "bytes": 6083,
+    "etag": "W/\"51e11b6cfcfa876e53371b6a23d5f8b2c605c869686bdf153c9332d8e1cae9b9\"",
+    "sha256": "51e11b6cfcfa876e53371b6a23d5f8b2c605c869686bdf153c9332d8e1cae9b9"
+  },
+  {
+    "name": "mbpp_dataset_card.md",
+    "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/raw/main/README.md",
+    "sha256": "6377d5c76ba46b9e650daa6d5eb592e671c9b15586e39f23f50ed9bf2ac54cf6",
+    "bytes": 9058,
+    "status": "directly_verified",
+    "time_utc": "2026-09-14T16:41:46.379780+00:00"
+  }
+]

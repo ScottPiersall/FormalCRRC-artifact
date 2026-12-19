@@ -1,0 +1,48 @@
+{
+ "P0": {
+  "requests": 2916,
+  "records": 2916,
+  "http_ok": 2916,
+  "valid": 2916,
+  "extraction_success": 1.0,
+  "status": {
+   "ok": 2916
+  },
+  "finish_reasons": {
+   "stop": 2916
+  },
+  "refusals": 0,
+  "truncated": 0,
+  "returned_models": {
+   "gpt-5.5-2026-04-23": 2916
+  },
+  "retried_requests": 0,
+  "prompt_tokens": 591084,
+  "completion_tokens": 11664,
+  "reasoning_tokens": 0,
+  "cost_usd": 3.3053
+ },
+ "P1": {
+  "requests": 2916,
+  "records": 2916,
+  "http_ok": 2916,
+  "valid": 2916,
+  "extraction_success": 1.0,
+  "status": {
+   "ok": 2916
+  },
+  "finish_reasons": {
+   "stop": 2916
+  },
+  "refusals": 0,
+  "truncated": 0,
+  "returned_models": {
+   "gpt-5.5-2026-04-23": 2916
+  },
+  "retried_requests": 0,
+  "prompt_tokens": 728136,
+  "completion_tokens": 226059,
+  "reasoning_tokens": 0,
+  "cost_usd": 10.4225
+ }
+}

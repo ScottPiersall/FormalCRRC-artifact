@@ -1,0 +1,10 @@
+{
+ "frozen_utc": "2026-11-27T05:36:44Z",
+ "protocol_sha256": "041f0176a091086f4fb9cdc39d6482f1b334ff451fa022aed15e1138e10ae791",
+ "amendments": 0,
+ "files": {
+  "requests.json": "5a4f304ff939e0184518fb5917b94c9e4aa64e1e6794e49bcf9241f93fab6d8e",
+  "model_inventory.json": "2e1fc8b4214f94bbfad64854733701484a21bf5ea121d5b9d5fe4fe196032834",
+  "preflight.json": "6a82cef21895eaf293f06aba5805612102bfe28ac145528e06fd36e0e1edc90e"
+ }
+}

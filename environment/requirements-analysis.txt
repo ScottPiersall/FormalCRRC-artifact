@@ -1,0 +1,7 @@
+# Versions used to validate the CPU-only reproduction (Python 3.11.16).
+numpy==2.4.6
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.17.1
+matplotlib==3.11.1
+pytest==8.3.5

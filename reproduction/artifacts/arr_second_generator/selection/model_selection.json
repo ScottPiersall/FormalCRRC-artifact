@@ -1,0 +1,41 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2D: second-generator MBPP+ sensitivity study",
+ "recorded_utc": "2026-11-27T05:22:10Z",
+ "outcomes_seen": "NONE. No Phase 2D generation, truth execution or judge inference has been run. Selection used only model metadata, licences, and revisions already recorded in this project.",
+ "hard_criteria": {
+  "G1": "open-weight instruction-tuned general or code-capable checkpoint",
+  "G2": "outside the Mistral and Qwen families (original generator Mistral-7B; fixed judge Qwen2.5-14B)",
+  "G3": "comparable size to Mistral-7B-Instruct-v0.3 (7.25B): 7-14B",
+  "G4": "documented Python/code capability on the model card",
+  "G5": "native chat template supporting a user-only turn with add_generation_prompt",
+  "G6": "licence permitting research use and publication of generated outputs",
+  "G7": "pinned revision; bf16 on one H100; HF Transformers 5.16.1 support (original generation engine)"
+ },
+ "ranking_rule": "Among candidates passing G1-G7: (1) closest total parameter count to 7.25B; (2) revision already pinned and verified in this project (provenance); (3) lexicographic repo id. Expected partial yield and any performance figure are NOT criteria.",
+ "ranked_candidates": [
+  {
+   "rank": 1,
+   "id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "params_b": 8.03,
+   "licence": "Llama 3.1 Community License (research use and publication permitted; not OSI)",
+   "provenance": "same revision as the paper's S3 judge run; cached on Cluster",
+   "gated": "yes (already cached; HF token available if needed)"
+  },
+  {
+   "rank": 2,
+   "id": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "params_b": 9.24,
+   "licence": "Gemma Terms of Use",
+   "provenance": "same revision as the paper's S3 judge run; cached on Cluster",
+   "gated": "yes (already cached)"
+  }
+ ],
+ "considered_not_ranked": "Apache/MIT 7-14B instruct models (e.g. IBM Granite 8B, OLMo-2 7B, Phi-4 14B) would need new downloads and lack project provenance; ranked below by criterion (2). Recorded for transparency.",
+ "selected": "meta-llama/Llama-3.1-8B-Instruct",
+ "selected_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "selection_approved_by_author": "2026-11-27 (decision recorded in AUTHORIZATION_RECORD.md)",
+ "fallback": "google/gemma-2-9b-it only after a documented pre-outcome technical failure, with author approval and a new dated freeze",
+ "note": "Llama-3.1-8B-Instruct was a JUDGE in the paper's synthetic S3 study; here it is only the code GENERATOR. The judge remains Qwen2.5-14B-Instruct @ cf98f3b3."
+}

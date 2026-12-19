@@ -1,0 +1,17 @@
+judge,expected_endpoint_transition,translation_reachable,count
+Gemma-2-9B,True,True,42
+Gemma-2-9B,True,False,26
+Gemma-2-9B,False,True,132
+Gemma-2-9B,False,False,88
+Llama-3.1-8B,True,True,0
+Llama-3.1-8B,True,False,0
+Llama-3.1-8B,False,True,78
+Llama-3.1-8B,False,False,210
+Mistral-7B,True,True,24
+Mistral-7B,True,False,19
+Mistral-7B,False,True,72
+Mistral-7B,False,False,173
+Qwen2.5-14B,True,True,85
+Qwen2.5-14B,True,False,11
+Qwen2.5-14B,False,True,53
+Qwen2.5-14B,False,False,139

@@ -1,0 +1,46 @@
+{
+ "amendment": "A1",
+ "recorded_utc": "2026-11-27T00:58:00Z",
+ "materiality": "NON-MATERIAL (implementation only). No change to conditions, inputs, contexts, label tokens, engine settings, sampling, seeds, endpoints, tests, materiality rule, missing-data rules or analysis code. Frozen preregistration (sha256 94c82e19d054b2c24672f4d5eefb430072d87d04ab0ede709fc83b939ed02ebc) and every frozen file are unchanged and still verified by the frozen cluster_run.py.",
+ "outcomes_observed_before_amendment": "NONE. Job 1251080 failed at the first vLLM request (C0, 0/5832 prompts rendered); out/ contained only preflight.json and scoring_inputs.parquet. No margin, trace or comparison was produced.",
+ "failure": {
+  "slurm_job": "1251080",
+  "node": "<COMPUTE_NODE>",
+  "freeze_verified_line": "freeze verified: 2026-11-26T19:50:17Z sha 94c82e19d054b2c24672f4d5eefb430072d87d04ab0ede709fc83b939ed02ebc",
+  "error": "TypeError: Object of type <class 'numpy.int64'> is not serializable (vllm/v1/serial_utils.py enc_hook, via cluster_run.py line 83 score_pairs -> llm.generate)",
+  "cause": "token ids read back from scoring_inputs.parquet are numpy.int64 arrays; vLLM 0.28 msgspec serialization of TokensPrompt requires Python int. The preflight scored in-memory Python lists and so did not exercise this path.",
+  "secondary": "the main process raised at ~15:14 EST but the vLLM EngineCore subprocess kept the job alive with an idle GPU until it was cancelled at 19:52:04 EST (scancel by the authors' agent)."
+ },
+ "change": "New launcher cluster_run_a1.py: (1) wraps vllm.inputs.TokensPrompt to cast prompt_token_ids element-wise to Python int (values identical); (2) ends the process with os._exit on any exception. It then executes the frozen cluster_run.py unmodified via runpy. Revision 2: vLLM (LLM, SamplingParams, vllm.entrypoints.llm) is imported fully before the wrapper is installed, so vLLM internals bind the original TypedDict and only cluster_run.py's own import picks up the wrapper.",
+ "launcher_sha256": "8be53e16f6630a7c0cba7e4c407e732f077b60d818b8b5328741712dcf03071a",
+ "frozen_cluster_run_sha256": "f96f245caa75ed19f4085eb3d17124afb0749ddc9b75f96c5cebb98995ccbf0f",
+ "slurm_script": "slurm/arr_rts_run_a1.sbatch",
+ "author_approval": "Not required under the brief (non-material). Disclosed to the author in the session; reported in the results and integrity reports.",
+ "revision": 2,
+ "revised_utc": "2026-11-27T01:40:00Z",
+ "revision_history": [
+  {
+   "revision": 1,
+   "launcher_sha256": "53f5e8624ce6494200530cb5366443f35acfd7a37d20d177ad51c7fab82e2a0a",
+   "recorded_utc": "2026-11-27T00:58:00Z",
+   "attempts": [
+    {
+     "job": "1253317",
+     "node": "<COMPUTE_NODE>",
+     "result": "FAILED at 0s in the shared report_node check: nvidia-smi 'No devices were found' (node GPU unusable); no Python executed"
+    },
+    {
+     "job": "1253321",
+     "node": "<COMPUTE_NODE>",
+     "result": "FAILED at 0s, same node-GPU failure; no Python executed"
+    },
+    {
+     "job": "1253359",
+     "node": "<COMPUTE_NODE>",
+     "result": "A1 and freeze verified; then FAILED while importing vLLM (before model load): the TokensPrompt wrapper was installed before vLLM's own modules were imported, and vllm/renderers/inputs/preprocess.py uses TokensPrompt in a type union at import time ('unsupported operand type(s) for |'). No margins or traces produced."
+    }
+   ]
+  }
+ ],
+ "slurm_note": "Nodes <COMPUTE_NODE> and <COMPUTE_NODE> are excluded at submission (no usable GPU), in addition to the original exclusions."
+}

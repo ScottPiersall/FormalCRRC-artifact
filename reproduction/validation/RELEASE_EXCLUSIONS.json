@@ -1,0 +1,235 @@
+{
+ "note": "Files listed in frozen records but not distributed in the public release. Recorded hashes are copied from the frozen records. The excluded files are retained unchanged in the authors' private archive. validation/verify_frozen_inventories.py checks this register against the frozen records.",
+ "excluded_files": {
+  "artifacts/qwen_scale_ablation/infrastructure_logs/README.json": {
+   "recorded_sha256": "550027667b57f94ed905179dbe11ac4b898e3b04430760df89e7baf96721c4af",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/infra_sacct.txt": {
+   "recorded_sha256": "571b17cf37c82cef4951184b5f5e30cbda66de6857a8810df1554399692b0109",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898710.err": {
+   "recorded_sha256": "ac2072bb9ee7d97fb2223ed2934fb38b30277ae07dd0d3e1b5719cc949e84b5b",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898710.out": {
+   "recorded_sha256": "a3b4235637d44c17ea44ac5fb5df433c4a0a8a84336589c4aa8893b0577639cd",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898711.err": {
+   "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898711.out": {
+   "recorded_sha256": "96a2d8599f4eafa79cf92bda0fa1e20447d9392530903965d05b1b6fc54e3af4",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898712.err": {
+   "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898712.out": {
+   "recorded_sha256": "0a0da04c2063aba8fc1b068c9cf926a05a29d6220674739bc65ec8b77e069038",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898715.err": {
+   "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/infrastructure_logs/qwen_scale_preflight_898715.out": {
+   "recorded_sha256": "e77fb3403a2f351986390d45d4aeef31e97fb633fc4afca3b74ec8d9e3a28bbd",
+   "reason": "operational cluster log (scheduler accounting / preflight output with site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/job_logs/jobs_sacct.txt": {
+   "recorded_sha256": "3f92f1c7d83b0b5d94b85e85fb5c0c3b1434875de6799475d3252f752b6a2fe1",
+   "reason": "operational cluster job log (site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/job_logs/qwen_scale_infer_898739.out": {
+   "recorded_sha256": "04ee46c03ed2b9fbb47794a8453a914cfc200e53de9d6e2cf7e8991c08636731",
+   "reason": "operational cluster job log (site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/job_logs/qwen_scale_infer_898740.out": {
+   "recorded_sha256": "59cae3a6dbbc68c4f373fdb3e5301ef15206d1b6a2bbd258e3a879226a667d3d",
+   "reason": "operational cluster job log (site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "artifacts/qwen_scale_ablation/job_logs/qwen_scale_preflight_898731.out": {
+   "recorded_sha256": "c799a75faf30599ac5a35bf5624590b3266bd5ad7e8ee7075cf6d0cc93afd01f",
+   "reason": "operational cluster job log (site-specific host, account and path names); withheld for infrastructure privacy",
+   "referenced_by": [
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json"
+   ]
+  },
+  "docs/DAY2_RATIONALE.md": {
+   "recorded_sha256": "599f44631efd227d627da893d38ec9b152b1472c135943d64d21aaf0472ecaa3",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/day3/prior_experiments_manifest.json",
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day2/integrity_manifest.json"
+   ]
+  },
+  "docs/DAY3_RATIONALE.md": {
+   "recorded_sha256": "e18c67b003c71913170b8b4deeec9f69afb8b805948430721f866d0cdcb2a624",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day3/integrity_manifest.json"
+   ]
+  },
+  "docs/FORMALCRRC_DAY1_SPEC.md": {
+   "recorded_sha256": "49e3cb986135ff603a519cee8c83c6a0ecbc9a11faf55727986d0fd7475a3dec",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/day2/day1_baseline_manifest.json",
+    "artifacts/day3/prior_experiments_manifest.json",
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day1/integrity_manifest.json"
+   ]
+  },
+  "docs/LINEAGE.md": {
+   "recorded_sha256": "6fa8f0eb504c180c32e7c9fe6c531b47c2dfa8b4f198a4f05669ee02a944e745",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/day2/day1_baseline_manifest.json",
+    "artifacts/day3/prior_experiments_manifest.json",
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day1/integrity_manifest.json"
+   ]
+  },
+  "docs/NOVELTY_BOUNDARIES.md": {
+   "recorded_sha256": "617d96f2956c02d96371e7e5d4ccf10b50bc49bef882f2e88fce0dec78c0df3b",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/day2/day1_baseline_manifest.json",
+    "artifacts/day3/prior_experiments_manifest.json",
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day1/integrity_manifest.json"
+   ]
+  },
+  "docs/NOVELTY_BOUNDARIES_DAY2.md": {
+   "recorded_sha256": "a2589a711d45df5a4be215006e2c32b5b839adf2c3fec2f0ab3371600e30ef49",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/day3/prior_experiments_manifest.json",
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day2/integrity_manifest.json"
+   ]
+  },
+  "docs/NOVELTY_BOUNDARIES_DAY3.md": {
+   "recorded_sha256": "ee5b35004646b7aafaa39432cb43fc53a200a54c8313146ccf44948d8c4542b3",
+   "reason": "internal research design note (study rationale, lineage, novelty boundaries); not needed to recompute any reported number; withheld as unpublished internal material",
+   "referenced_by": [
+    "artifacts/labelswap/frozen_record_fingerprint.json",
+    "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen_scale_ablation/frozen_record_fingerprint.json",
+    "artifacts/qwen72_scale_extension/frozen_record_fingerprint.json",
+    "artifacts/day3/integrity_manifest.json"
+   ]
+  }
+ },
+ "withheld_link_targets": {
+  "docs/DEVLOG.md": "internal development log, linked from two frozen audit documents; not distributed (unpublished internal material; not cited by any frozen record)"
+ },
+ "deselected_tests": {
+  "note": "These eight frozen tests stop at the first absent excluded file. They are deselected ONLY in the public test route (run by reproduce_all.py); the same inventories are checked by verify_frozen_inventories.py. No other test is skipped, and no test or assertion is edited. In the authors' complete archive all eight pass.",
+  "tests": {
+   "tests/test_day1_immutability.py::TestBaselineManifest::test_day1_files_are_unchanged": {
+    "frozen_record": "artifacts/day2/day1_baseline_manifest.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_labelswap.py::TestFrozenRecordImmutability::test_every_protected_file_still_hashes_as_recorded": {
+    "frozen_record": "artifacts/labelswap/frozen_record_fingerprint.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_labelswap.py::TestFrozenRecordImmutability::test_combined_fingerprint_is_unchanged": {
+    "frozen_record": "artifacts/labelswap/frozen_record_fingerprint.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_poststudy_baselines.py::TestFrozenFilesUnchanged::test_day1_and_day2_files_still_hash_as_recorded": {
+    "frozen_record": "artifacts/day3/prior_experiments_manifest.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_poststudy_baselines.py::TestFrozenFilesUnchanged::test_day3_files_still_hash_as_recorded": {
+    "frozen_record": "artifacts/day3/integrity_manifest.json + artifacts/day3/prior_experiments_manifest.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_prior_immutability.py::TestPriorManifest::test_nothing_changed": {
+    "frozen_record": "artifacts/day3/prior_experiments_manifest.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_reasoning_anchor.py::TestFrozenRecordIntegrity::test_stored_fingerprint_matches_when_present": {
+    "frozen_record": "artifacts/reasoning_anchor/frozen_record_fingerprint.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   },
+   "tests/test_rts_ablation.py::TestFrozenRecord::test_stored_fingerprint_matches_when_present": {
+    "frozen_record": "artifacts/reason_then_score_ablation/frozen_record_fingerprint.json",
+    "replaced_by": "validation/verify_frozen_inventories.py"
+   }
+  }
+ }
+}

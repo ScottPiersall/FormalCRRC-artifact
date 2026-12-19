@@ -1,0 +1,242 @@
+{
+  "analysis_code": {
+    "files": {
+      "scripts/analyze_labelswap.py": "b84e50a3922c5906324d88d5c75132a31b113517f7a0be322b7a15a4a4442ec7",
+      "scripts/figures_labelswap.py": "a13829af48443d827eef942163badde75d6301277757bd86f63f38e5c0ec7acf",
+      "scripts/freeze_labelswap_preregistration.py": "d0ff89a8fc49610e541add9dc347ce759b4c9a8b0727581c5f3145f0fdef99ad",
+      "scripts/run_labelswap_inference.py": "c066e8c691fe136aa45e323920d3d4a282aac32cbbc6ee8e5506035ec222849f",
+      "scripts/verify_labelswap_integrity.py": "0fab1104c2bc77afad69d5c185990e4b2a774dfbee7389d1c3db5dadc4959d1d",
+      "scripts/verify_labelswap_ready.py": null,
+      "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+      "src/formalcrrc/day2.py": "5b61a03e18610a3cd646fad4028f89e0c3b95056297c33caf1c89782d087de32",
+      "src/formalcrrc/day3.py": "213fcd331a67d73b8ec5cdcd30dafa778da9b7d22107c8cd756b8a6ada713cc5",
+      "src/formalcrrc/labelswap.py": "7f98608a13441591bf45e965ccc72dbadf4c6951c298292e2a4e99f562019f17",
+      "src/formalcrrc/labelswap_bootstrap.py": "97336b513eebf00c9a67ec1461f695ed8cd6c3af9e07391bacd6faa2aecc2985",
+      "src/formalcrrc/labelswap_config.py": "ea9216ddae43262378a269e7cbe4a1ec15e82df7b61e788fd8bb500630334abe",
+      "src/formalcrrc/predicates.py": "5c119021ffa69d2dc875bb931a249e5f12811fda791227bc0716cb075fc56b68",
+      "src/formalcrrc/prompts.py": "a5350ba6687fecb2d7526677bb31ad12373df58064e1096d1a15603a03308dd4",
+      "src/formalcrrc/provenance.py": "34e1c06f91514642b0bcc1beb946997ad275d2b69030f80d83b6e7df9920bd55",
+      "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4"
+    },
+    "tree_sha256": "208814428f7a0522781ef9b1319c6021874dba1f42046266d4992b123651ead8"
+  },
+  "checks": {
+    "combined_fingerprint_matches": true,
+    "day3_inputs_read_only": true,
+    "frozen_record_byte_identical": true,
+    "new_files_additive_only": true,
+    "panel_complete": true,
+    "test_suite_passes": true
+  },
+  "day3_read_only": {
+    "inputs": [
+      {
+        "live_sha256": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+        "path": "artifacts/day3/test_dataset.parquet",
+        "recorded_sha256": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "ec5a1408c6acba75daf9e8c84680c099262aa68f106dd2803437e54482837c0b",
+        "path": "artifacts/day3/test_manifest.json",
+        "recorded_sha256": "ec5a1408c6acba75daf9e8c84680c099262aa68f106dd2803437e54482837c0b",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+        "path": "artifacts/day3/prompt_manifest.parquet",
+        "recorded_sha256": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "92bd497304986aa25ee1fb71890dd379c13f31c22e33a7d44db7d19b158bfad3",
+        "path": "artifacts/day3/model_provenance.json",
+        "recorded_sha256": "92bd497304986aa25ee1fb71890dd379c13f31c22e33a7d44db7d19b158bfad3",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "2879a3cdd2374f7d2ef654b41a7dc38836746e71be704cbe4a0c759e4f7f034a",
+        "path": "artifacts/day3/metrics_by_artifact.parquet",
+        "recorded_sha256": "2879a3cdd2374f7d2ef654b41a7dc38836746e71be704cbe4a0c759e4f7f034a",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6",
+        "path": "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet",
+        "recorded_sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "d55212c8a22a5b0a00c30145876d41f1431be6d8ebb08fd5b1d817dd6016dffb",
+        "path": "artifacts/day3/raw_scores/llama3_1_8b_instruct.parquet",
+        "recorded_sha256": "d55212c8a22a5b0a00c30145876d41f1431be6d8ebb08fd5b1d817dd6016dffb",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "0c37b53d0f3daab70ec5e06bff6ffa03c1c87277745bbf63f3c5775de53fdd95",
+        "path": "artifacts/day3/raw_scores/mistral_7b_instruct_v0_3.parquet",
+        "recorded_sha256": "0c37b53d0f3daab70ec5e06bff6ffa03c1c87277745bbf63f3c5775de53fdd95",
+        "unchanged": true
+      },
+      {
+        "live_sha256": "62f5a7f571f6444b509c37b7a2a41b768b9f2d77a4b9db20c1e9438cf6adc59a",
+        "path": "artifacts/day3/raw_scores/gemma_2_9b_it.parquet",
+        "recorded_sha256": "62f5a7f571f6444b509c37b7a2a41b768b9f2d77a4b9db20c1e9438cf6adc59a",
+        "unchanged": true
+      }
+    ],
+    "status": "PASS"
+  },
+  "frozen_record": {
+    "changed": [],
+    "combined_matches": true,
+    "missing": [],
+    "n_files": 120,
+    "recomputed_combined_sha256": "0de490ce39f403866e058da09f5bae2c2a1ed048da8a4b2b41aadbe0d7f185f9",
+    "recorded_combined_sha256": "0de490ce39f403866e058da09f5bae2c2a1ed048da8a4b2b41aadbe0d7f185f9",
+    "status": "PASS"
+  },
+  "generated_utc": "2026-09-09T03:56:22+00:00",
+  "git": {
+    "available": true,
+    "clean": false,
+    "commit": "2f12e1d000836c9305145bea9e37aea6b9a15e37",
+    "dirty_paths": [
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "artifacts/labelswap/",
+      "artifacts/poststudy_baselines/baseline_by_partition.csv",
+      "docs/DEVLOG.md",
+      "docs/PREREGISTRATION_LABEL_SWAP.md",
+      "docs/RESULTS_LABEL_SWAP.md",
+      "figures/labelswap/",
+      "scripts/analyze_labelswap.py",
+      "scripts/figures_labelswap.py",
+      "scripts/freeze_labelswap_preregistration.py",
+      "scripts/run_labelswap_inference.py",
+      "scripts/verify_labelswap_integrity.py",
+      "scripts/write_results_labelswap.py",
+      "slurm/run_labelswap_inference.sbatch",
+      "src/formalcrrc/labelswap.py",
+      "src/formalcrrc/labelswap_bootstrap.py",
+      "src/formalcrrc/labelswap_config.py",
+      "tests/test_labelswap.py"
+    ]
+  },
+  "new_files": {
+    "combined_sha256": "54db6667c3fa937571f34f2f6dd5a3db221afd43d89b133874cb74a5388d2aca",
+    "files": {
+      "artifacts/labelswap/bootstrap_results.parquet": "0f3a83fe97ed5b915b66bc59718bf0d707ecda6148fcad4d6285b8cff1f3b0b9",
+      "artifacts/labelswap/frozen_record_fingerprint.json": "c5f4a0cf73748d97411fd66bd26c4d46b8c0addaffc513da7bed0424e1fe2c8f",
+      "artifacts/labelswap/integrity_manifest.json": "d3110a632410c6c55c5e605562c013ab3bca008f2e72fee26b5a6b8aca4308d4",
+      "artifacts/labelswap/metrics_by_artifact.parquet": "e65d9b7a948a28ed2a9f780cd29d86557f99b5e3c0fc0f687934bdf4547c40c3",
+      "artifacts/labelswap/paired_rows.parquet": "4dc9286eb88bf4a22b97959683b771a4e5ade3ea410f0c87f6aa96d08d08ae2e",
+      "artifacts/labelswap/preregistration.json": "9b82f7014ff25ad3f018e0aff81b0011668da2fceb449b750071d43e6a1bee07",
+      "artifacts/labelswap/preregistration.sha256": "3fb3fd4a9e9e5c6f7858582749cb86d2b45eeeea13666d4eab2348e5a627ac9d",
+      "artifacts/labelswap/preregistration_frozen.md": "3b3bf31ea65cd877ced0a856c44b58126c1d7b915c6904c38c0ada4a2344e17b",
+      "artifacts/labelswap/prompt_diff.json": "7e5532235e9e95ecc7da913c3bb39c3a06a63f65f4efbd1f68542fc495e4e5a2",
+      "artifacts/labelswap/prompt_manifest.parquet": "84b13b97d78db62fcc32af65136465f31392d55935511db5aba72c8ad7c4416d",
+      "artifacts/labelswap/raw_scores/gemma_2_9b_it.parquet": "b14f2a66c6621a0f2272f233421139d1a4f30b336cb24fedb7902a24e4ea5522",
+      "artifacts/labelswap/raw_scores/gemma_2_9b_it_run.json": "6809bf5560f4c2c95cc9cc98c5793b17a6cf2dfd65e349ea8025155330135bc9",
+      "artifacts/labelswap/raw_scores/llama3_1_8b_instruct.parquet": "8bef84050c4ffae0342568702a8f5e7ac3f21a22b6d2ca9739a7ae6c022d46eb",
+      "artifacts/labelswap/raw_scores/llama3_1_8b_instruct_run.json": "3bcc6517c34d64f201d957964359cca1ffdc24249b18adda880e6d01aa4f6190",
+      "artifacts/labelswap/raw_scores/mistral_7b_instruct_v0_3.parquet": "1e3ec109b1f34870ef4c0f472a73b46a24637e3fab32335199101f03d04ccbeb",
+      "artifacts/labelswap/raw_scores/mistral_7b_instruct_v0_3_run.json": "4299c89aec23c1cfc18bb2d446766972b524d210b660f13ba9fe1c3007364999",
+      "artifacts/labelswap/raw_scores/qwen2_5_14b_instruct.parquet": "0bda94c0c5208a58d5b5572d3636af103dc160aeb6e4186c4aa611567c49b89a",
+      "artifacts/labelswap/raw_scores/qwen2_5_14b_instruct_run.json": "2596234a3aed6bb20e23ed7beabff6bb3820a0965b1317932016d89604015625",
+      "artifacts/labelswap/summary.json": "04634caaec87bcf24ce02e04359dbe97ac311945c0ca4a249684ae73223f8789",
+      "artifacts/labelswap/tables/table_a_primary.csv": "8cd43367d874e3b4bc2992619b3753b96d09637c9f581edad633530867d48798",
+      "artifacts/labelswap/tables/table_b_ordering.csv": "5baba8e4bc872428c45fadfa5b65fd645a52ffa0841d8e213640332ba0ce5e28",
+      "artifacts/labelswap/tables/table_c_family.csv": "af99f6ed07dd8f025973326cfd3fecbb210514a0b6a0c116ef420537de1b8fe4",
+      "figures/labelswap/labelswap_rank_correlation.png": "9f636a498da0a018d61a94ca2335bda60c1698c53eeccec19700eeda34c58413",
+      "figures/labelswap/labelswap_reachability.png": "98eda0546079bbbedc95d516b95aa2f1d3fd399aa7f49343e5cf0ce1a15839dc",
+      "figures/labelswap/labelswap_tce.png": "a642c0faa3671d1730684a9935d06b0760cf86cb6f6c9d8e010365dff30e258a"
+    },
+    "n_files": 25,
+    "outside_additive_locations": [],
+    "status": "PASS"
+  },
+  "preregistration_sha256": "9b82f7014ff25ad3f018e0aff81b0011668da2fceb449b750071d43e6a1bee07",
+  "raw_data": {
+    "models": [
+      {
+        "complete": true,
+        "failures": 0,
+        "model_id": "Qwen/Qwen2.5-14B-Instruct",
+        "prompts_requested": 2916,
+        "prompts_scored": 2916,
+        "raw_scores_present": true,
+        "raw_scores_sha256": "0bda94c0c5208a58d5b5572d3636af103dc160aeb6e4186c4aa611567c49b89a",
+        "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+        "run_record_sha256": "2596234a3aed6bb20e23ed7beabff6bb3820a0965b1317932016d89604015625",
+        "slug": "qwen2_5_14b_instruct",
+        "slurm": {
+          "job_id": "799325",
+          "node": "<COMPUTE_NODE>",
+          "partition": "normal"
+        }
+      },
+      {
+        "complete": true,
+        "failures": 0,
+        "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+        "prompts_requested": 2916,
+        "prompts_scored": 2916,
+        "raw_scores_present": true,
+        "raw_scores_sha256": "8bef84050c4ffae0342568702a8f5e7ac3f21a22b6d2ca9739a7ae6c022d46eb",
+        "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+        "run_record_sha256": "3bcc6517c34d64f201d957964359cca1ffdc24249b18adda880e6d01aa4f6190",
+        "slug": "llama3_1_8b_instruct",
+        "slurm": {
+          "job_id": "799326",
+          "node": "<COMPUTE_NODE>",
+          "partition": "normal"
+        }
+      },
+      {
+        "complete": true,
+        "failures": 0,
+        "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+        "prompts_requested": 2916,
+        "prompts_scored": 2916,
+        "raw_scores_present": true,
+        "raw_scores_sha256": "1e3ec109b1f34870ef4c0f472a73b46a24637e3fab32335199101f03d04ccbeb",
+        "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+        "run_record_sha256": "4299c89aec23c1cfc18bb2d446766972b524d210b660f13ba9fe1c3007364999",
+        "slug": "mistral_7b_instruct_v0_3",
+        "slurm": {
+          "job_id": "799327",
+          "node": "<COMPUTE_NODE>",
+          "partition": "normal"
+        }
+      },
+      {
+        "complete": true,
+        "failures": 0,
+        "model_id": "google/gemma-2-9b-it",
+        "prompts_requested": 2916,
+        "prompts_scored": 2916,
+        "raw_scores_present": true,
+        "raw_scores_sha256": "b14f2a66c6621a0f2272f233421139d1a4f30b336cb24fedb7902a24e4ea5522",
+        "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+        "run_record_sha256": "6809bf5560f4c2c95cc9cc98c5793b17a6cf2dfd65e349ea8025155330135bc9",
+        "slug": "gemma_2_9b_it",
+        "slurm": {
+          "job_id": "799328",
+          "node": "<COMPUTE_NODE>",
+          "partition": "normal"
+        }
+      }
+    ],
+    "panel_complete": true,
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "study": "FormalCRRC Label-Swap Counterbalance Robustness Study",
+  "tests": {
+    "returncode": 0,
+    "status": "PASS",
+    "summary": "..........................                                               [100%]"
+  }
+}

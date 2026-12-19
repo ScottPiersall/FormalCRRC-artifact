@@ -1,0 +1,5 @@
+family,tokens_mean,tokens_median,conclusion_extracted,conclusion_agrees_margin,conclusion_agrees_truth,letter_extracted,letter_agrees_margin,letter_agrees_truth,score_correct_rows,n_rows
+coverage,606.6697530864197,552.5,967,954,966,971,959,971,960,972
+max_violation,629.4197530864197,616.0,972,888,972,971,887,971,888,972
+numeric_tolerance,119.82716049382717,114.0,972,814,954,972,822,972,822,972
+all,451.97222222222223,515.0,2911,2656,2892,2914,2668,2914,2670,2916

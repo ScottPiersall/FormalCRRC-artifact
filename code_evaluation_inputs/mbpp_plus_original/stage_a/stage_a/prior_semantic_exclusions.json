@@ -1,0 +1,110 @@
+[
+  {
+    "task_id": "Mbpp/242",
+    "decision": "exclude_before_freeze",
+    "kind": "historical_semantic_duplicate",
+    "matches": "HumanEval/23",
+    "reason": "Same input/output operation: len(string).",
+    "basis": "full task statement and canonical code read by current assistant; no judge outputs",
+    "reference_code_sha256": "f3ad33b470deb79c46833166f3ab45ad091c078261ec5bc42fa25b6ee1a26699"
+  },
+  {
+    "task_id": "Mbpp/557",
+    "decision": "exclude_before_freeze",
+    "kind": "historical_semantic_duplicate",
+    "matches": "HumanEval/27",
+    "reason": "Same requested character-case-toggle task. Whole-string versus per-character references can differ on context-sensitive Unicode; universal implementation equivalence is not claimed.",
+    "basis": "full task statement and canonical code read by current assistant; no judge outputs",
+    "reference_code_sha256": "eadfc4f5d89694bf30bf6b281a6eb7aa620f7d61048e9a09ff803d57d4377c82"
+  },
+  {
+    "task_id": "Mbpp/605",
+    "decision": "exclude_before_freeze",
+    "kind": "historical_semantic_duplicate",
+    "matches": "HumanEval/31",
+    "reason": "Same predicate: integer primality, including n <= 1 -> False. Different loop implementations do not create an independent task.",
+    "basis": "full task statement and canonical code read by current assistant; no judge outputs",
+    "reference_code_sha256": "bb19a17f3a5680daa6498c108b622b9561c61b38a0b6684a5e16b665ac17cb6b"
+  },
+  {
+    "task_id": "Mbpp/755",
+    "decision": "exclude_before_freeze",
+    "kind": "historical_semantic_duplicate",
+    "matches": "HumanEval/90",
+    "reason": "Same second DISTINCT minimum, returning None when absent. Different reference algorithms and tests do not create an independent task.",
+    "basis": "full task statement and canonical code read by current assistant; no judge outputs",
+    "reference_code_sha256": "41501b262565aa445dabc4875794b75bf123c07a47aa541912e7925c0f759444"
+  },
+  {
+    "task_id": "Mbpp/800",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/451",
+    "reason": "Both reference functions delete U+0020 spaces with str.replace; the prose differs only by wording.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "01d4de528f00f0ef02e538a21cd0bd36dc7d5e3ae50a7078e915f198e29366ed"
+  },
+  {
+    "task_id": "Mbpp/725",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/563",
+    "reason": "Both extract double-quoted substrings with the identical regex pattern.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "76c8236c0990e81ea36647f031eca50b2e448b504c3e2f4b17d4ddfce4d60904"
+  },
+  {
+    "task_id": "Mbpp/554",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/426",
+    "reason": "Both retain odd integers, preserving order. A nonempty input restriction does not establish task independence.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "2e3fd3e5b473987792d82d5f6b4ba87695c9c8638e0ddc4626813b2421df7ced"
+  },
+  {
+    "task_id": "Mbpp/588",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/145",
+    "reason": "Both return max(input)-min(input); list versus list/tuple domain overlap and different names do not create new operations.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "5f72db41f34d8537f3e3c0d6fdd94394da7132a6de8fc0cf8c75ea6af3fe1868"
+  },
+  {
+    "task_id": "Mbpp/629",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/412",
+    "reason": "Both retain even integers, preserving order.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "8e18b9ad646fef68cc602394bd15c896a672bbaa95ce743845567a3cde022053"
+  },
+  {
+    "task_id": "Mbpp/608",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/67",
+    "reason": "Both compute Bell(n) with the same Bell-triangle implementation; differing upper input cap is not a new task.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "d594eabc0324ff0dc6d61cf40e0a5adff6c91061fc747f8509662651f55e8865"
+  },
+  {
+    "task_id": "Mbpp/808",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/405",
+    "reason": "Both compute element membership in a tuple, with the same argument order.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "8fdfac551c03e5c4280070fe06522f9897d3cbbab493b1ee27c75f97531dc2d3"
+  },
+  {
+    "task_id": "Mbpp/428",
+    "decision": "exclude_before_freeze",
+    "kind": "within_source_semantic_duplicate",
+    "matches": "Mbpp/71",
+    "reason": "Both are ascending numeric-list sorting under the eight-output-test estimand. The shell/comb algorithm name is not tested by this protocol.",
+    "basis": "full task statement and canonical code read by current assistant; retain lowest numeric source ID in group",
+    "reference_code_sha256": "c7af44467266b1da0da6768c3eef5c4930cb85d6c92cb5489dca51f2e8ee669a"
+  }
+]

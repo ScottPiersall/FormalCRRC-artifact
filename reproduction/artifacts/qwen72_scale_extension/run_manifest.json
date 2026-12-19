@@ -1,0 +1,345 @@
+{
+  "created_at": "2026-10-15T17:39:38+00:00",
+  "historical": {
+    "14b": {
+      "expected_sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6",
+      "matches": true,
+      "path": "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet",
+      "revision": [
+        "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+      ],
+      "revision_matches": true,
+      "sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6"
+    },
+    "32b": {
+      "expected_sha256": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613",
+      "matches": true,
+      "path": "artifacts/qwen_scale_ablation/results_32b.parquet",
+      "revision": [
+        "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd"
+      ],
+      "revision_matches": true,
+      "sha256": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613"
+    },
+    "7b": {
+      "expected_sha256": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5",
+      "matches": true,
+      "path": "artifacts/qwen_scale_ablation/results_7b.parquet",
+      "revision": [
+        "a09a35458c702b33eeacc393d103063234e8bc28"
+      ],
+      "revision_matches": true,
+      "sha256": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5"
+    }
+  },
+  "model_revision_sha256": "1096efc011bbae92bd27bb7ddeb690be4010a132d1bbf3935e8e2ecdb69eaa09",
+  "pinned_code": {
+    "files": {
+      "scripts/analyze_qwen72.py": "eb909bfe4023b3805541c784ed24385f8ae5fc57f94d17240800bb1e94233c41",
+      "scripts/analyze_qwen_scale.py": "9357726db94429ceb2b98457b6ad8cd288ef3f93653bbcb5730f7710a467e8ff",
+      "scripts/run_day3_inference.py": "f5576be477db475fae7328b8bccbb0243f0588d57f78f95912072d2c7475bf79",
+      "scripts/run_qwen72_inference.py": "8220f516ec6243582ae19c6c216ebbc41222a4c5464164abfd757d474cb4b632",
+      "scripts/verify_qwen72_integrity.py": "44e7d7593ba345c3829bb74db41c2103286b9461a06ff81981875070d8f46ef3",
+      "scripts/verify_qwen_scale_integrity.py": "fddd432090b6441fdbf24f3da8373467e083f69573415ec1c608920faf9af791",
+      "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+      "src/formalcrrc/dataset.py": "8a6cb27c91c8d05ab3c9ca29ec7808ed067b0c7d215044c892bb3e059c240d2d",
+      "src/formalcrrc/day2.py": "5b61a03e18610a3cd646fad4028f89e0c3b95056297c33caf1c89782d087de32",
+      "src/formalcrrc/day2_bootstrap.py": "fd3062c196add2e7af00a227294d95de92c0642ce893f75a26961fa7dfb58993",
+      "src/formalcrrc/day3.py": "213fcd331a67d73b8ec5cdcd30dafa778da9b7d22107c8cd756b8a6ada713cc5",
+      "src/formalcrrc/day3_config.py": "1c9c2cb1aa4462ee29fcc0215078f99acc2de518d74994efe3169620494cbb5c",
+      "src/formalcrrc/metrics.py": "7f9e7909272c7bcbe6f0971d140027088ac8cc7a98a582563c08b8fce570ed39",
+      "src/formalcrrc/predicates.py": "5c119021ffa69d2dc875bb931a249e5f12811fda791227bc0716cb075fc56b68",
+      "src/formalcrrc/prompts.py": "a5350ba6687fecb2d7526677bb31ad12373df58064e1096d1a15603a03308dd4",
+      "src/formalcrrc/provenance.py": "34e1c06f91514642b0bcc1beb946997ad275d2b69030f80d83b6e7df9920bd55",
+      "src/formalcrrc/qwen72_extension.py": "aec048576d5779c8e7c2ef547e5fa387a6c3a04a2eee257c85b6157b5d60a324",
+      "src/formalcrrc/qwen72_extension_config.py": "044b11167002342deeabbc33df46a4f4a70eed5283b64ea61d4511e88710d198",
+      "src/formalcrrc/qwen_scale.py": "0294434fdafad873f72b3e97b240ea575eeefb90964dfa52efc796cdf1496e06",
+      "src/formalcrrc/qwen_scale_config.py": "d267b298b84584947fe587675999f2e54948dce8cf7e880ec01b3deb7d195750",
+      "src/formalcrrc/rts_ablation.py": "aab7694a8564fd5fb8645f3e65552bb07f8f35fe731b0baa4821788b482df2d6",
+      "src/formalcrrc/rts_ablation_bootstrap.py": "ec4fcb12e3414c6c2eeee189bb634b5b0e2f18e3aab61d45c256c0e2f5902a53",
+      "src/formalcrrc/rts_ablation_config.py": "df020c365e4e73d1b3d48868d19967f70b60a9f9c987d903aad6537add2e21f8",
+      "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4"
+    },
+    "n_amendments": 1,
+    "source": "amendment 001",
+    "tree_sha256": "2f635e8c2dd4ae890025633e34a3aad4018dea4ccea43af683c8d214236cfa8f"
+  },
+  "preflight": {
+    "node": {
+      "device_map": "auto",
+      "gpu_count": 2,
+      "gpu_names": [
+        "NVIDIA H100 PCIe",
+        "NVIDIA H100 PCIe"
+      ],
+      "max_memory_per_gpu": "76GiB",
+      "parallelism": "layer-wise model placement across 2 GPUs on one node via transformers device_map='auto' (Accelerate big-model inference); no tensor parallelism, no pipelining of micro-batches, no offload"
+    },
+    "sha256": "95ede1631b906199f67445c9a823c5a00b4e20db456f415b6a8817d8b6f5484f",
+    "status": "PASS"
+  },
+  "preregistration_sha256": "69e71d81bbef795e04d974b2c92672cf14678395bf22963da431bad41e6aa3f1",
+  "provenance_only_code": {
+    "files": {
+      "scripts/audit_qwen72_reuse.py": "92292b9ccf0b1d2e39e394ceabb4f8b4f5f5958c8edbc1dff4f3ccc3ba35a4e9",
+      "scripts/freeze_qwen72_preregistration.py": "46c238f0e99a0968af56d68dd3e7150f59ceb7a0ad454ecc47b7c0562b648932",
+      "scripts/preflight_qwen72.py": "d2944da8cac9450b8f19a07a7d99c145b825681e7e3df3dcf296405cec77fc2b",
+      "scripts/write_results_qwen72.py": "50dbb3882a2b53a38de57363c5ed991667af90831ebe2253c7d9ef478fc425de",
+      "slurm/common.sh": "63baf4fa39de91f92543bb46ba07ef1aa93f116e4af6f43ef7bc21c8a26ecd05",
+      "slurm/pin_qwen72.sbatch": "7033d2bd2753828f16881c1a76baa8c27fd965d8683e15b98775390e0e035781",
+      "slurm/preflight_qwen72.sbatch": "b114e0acd4e801a17c494459176775f55344e196e5d1c16a0746871e0261ab82",
+      "slurm/run_qwen72_inference.sbatch": "42d8eca3352cda6fcddeb508dd319cf102833f894d8884cdf1201c62f41c96ee"
+    },
+    "tree_sha256": "a15575c01e58fe5aa803f16e0853fb5f5a0bfc7b24e3194192d7dfdbe15bb5d2"
+  },
+  "receipts": [
+    {
+      "already_scored_at_start": 0,
+      "carried_from_partial": 0,
+      "completed": 2916,
+      "duplicates": 0,
+      "failed": 0,
+      "failed_prompt_ids": [],
+      "finished_at": "2026-10-15T17:37:51+00:00",
+      "invocation": 1,
+      "invoked_at": "2026-10-15T17:23:53+00:00",
+      "load_seconds": 420.6,
+      "missing": 0,
+      "model_id": "Qwen/Qwen2.5-72B-Instruct",
+      "node": "<COMPUTE_NODE>",
+      "outcome": "complete",
+      "planned": 2916,
+      "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+      "scored_this_invocation": 2916,
+      "scoring_seconds": 416.99,
+      "slurm_job_id": "925906"
+    }
+  ],
+  "row_integrity_72b": {
+    "checks": {
+      "324_unique_artifacts": true,
+      "all_scores_finite": true,
+      "artifact_ids_identical_to_32b": true,
+      "artifact_ids_match_s3_panel": true,
+      "decision_agrees_with_margin_sign": true,
+      "every_row_status_scored": true,
+      "exactly_2916_rows": true,
+      "inference_order_identical_to_14b": true,
+      "margin_is_met_minus_not_met": true,
+      "nine_thresholds_per_artifact": true,
+      "no_duplicate_rows": true,
+      "prompt_ids_match_s3_panel": true,
+      "prompt_token_counts_identical_to_14b": true,
+      "rendered_prompts_byte_identical_to_14b": true,
+      "revision_is_frozen_revision": true,
+      "single_revision": true,
+      "single_scoring_method": true,
+      "threshold_ordering_identical_to_32b": true
+    },
+    "status": "PASS"
+  },
+  "run_72b": {
+    "batch_size": 1,
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "completeness": {
+      "carried_from_partial": 0,
+      "completed": 2916,
+      "duplicates": 0,
+      "failed": 0,
+      "missing": 0,
+      "planned": 2916,
+      "scored_this_invocation": 2916
+    },
+    "dtype": "bfloat16",
+    "environment": {
+      "captured_at": "2026-10-15T17:37:51+00:00",
+      "gpu": {
+        "available": true,
+        "cudnn_version": 92000,
+        "device_count": 2,
+        "devices": [
+          {
+            "capability": "9.0",
+            "index": 0,
+            "name": "NVIDIA H100 PCIe",
+            "total_memory_bytes": 85017624576
+          },
+          {
+            "capability": "9.0",
+            "index": 1,
+            "name": "NVIDIA H100 PCIe",
+            "total_memory_bytes": 85017624576
+          }
+        ],
+        "torch_cuda_version": "13.0",
+        "torch_version": "2.13.0+cu130"
+      },
+      "hostname": "<COMPUTE_NODE>",
+      "machine": "x86_64",
+      "packages": {
+        "accelerate": "1.15.0",
+        "matplotlib": "3.11.1",
+        "numpy": "2.3.5",
+        "pandas": "3.0.5",
+        "pyarrow": "25.0.1",
+        "scipy": "1.17.1",
+        "tokenizers": "0.23.2",
+        "torch": "2.13.0",
+        "transformers": "5.16.1"
+      },
+      "platform": "Linux-4.18.0-553.123.1.el8_10.0.1.x86_64-x86_64-with-glibc2.28",
+      "python_implementation": "CPython",
+      "python_version": "3.11.16"
+    },
+    "failures": [],
+    "gpu_hours": 0.4658,
+    "hardware": {
+      "gpu_count": 2,
+      "parallelism": "layer-wise model placement across 2 GPUs on one node via transformers device_map='auto' (Accelerate big-model inference); no tensor parallelism, no pipelining of micro-batches, no offload",
+      "placement": {
+        "all_parameters_on_gpu": true,
+        "device_map": {
+          "lm_head": "1",
+          "model.embed_tokens": "0",
+          "model.layers.0": "0",
+          "model.layers.1": "0",
+          "model.layers.10": "0",
+          "model.layers.11": "0",
+          "model.layers.12": "0",
+          "model.layers.13": "0",
+          "model.layers.14": "0",
+          "model.layers.15": "0",
+          "model.layers.16": "0",
+          "model.layers.17": "0",
+          "model.layers.18": "0",
+          "model.layers.19": "0",
+          "model.layers.2": "0",
+          "model.layers.20": "0",
+          "model.layers.21": "0",
+          "model.layers.22": "0",
+          "model.layers.23": "0",
+          "model.layers.24": "0",
+          "model.layers.25": "0",
+          "model.layers.26": "0",
+          "model.layers.27": "0",
+          "model.layers.28": "0",
+          "model.layers.29": "0",
+          "model.layers.3": "0",
+          "model.layers.30": "0",
+          "model.layers.31": "0",
+          "model.layers.32": "0",
+          "model.layers.33": "0",
+          "model.layers.34": "0",
+          "model.layers.35": "0",
+          "model.layers.36": "0",
+          "model.layers.37": "0",
+          "model.layers.38": "0",
+          "model.layers.39": "1",
+          "model.layers.4": "0",
+          "model.layers.40": "1",
+          "model.layers.41": "1",
+          "model.layers.42": "1",
+          "model.layers.43": "1",
+          "model.layers.44": "1",
+          "model.layers.45": "1",
+          "model.layers.46": "1",
+          "model.layers.47": "1",
+          "model.layers.48": "1",
+          "model.layers.49": "1",
+          "model.layers.5": "0",
+          "model.layers.50": "1",
+          "model.layers.51": "1",
+          "model.layers.52": "1",
+          "model.layers.53": "1",
+          "model.layers.54": "1",
+          "model.layers.55": "1",
+          "model.layers.56": "1",
+          "model.layers.57": "1",
+          "model.layers.58": "1",
+          "model.layers.59": "1",
+          "model.layers.6": "0",
+          "model.layers.60": "1",
+          "model.layers.61": "1",
+          "model.layers.62": "1",
+          "model.layers.63": "1",
+          "model.layers.64": "1",
+          "model.layers.65": "1",
+          "model.layers.66": "1",
+          "model.layers.67": "1",
+          "model.layers.68": "1",
+          "model.layers.69": "1",
+          "model.layers.7": "0",
+          "model.layers.70": "1",
+          "model.layers.71": "1",
+          "model.layers.72": "1",
+          "model.layers.73": "1",
+          "model.layers.74": "1",
+          "model.layers.75": "1",
+          "model.layers.76": "1",
+          "model.layers.77": "1",
+          "model.layers.78": "1",
+          "model.layers.79": "1",
+          "model.layers.8": "0",
+          "model.layers.9": "0",
+          "model.norm": "1",
+          "model.rotary_emb": "1"
+        },
+        "device_map_sha256": "001788370dc60a8ce2be91229a2acf9cdbf3b6e0032a3ddfed3f7abade8d1bc1",
+        "dtypes": [
+          "torch.bfloat16"
+        ],
+        "per_device": {
+          "cuda:0": {
+            "bytes": 70950825984,
+            "parameters": 35475412992
+          },
+          "cuda:1": {
+            "bytes": 74461581312,
+            "parameters": 37230790656
+          }
+        }
+      }
+    },
+    "invocations": 1,
+    "label_tokenization": {
+      "differs_from_naive_encoding": false,
+      "label_met": "A",
+      "label_not_met": "B",
+      "met_token_ids": [
+        32
+      ],
+      "naive_met_token_ids": [
+        32
+      ],
+      "naive_not_met_token_ids": [
+        33
+      ],
+      "not_met_token_ids": [
+        33
+      ],
+      "scoring_method": "single_token_next_logit",
+      "single_token_equivalence": true
+    },
+    "load_seconds": 420.6,
+    "model_id": "Qwen/Qwen2.5-72B-Instruct",
+    "peak_gpu_memory_gib": {
+      "cuda:0": 66.229,
+      "cuda:1": 69.505
+    },
+    "quantization": "none",
+    "raw_scores_sha256": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4",
+    "retried": 0,
+    "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+    "scoring_method": "single_token_next_logit",
+    "scoring_seconds": 416.99,
+    "slurm": {
+      "job_id": "925906",
+      "node": "<COMPUTE_NODE>",
+      "partition": "normal"
+    },
+    "status": "COMPLETE",
+    "tokenizer_revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+    "total_seconds": 838.37
+  },
+  "study": "FormalCRRC Qwen2.5-72B Same-Family Scale Extension"
+}

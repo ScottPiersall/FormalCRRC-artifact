@@ -1,0 +1,25 @@
+{
+ "amendment": "A2",
+ "recorded_utc": "2026-11-27T02:20:00Z",
+ "materiality": "NON-MATERIAL (implementation only). No change to any metric, contrast, test, interval, bootstrap seed/stream, materiality rule or reproduction gate.",
+ "failure": "Frozen analyze.py (sha256 9d1769459686616ca678bf58b95965c219cbce095a901b95dbedeadea759ca51) raised AttributeError at line 194: the real margins_C4.parquet carries an artifact_id column, so merging truth[artifact_id] created artifact_id_x/_y. The mock dry run used margin files without that column.",
+ "outcomes_observed_before_amendment": "Only the traceback was printed. Before the crash the script had written per-artifact and condition/family CSVs to results/; these were NOT opened. They were moved unread to amendments/a2_pre_fix_partial_results/ and are compared by hash with the A2 outputs (expected identical, since the fix is downstream of them).",
+ "change": "analyze_a2.py = frozen analyze.py with (a) a one-line header comment and (b) line 188: M['C4'] -> M['C4'][['prompt_id','margin']] before the donor/truth merge. See analyze_a2.diff.",
+ "analyze_frozen_sha256": "9d1769459686616ca678bf58b95965c219cbce095a901b95dbedeadea759ca51",
+ "analyze_a2_sha256": "77e2e109ba63fbe3d4f975e0f3fefaf6c2025d8afafb967c00b2d606b6b6a23f",
+ "pre_fix_partial_csv_sha256": {
+  "artifact_metrics_C0.csv": "5681a9fef43377f7076c9d9504a3497d9fe4fec48bc1af374b82ae0ecb53ecc2",
+  "artifact_metrics_C1.csv": "1294302d14136f40332fdf74b5e91e57d759c1d70819d81e7f5d0c88154c70f3",
+  "artifact_metrics_C2.csv": "24758375155adee354e21cb55669be1a91fd9d5b1052275a9505aa4864af67b6",
+  "artifact_metrics_C3.csv": "78546c2ce78d0a381533b2e167b1d10f4be40d11e67c323534f6c63968286b0d",
+  "artifact_metrics_C4.csv": "3ee622dcd575ff5e108705c15f470a80c141363531d29e145c153b26f2fcad71",
+  "artifact_metrics_C4N.csv": "f769c4c0b743a560c85823a615317769d99986a8056da43966768480d95e4ca9",
+  "artifact_metrics_C5r1.csv": "f5aec9ec245a5931fcc35f6691945dd5d9ec4afae11c62238f378f410f9955f2",
+  "artifact_metrics_C5r2.csv": "ca46c2085a121de8cc650539db436d5d7d61d3ce067b32668375ffb39008ea9d",
+  "artifact_metrics_H0.csv": "851c9baceb5310a7c9d37c764cdeb76c610dd28e5f27217b3f6728e8ddcd6f75",
+  "artifact_metrics_HRTS.csv": "7383ce3fd13e943000ad5bb2af2c201b7f6ee70a065d78eaf15c34320c49ce1c",
+  "condition_metrics.csv": "952c5de1df6e9507ac7193eaf9e402a23afe05443a1814716d691dc53e6db0f5",
+  "family_metrics.csv": "ddba1f37a00251f083df15e13d08a4dbeb85b5ab125104c5bdfb356ae32859b9"
+ },
+ "author_approval": "Not required under the brief (non-material). Disclosed in session and in the results/integrity reports."
+}

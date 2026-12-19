@@ -1,0 +1,52 @@
+{
+ "recorded_from": "local repository working tree",
+ "files": {
+  "scripts/arr_contemporary_judges/c1_analyze.py": "842ff384dbe668797dbaa98847e4bf2639ed27fba8b402855519b26119632132",
+  "scripts/arr_contemporary_judges/c1_common.py": "22d408c5b91b5961ab51340a5ae3b5721fac99c13e16b7fd9115f37db6d8abae",
+  "scripts/arr_rts_component_ablation/analyze_a2.py": "77e2e109ba63fbe3d4f975e0f3fefaf6c2025d8afafb967c00b2d606b6b6a23f",
+  "scripts/arr_rts_component_ablation/arr_common.py": "0ccdfd69e23a2f2d5197ef1efae49ba661273c5b8f4a6844d4d4f51865c63115",
+  "src/formalcrrc/qwen72_extension.py": "aec048576d5779c8e7c2ef547e5fa387a6c3a04a2eee257c85b6157b5d60a324",
+  "src/formalcrrc/qwen72_extension_config.py": "044b11167002342deeabbc33df46a4f4a70eed5283b64ea61d4511e88710d198",
+  "src/formalcrrc/qwen_scale.py": "0294434fdafad873f72b3e97b240ea575eeefb90964dfa52efc796cdf1496e06",
+  "src/formalcrrc/qwen_scale_config.py": "d267b298b84584947fe587675999f2e54948dce8cf7e880ec01b3deb7d195750",
+  "src/formalcrrc/rts_ablation_bootstrap.py": "ec4fcb12e3414c6c2eeee189bb634b5b0e2f18e3aab61d45c256c0e2f5902a53",
+  "src/formalcrrc/rts_ablation.py": "aab7694a8564fd5fb8645f3e65552bb07f8f35fe731b0baa4821788b482df2d6",
+  "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+  "src/formalcrrc/metrics.py": "7f9e7909272c7bcbe6f0971d140027088ac8cc7a98a582563c08b8fce570ed39",
+  "src/formalcrrc/day3.py": "213fcd331a67d73b8ec5cdcd30dafa778da9b7d22107c8cd756b8a6ada713cc5",
+  "src/formalcrrc/provenance.py": "34e1c06f91514642b0bcc1beb946997ad275d2b69030f80d83b6e7df9920bd55",
+  "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4",
+  "src/formalcrrc/bootstrap.py": "960181bbea8781aa69cd3ed39de327f88c5eb382b6b1a79810122fe6563b2427",
+  "src/formalcrrc/rts_ablation_config.py": "df020c365e4e73d1b3d48868d19967f70b60a9f9c987d903aad6537add2e21f8"
+ },
+ "comparators": {
+  "qwen2_5_14b": {
+   "path": "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet",
+   "sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6"
+  },
+  "llama3_1_8b": {
+   "path": "artifacts/day3/raw_scores/llama3_1_8b_instruct.parquet",
+   "sha256": "d55212c8a22a5b0a00c30145876d41f1431be6d8ebb08fd5b1d817dd6016dffb"
+  },
+  "mistral_7b": {
+   "path": "artifacts/day3/raw_scores/mistral_7b_instruct_v0_3.parquet",
+   "sha256": "0c37b53d0f3daab70ec5e06bff6ffa03c1c87277745bbf63f3c5775de53fdd95"
+  },
+  "gemma2_9b": {
+   "path": "artifacts/day3/raw_scores/gemma_2_9b_it.parquet",
+   "sha256": "62f5a7f571f6444b509c37b7a2a41b768b9f2d77a4b9db20c1e9438cf6adc59a"
+  },
+  "qwen2_5_7b": {
+   "path": "artifacts/qwen_scale_ablation/results_7b.parquet",
+   "sha256": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5"
+  },
+  "qwen2_5_32b": {
+   "path": "artifacts/qwen_scale_ablation/results_32b.parquet",
+   "sha256": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613"
+  },
+  "qwen2_5_72b": {
+   "path": "artifacts/qwen72_scale_extension/results_72b.parquet",
+   "sha256": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4"
+  }
+ }
+}

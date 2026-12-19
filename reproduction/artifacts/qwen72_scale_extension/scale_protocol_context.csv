@@ -1,0 +1,5 @@
+condition,model_id,protocol,accuracy,tce,trr,fsrr,oracle_errors,tr_unreachable,source
+Qwen2.5-32B immediate,Qwen/Qwen2.5-32B-Instruct,immediate next-token A/B readout,0.8453360768175582,1.4166666666666667,0.78125,0.7534722222222222,0.3541666666666667,63,artifacts/qwen_scale_ablation/results_32b.parquet
+Qwen2.5-72B immediate,Qwen/Qwen2.5-72B-Instruct,immediate next-token A/B readout,0.8470507544581619,1.4382716049382716,0.9548611111111112,0.9513888888888888,0.04861111111111111,13,artifacts/qwen72_scale_extension/results_72b.parquet
+Qwen2.5-14B reason-then-score (elicited),Qwen/Qwen2.5-14B-Instruct,"elicited reasoning, then conditional sequence log-likelihood",0.9650205761316873,1.521604938271605,0.8958333333333334,0.8472222222222222,0.1597222222222222,30,artifacts/reason_then_score_ablation/raw_rows.parquet
+Qwen3-30B-A3B-Thinking (native reasoning),Qwen/Qwen3-30B-A3B-Thinking-2507,"native thinking, then conditional sequence log-likelihood",0.9156378600823046,0.4012345679012346,1.0,1.0,0.0,0,artifacts/reasoning_anchor/raw_rows.parquet

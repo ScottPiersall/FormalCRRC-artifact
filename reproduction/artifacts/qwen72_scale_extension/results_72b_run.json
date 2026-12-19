@@ -1,0 +1,227 @@
+{
+  "amendments_in_force": 1,
+  "batch_size": 1,
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "completeness": {
+    "carried_from_partial": 0,
+    "completed": 2916,
+    "duplicates": 0,
+    "failed": 0,
+    "missing": 0,
+    "planned": 2916,
+    "scored_this_invocation": 2916
+  },
+  "dataset_file_sha256": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+  "dtype": "bfloat16",
+  "environment": {
+    "captured_at": "2026-10-15T17:37:51+00:00",
+    "gpu": {
+      "available": true,
+      "cudnn_version": 92000,
+      "device_count": 2,
+      "devices": [
+        {
+          "capability": "9.0",
+          "index": 0,
+          "name": "NVIDIA H100 PCIe",
+          "total_memory_bytes": 85017624576
+        },
+        {
+          "capability": "9.0",
+          "index": 1,
+          "name": "NVIDIA H100 PCIe",
+          "total_memory_bytes": 85017624576
+        }
+      ],
+      "torch_cuda_version": "13.0",
+      "torch_version": "2.13.0+cu130"
+    },
+    "hostname": "<COMPUTE_NODE>",
+    "machine": "x86_64",
+    "packages": {
+      "accelerate": "1.15.0",
+      "matplotlib": "3.11.1",
+      "numpy": "2.3.5",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.1",
+      "scipy": "1.17.1",
+      "tokenizers": "0.23.2",
+      "torch": "2.13.0",
+      "transformers": "5.16.1"
+    },
+    "platform": "Linux-4.18.0-553.123.1.el8_10.0.1.x86_64-x86_64-with-glibc2.28",
+    "python_implementation": "CPython",
+    "python_version": "3.11.16"
+  },
+  "experiment": "FormalCRRC Qwen2.5-72B Same-Family Scale Extension",
+  "failures": [],
+  "finished_at": "2026-10-15T17:37:51+00:00",
+  "gpu_hours": 0.4658,
+  "hardware": {
+    "gpu_count": 2,
+    "parallelism": "layer-wise model placement across 2 GPUs on one node via transformers device_map='auto' (Accelerate big-model inference); no tensor parallelism, no pipelining of micro-batches, no offload",
+    "placement": {
+      "all_parameters_on_gpu": true,
+      "device_map": {
+        "lm_head": "1",
+        "model.embed_tokens": "0",
+        "model.layers.0": "0",
+        "model.layers.1": "0",
+        "model.layers.10": "0",
+        "model.layers.11": "0",
+        "model.layers.12": "0",
+        "model.layers.13": "0",
+        "model.layers.14": "0",
+        "model.layers.15": "0",
+        "model.layers.16": "0",
+        "model.layers.17": "0",
+        "model.layers.18": "0",
+        "model.layers.19": "0",
+        "model.layers.2": "0",
+        "model.layers.20": "0",
+        "model.layers.21": "0",
+        "model.layers.22": "0",
+        "model.layers.23": "0",
+        "model.layers.24": "0",
+        "model.layers.25": "0",
+        "model.layers.26": "0",
+        "model.layers.27": "0",
+        "model.layers.28": "0",
+        "model.layers.29": "0",
+        "model.layers.3": "0",
+        "model.layers.30": "0",
+        "model.layers.31": "0",
+        "model.layers.32": "0",
+        "model.layers.33": "0",
+        "model.layers.34": "0",
+        "model.layers.35": "0",
+        "model.layers.36": "0",
+        "model.layers.37": "0",
+        "model.layers.38": "0",
+        "model.layers.39": "1",
+        "model.layers.4": "0",
+        "model.layers.40": "1",
+        "model.layers.41": "1",
+        "model.layers.42": "1",
+        "model.layers.43": "1",
+        "model.layers.44": "1",
+        "model.layers.45": "1",
+        "model.layers.46": "1",
+        "model.layers.47": "1",
+        "model.layers.48": "1",
+        "model.layers.49": "1",
+        "model.layers.5": "0",
+        "model.layers.50": "1",
+        "model.layers.51": "1",
+        "model.layers.52": "1",
+        "model.layers.53": "1",
+        "model.layers.54": "1",
+        "model.layers.55": "1",
+        "model.layers.56": "1",
+        "model.layers.57": "1",
+        "model.layers.58": "1",
+        "model.layers.59": "1",
+        "model.layers.6": "0",
+        "model.layers.60": "1",
+        "model.layers.61": "1",
+        "model.layers.62": "1",
+        "model.layers.63": "1",
+        "model.layers.64": "1",
+        "model.layers.65": "1",
+        "model.layers.66": "1",
+        "model.layers.67": "1",
+        "model.layers.68": "1",
+        "model.layers.69": "1",
+        "model.layers.7": "0",
+        "model.layers.70": "1",
+        "model.layers.71": "1",
+        "model.layers.72": "1",
+        "model.layers.73": "1",
+        "model.layers.74": "1",
+        "model.layers.75": "1",
+        "model.layers.76": "1",
+        "model.layers.77": "1",
+        "model.layers.78": "1",
+        "model.layers.79": "1",
+        "model.layers.8": "0",
+        "model.layers.9": "0",
+        "model.norm": "1",
+        "model.rotary_emb": "1"
+      },
+      "device_map_sha256": "001788370dc60a8ce2be91229a2acf9cdbf3b6e0032a3ddfed3f7abade8d1bc1",
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "per_device": {
+        "cuda:0": {
+          "bytes": 70950825984,
+          "parameters": 35475412992
+        },
+        "cuda:1": {
+          "bytes": 74461581312,
+          "parameters": 37230790656
+        }
+      }
+    }
+  },
+  "invocations": 1,
+  "label_tokenization": {
+    "differs_from_naive_encoding": false,
+    "label_met": "A",
+    "label_not_met": "B",
+    "met_token_ids": [
+      32
+    ],
+    "naive_met_token_ids": [
+      32
+    ],
+    "naive_not_met_token_ids": [
+      33
+    ],
+    "not_met_token_ids": [
+      33
+    ],
+    "scoring_method": "single_token_next_logit",
+    "single_token_equivalence": true
+  },
+  "load_seconds": 420.6,
+  "model_id": "Qwen/Qwen2.5-72B-Instruct",
+  "model_revision_sha256": "1096efc011bbae92bd27bb7ddeb690be4010a132d1bbf3935e8e2ecdb69eaa09",
+  "partition": "DAY3_TEST",
+  "peak_gpu_memory_gib": {
+    "cuda:0": 66.229,
+    "cuda:1": 69.505
+  },
+  "preregistration_sha256": "69e71d81bbef795e04d974b2c92672cf14678395bf22963da431bad41e6aa3f1",
+  "prompt_manifest_file_sha256": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+  "prompt_template_sha256": "e5f3c5ba3dfd1ccaca0655307d8ad254598a17184c7ae40dfde63c1f660cae14",
+  "protocol": "immediate_next_token_readout",
+  "quantization": "none",
+  "raw_scores_sha256": "78dbc5286a5849c5dc590f8ada04aec9e073b93e325ef5bc09a1554c69fee8a4",
+  "rendered_prompts_byte_identical_to_14b": true,
+  "retried": 0,
+  "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+  "scoring_method": "single_token_next_logit",
+  "scoring_seconds": 416.99,
+  "slurm": {
+    "job_id": "925906",
+    "node": "<COMPUTE_NODE>",
+    "partition": "normal"
+  },
+  "source_manifest": {
+    "files": {
+      "scripts/run_day3_inference.py": "f5576be477db475fae7328b8bccbb0243f0588d57f78f95912072d2c7475bf79",
+      "scripts/run_qwen72_inference.py": "8220f516ec6243582ae19c6c216ebbc41222a4c5464164abfd757d474cb4b632",
+      "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+      "src/formalcrrc/prompts.py": "a5350ba6687fecb2d7526677bb31ad12373df58064e1096d1a15603a03308dd4",
+      "src/formalcrrc/qwen72_extension.py": "aec048576d5779c8e7c2ef547e5fa387a6c3a04a2eee257c85b6157b5d60a324",
+      "src/formalcrrc/qwen72_extension_config.py": "044b11167002342deeabbc33df46a4f4a70eed5283b64ea61d4511e88710d198",
+      "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4"
+    },
+    "tree_sha256": "9132437abc3bcd88dc3dae7072b7118ec41d83e32a1fee45e526afbf3e031b57"
+  },
+  "status": "COMPLETE",
+  "tag": "72b",
+  "tokenizer_revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+  "total_seconds": 838.37
+}

@@ -1,0 +1,32 @@
+{
+ "donors": {
+  "n": 2916,
+  "concordant": 1620,
+  "discordant": 1296,
+  "fallbacks": 162,
+  "median_length_abs_diff": 1.0,
+  "max_length_abs_diff": 148,
+  "max_reuse_of_one_donor_row": 25,
+  "by_family": {
+   "sum": {
+    "coverage": 540,
+    "max_violation": 540,
+    "numeric_tolerance": 540
+   },
+   "count": {
+    "coverage": 972,
+    "max_violation": 972,
+    "numeric_tolerance": 972
+   }
+  }
+ },
+ "seeds": {
+  "n": 5832,
+  "unique": 5832,
+  "historical_collisions": 0
+ },
+ "files": {
+  "c4_donor_assignment.parquet": "7bda2e5c85c6293479c774f1a0ff03555f6849b579401a1b28a3251a2d73a9bf",
+  "c5_seed_manifest.parquet": "05cdd6887b0aef1fd0f0ca42508fb6d4cfedd0819e46d9cd423f4405f5f44e9c"
+ }
+}

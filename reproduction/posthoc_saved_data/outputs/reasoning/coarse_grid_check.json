@@ -1,0 +1,23 @@
+{
+  "label": "POST HOC check",
+  "L9_immediate": {
+    "n_nontrivial": 288,
+    "tr": 138,
+    "trr_pct": 47.916666666666664
+  },
+  "L9_rts": {
+    "n_nontrivial": 288,
+    "tr": 258,
+    "trr_pct": 89.58333333333333
+  },
+  "L5_immediate": {
+    "n_nontrivial": 288,
+    "tr": 157,
+    "trr_pct": 54.513888888888886
+  },
+  "L5_rts": {
+    "n_nontrivial": 288,
+    "tr": 263,
+    "trr_pct": 91.31944444444444
+  }
+}

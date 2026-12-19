@@ -1,0 +1,45 @@
+{
+ "track": "2C-1 open-weight immediate readout",
+ "recorded_utc": "2026-11-27T03:30:00Z",
+ "outcomes_seen": "NONE. No candidate has been downloaded, loaded or scored. The decision uses only Hugging Face metadata, model cards and the installed library registries.",
+ "source_of_facts": "Hugging Face API (createdAt, sha, gated, safetensors parameter counts) and each repository's README, queried 2026-11-27 UTC; installed transformers 5.16.1 / vLLM 0.28.0 registries on Cluster. Dated notes are in internal_notes/2c1_selection_sources.md.",
+ "hard_criteria": {
+  "H1": "first public release (HF createdAt) in 2026",
+  "H2": "instruction/chat post-trained checkpoint (not base, preview, quantized, distilled-draft, adapter-composite or task-specialised derivative)",
+  "H3": "total parameters 8-36B (dense) or MoE whose bf16 weights fit one 80 GB H100 with >= 8 GB headroom",
+  "H4": "bf16 weights published; no quantization needed",
+  "H5": "ungated download (no HF token required) or token available",
+  "H6": "OSI-approved permissive license (Apache-2.0 or MIT)",
+  "H7": "autoregressive decoder with next-token logits (excludes diffusion LMs)",
+  "H8": "architecture supported by the installed transformers 5.16.1 (and vLLM 0.28.0 as fallback engine)",
+  "H9": "documented non-thinking / direct-answer mode reachable through the native chat template",
+  "H10_preflight": "bare 'A' and 'B' are distinct single tokens at the actual scoring position after the native template (checked in preflight; failure moves to the next candidate)"
+ },
+ "ordering_rule": "Among candidates passing H1-H9: most recent HF createdAt first; ties broken by larger total parameter count, then lexicographic repo id. Performance is not a criterion.",
+ "fallback_rule": "Move to the next candidate ONLY for a compatibility failure observed before any scientific outcome: H10 failure, non-thinking mode not reachable, model fails to load, does not fit, or produces non-finite logits on the preflight subset. Never switch after observing accuracy, TRR or any comparative metric.",
+ "ranked_candidates": [
+  {"rank": 1, "id": "ibm-granite/granite-4.2-30b", "sha": "9e668ce1c538387ef24d3644e9b0606647762636", "created": "2026-08-07", "card_release_date": "2026-08-25", "params_bf16": 29276770304, "license": "apache-2.0", "arch": "GraniteForCausalLM (dense)", "family_note": "IBM Granite: not among the submission's judge families"},
+  {"rank": 2, "id": "Qwen/Qwen3.8-27B", "sha": "37561816e66b5b9153b1b64c10968c18c1e6f4a0", "created": "2026-08-05", "params_bf16": 27781427952, "license": "apache-2.0", "arch": "Qwen3_5ForConditionalGeneration (dense, vision encoder)", "family_note": "Qwen family: NOT independent of the submission's Qwen2.5 judges; must be disclosed if used"},
+  {"rank": 3, "id": "google/gemma-4-12B-it", "sha": "43c9d014b231474fa7212dbb48a762566c2b255d", "created": "2026-05-23", "params_bf16": 11959730224, "license": "apache-2.0", "arch": "Gemma4UnifiedForConditionalGeneration", "family_note": "Gemma family (submission used Gemma-2-9B): disclose"},
+  {"rank": 4, "id": "Qwen/Qwen3.6-27B", "sha": "1cda14dd71a3f47115850eb790f416f165da1cb5", "created": "2026-04-21", "params_bf16": 27781427952, "license": "apache-2.0", "family_note": "Qwen family: disclose"},
+  {"rank": 5, "id": "Qwen/Qwen3.6-35B-A3B", "sha": "345d467b117d1fd5eda9b879a5988de9ae5f47a7", "created": "2026-04-15", "params_bf16": 35951822704, "license": "apache-2.0", "family_note": "Qwen family MoE: disclose"},
+  {"rank": 6, "id": "google/gemma-4-31B-it", "sha": "842da3794eaa0b77d5f08bae87a17459d91ff475", "created": "2026-03-11", "params_bf16": 31273088876, "license": "apache-2.0", "family_note": "Gemma family: disclose"},
+  {"rank": 7, "id": "google/gemma-4-26B-A4B-it", "sha": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52", "created": "2026-03-11", "params_bf16": 25805936206, "license": "apache-2.0", "family_note": "Gemma family MoE: disclose"},
+  {"rank": 8, "id": "Qwen/Qwen3.5-27B", "sha": "81a287ca484a5e71148f5beb7f367bb5286d70f9", "created": "2026-02-24", "params_bf16": 27781419504, "license": "apache-2.0", "family_note": "Qwen family: disclose"}
+ ],
+ "excluded": [
+  {"id": "ibm-granite/granite-switch-4.1-30b / -8b (2026-10-14)", "reason": "H2: adapter-composite system (base + aLoRA adapters + encoder switched by control tokens); H8: GraniteSwitchForCausalLM not in vLLM 0.28 registry"},
+  {"id": "ibm-granite/granite-4.1-8b-llmon-preview, granite-switch-*-preview", "reason": "H2: preview"},
+  {"id": "nvidia/Nemotron-Labs-Sigma-8B-instruct and distill variants (2026-10/11)", "reason": "H7: continuous diffusion language model; H6: NVIDIA Nemotron Open Model License"},
+  {"id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 (2026-10-05)", "reason": "H3: 4.5B effective parameters; H6: NVIDIA license; derivative of Gemma 4"},
+  {"id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB", "reason": "H3: 74B total; quantized"},
+  {"id": "microsoft/Phi-4-reasoning-vision-15B (2026-01-23)", "reason": "H9: reasoning-only checkpoint"},
+  {"id": "allenai/Olmo-Hybrid-Instruct-* (7.4B)", "reason": "H3: below 8B"},
+  {"id": "swiss-ai/Apertus-v1.5-*", "reason": "H5: gated=auto (click-through)"},
+  {"id": "CohereLabs/North-Mini-Code-1.0", "reason": "H2: code-specialised"},
+  {"id": "Qwen/Qwen3.5-9B (9.7B)", "reason": "passes; ranks below the listed candidates by date"},
+  {"id": "~70B second families (e.g. Apertus-70B), Llama (gated), proprietary", "reason": "reserved for the follow-up paper / out of scope / gated"}
+ ],
+ "selected": "ibm-granite/granite-4.2-30b",
+ "selected_sha": "9e668ce1c538387ef24d3644e9b0606647762636"
+}

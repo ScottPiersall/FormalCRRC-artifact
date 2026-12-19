@@ -1,0 +1,234 @@
+{
+  "partial_n": 33,
+  "full_n": 276,
+  "history_summary_sha256": "95bd85ad2e26ad11c8610de9f76a88ab77ce11fd7d66cfbb96cd2393b2befb2d",
+  "planning_math_source_sha256": "be9a5e86cbfdfd2a2600a1695bd161d6392a7c4eac4f3d419430b3919bbb958b",
+  "rows": [
+    {
+      "scenario": "historical_not_forecast",
+      "n_partial": 33,
+      "alpha": 0.05,
+      "assumed_delta": [
+        0.1352657004830918,
+        -0.30434782608695654,
+        0.5217391304347826
+      ],
+      "assumed_discordance_probability": 0.391304347826087,
+      "accuracy_power_normal": 0.981252302175347,
+      "FSRR_power_exact_paired_binary": 0.7982949026931955,
+      "oracle_power_normal": 0.8226021919396214,
+      "accuracy_FSRR_joint_power_lower_bound": 0.7795472048685426,
+      "all_three_joint_power_lower_bound": 0.6021493968081639,
+      "approximate_halfwidths": [
+        0.06561799466218644,
+        0.1864626398827496,
+        0.3544150731600778
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "historical_not_forecast",
+      "n_partial": 33,
+      "alpha": 0.008333333333333333,
+      "assumed_delta": [
+        0.1352657004830918,
+        -0.30434782608695654,
+        0.5217391304347826
+      ],
+      "assumed_discordance_probability": 0.391304347826087,
+      "accuracy_power_normal": 0.919547657978736,
+      "FSRR_power_exact_paired_binary": 0.537827265749738,
+      "oracle_power_normal": 0.5975581736177683,
+      "accuracy_FSRR_joint_power_lower_bound": 0.4573749237284741,
+      "all_three_joint_power_lower_bound": 0.0549330973462423,
+      "approximate_halfwidths": [
+        0.08832670041592501,
+        0.2509925793446574,
+        0.4770690441099081
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "half_historical_not_forecast",
+      "n_partial": 33,
+      "alpha": 0.05,
+      "assumed_delta": [
+        0.0676328502415459,
+        -0.15217391304347827,
+        0.2608695652173913
+      ],
+      "assumed_discordance_probability": 0.391304347826087,
+      "accuracy_power_normal": 0.5240292356425874,
+      "FSRR_power_exact_paired_binary": 0.19877742627554582,
+      "oracle_power_normal": 0.3028003031307525,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.06561799466218644,
+        0.2070150969091257,
+        0.3544150731600778
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "half_historical_not_forecast",
+      "n_partial": 33,
+      "alpha": 0.008333333333333333,
+      "assumed_delta": [
+        0.0676328502415459,
+        -0.15217391304347827,
+        0.2608695652173913
+      ],
+      "assumed_discordance_probability": 0.391304347826087,
+      "accuracy_power_normal": 0.26825269558469866,
+      "FSRR_power_exact_paired_binary": 0.0628350451128527,
+      "oracle_power_normal": 0.11594628093357649,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.08832670041592501,
+        0.27865771486008345,
+        0.4770690441099081
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "meaningful_design_assumption",
+      "n_partial": 33,
+      "alpha": 0.05,
+      "assumed_delta": [
+        0.05,
+        -0.15,
+        0.25
+      ],
+      "assumed_discordance_probability": 0.5,
+      "accuracy_power_normal": 0.3207060543967941,
+      "FSRR_power_exact_paired_binary": 0.16573489084598478,
+      "oracle_power_normal": 0.28223975342933355,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.06561799466218644,
+        0.23576417254751295,
+        0.3544150731600778
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "meaningful_design_assumption",
+      "n_partial": 33,
+      "alpha": 0.008333333333333333,
+      "assumed_delta": [
+        0.05,
+        -0.15,
+        0.25
+      ],
+      "assumed_discordance_probability": 0.5,
+      "accuracy_power_normal": 0.12616567687734895,
+      "FSRR_power_exact_paired_binary": 0.04894287218748024,
+      "oracle_power_normal": 0.1046372154397436,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.08832670041592501,
+        0.3173561085586328,
+        0.4770690441099081
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "small_design_assumption",
+      "n_partial": 33,
+      "alpha": 0.05,
+      "assumed_delta": [
+        0.03,
+        -0.1,
+        0.15
+      ],
+      "assumed_discordance_probability": 0.5,
+      "accuracy_power_normal": 0.14583523012549693,
+      "FSRR_power_exact_paired_binary": 0.08500143236992182,
+      "oracle_power_normal": 0.1317843177161428,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.06561799466218644,
+        0.23883015533042548,
+        0.3544150731600778
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "small_design_assumption",
+      "n_partial": 33,
+      "alpha": 0.008333333333333333,
+      "assumed_delta": [
+        0.03,
+        -0.1,
+        0.15
+      ],
+      "assumed_discordance_probability": 0.5,
+      "accuracy_power_normal": 0.04094304406503856,
+      "FSRR_power_exact_paired_binary": 0.020005133413315404,
+      "oracle_power_normal": 0.03550835035080192,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.08832670041592501,
+        0.3214831493824323,
+        0.4770690441099081
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "meaningful_double_variance",
+      "n_partial": 33,
+      "alpha": 0.05,
+      "assumed_delta": [
+        0.05,
+        -0.15,
+        0.25
+      ],
+      "assumed_discordance_probability": 0.5,
+      "accuracy_power_normal": 0.18429836198953928,
+      "FSRR_power_exact_paired_binary": 0.16573489084598478,
+      "oracle_power_normal": 0.164614141728563,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.09279785798698943,
+        0.23576417254751295,
+        0.5012186031724347
+      ],
+      "not_observed_judge_effects": true
+    },
+    {
+      "scenario": "meaningful_double_variance",
+      "n_partial": 33,
+      "alpha": 0.008333333333333333,
+      "assumed_delta": [
+        0.05,
+        -0.15,
+        0.25
+      ],
+      "assumed_discordance_probability": 0.5,
+      "accuracy_power_normal": 0.05691017492553152,
+      "FSRR_power_exact_paired_binary": 0.04894287218748024,
+      "oracle_power_normal": 0.04854076536568221,
+      "accuracy_FSRR_joint_power_lower_bound": 0,
+      "all_three_joint_power_lower_bound": 0,
+      "approximate_halfwidths": [
+        0.12491281764786645,
+        0.3173561085586328,
+        0.6746775123686004
+      ],
+      "not_observed_judge_effects": true
+    }
+  ],
+  "basis": "Same previously labeled effect/variance/discordance assumptions, now evaluated at observed truth-defined sample size. No formal judge effects have been observed.",
+  "CI_target_limit": "Wilson yield interval assumes exchangeable tasks from a source; the fixed eligible pool itself has the exact observed proportion. It does not justify extending this frozen pool.",
+  "shortfall_against_planning_reference": 47,
+  "shortfall_against_descriptive_reference": 7,
+  "sample_top_up": false,
+  "power_note": "Normal approximations for continuous differences, exact McNemar for FSRR; normal halfwidths are planning approximations. No assured joint power across judges or metrics; historical effects are not forecasts."
+}

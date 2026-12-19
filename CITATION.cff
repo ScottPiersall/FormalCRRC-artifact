@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper. Release candidate: repository URL and version to be finalised at publication."
+title: "FormalCRRC: Locating and Repairing Rubric Decision Boundaries in LLM Judges"
+type: software
+authors:
+  - given-names: Scott
+    family-names: Piersall
+  - given-names: Yang
+    family-names: Gao
+  - given-names: Shenyang
+    family-names: Liu
+  - given-names: Liqiang
+    family-names: Wang
+version: "1.0.0-rc1"
+license: MIT

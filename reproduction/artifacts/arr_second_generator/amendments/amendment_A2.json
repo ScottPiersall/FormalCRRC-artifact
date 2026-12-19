@@ -1,0 +1,19 @@
+{
+ "amendment": "A2",
+ "recorded_utc": "2026-11-27T09:57:50Z",
+ "submission": "job 1254505 submitted 2026-11-27T09:57:56Z (appended to package/work/jobs_ledger.txt and logs/submit_judge.log)",
+ "protocol_sha256": "041f0176a091086f4fb9cdc39d6482f1b334ff451fa022aed15e1138e10ae791",
+ "package_manifest_sha256": "1ccc6ba09d18b5539e421bc0e3b95a910f2debdeca7bd901a4115260894472a0",
+ "materiality": "NON-MATERIAL (resources/infrastructure only). No change to generator, candidates, tasks, tests, truth, judge, template, protocols, decoding, readout, endpoints, statistical tests, multiplicity or missing-data rules. The frozen package (manifest 1ccc6ba0...) is unchanged.",
+ "trigger": "Judge chunk qwen_02 (job 1254337, <COMPUTE_NODE>, 2:40:43 elapsed) reached the original worker's clean time checkpoint with 1055/1242 conditions complete and 187 pending. Chunks qwen_01, qwen_03, qwen_04 completed 1242/1242. Total 4781/4968.",
+ "outcomes_seen": "OPERATIONAL ONLY: job states, result-file counts, per-row status field ('ok'), slot checkpoint reasons. No score, margin, verdict, accuracy, FSRR, E*, or any endpoint had been computed or inspected.",
+ "why_this_is_not_an_extension": "The frozen stop_rule is 'at cap or cutoff stop and report incomplete; no extensions, no outcome-driven reruns'. Neither cap (12 GPU-h; 39,567 s used) nor cutoff (2026-11-29T17:00Z) had been reached. Resuming from a clean time checkpoint is the original Stage B worker's designed mechanism: the worker recomputes the pending set from the result store and runs only conditions with no stored result; no completed condition is re-run or replaced. The 187 pending conditions are determined by chunk order, not by any outcome.",
+ "changes": [
+  {
+   "what": "one resume submission of chunk qwen_02 using the unchanged arr_2d_judge.sbatch and unchanged package, on a NEW slot number 05 (so slot 02's claim/checkpoint records are preserved), with sbatch --time=00:59:00 overriding the 02:45:00 directive",
+   "why": "the unchanged gate requires used GPU seconds + allocation limit <= 43,200 s; 39,567 + 3,540 = 43,107 s. Expected need ~13 min model load + ~19 min for 187 conditions at ~6 s each."
+  }
+ ],
+ "if_resume_incomplete": "Any condition still pending when the resume job checkpoints or hits its limit is reported missing under the frozen missing-data rule (complete-paired estimates + identification bounds). No further submission: the cap would be exhausted.",
+ "author_approval": "not required (non-material, within authorized cap/cutoff); disclosed in reports"
+}

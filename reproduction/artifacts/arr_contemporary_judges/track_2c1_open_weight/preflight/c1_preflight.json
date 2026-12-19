@@ -1,0 +1,101 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-1: matched open-weight immediate readout",
+ "started": "2026-11-27T03:37:27Z",
+ "model_id": "ibm-granite/granite-4.2-30b",
+ "revision": "9e668ce1c538387ef24d3644e9b0606647762636",
+ "template_kwargs": {
+  "enable_thinking": false
+ },
+ "checks": {
+  "snapshot_is_pinned_revision": true,
+  "config_bf16": true,
+  "n_rows": true,
+  "n_artifacts": true,
+  "n_nontrivial_288_96_per_family": true,
+  "compliance_transform_verified": true,
+  "true_boundary_matches_z": true,
+  "user_message_bytes_match_manifest": true,
+  "user_message_verbatim_in_render": true,
+  "non_thinking_generation_prefix": true,
+  "labels_single_token_identical_all_rows": true,
+  "labels_distinct": true,
+  "persisted_ids_cast_to_python_int": true,
+  "cuda_available": true,
+  "weights_bf16": true,
+  "finite_margins_subset": true,
+  "identity_within_1e-3": true
+ },
+ "info": {
+  "config": {
+   "model_type": "granite",
+   "architectures": [
+    "GraniteForCausalLM"
+   ],
+   "dtype": "bfloat16",
+   "torch_dtype": "bfloat16",
+   "num_hidden_layers": 64,
+   "hidden_size": 4096,
+   "vocab_size": 100352,
+   "max_position_embeddings": 131072
+  },
+  "chat_template_sha256": "f0ba43f79b3cabca5e5a7584c77aec92f49feae45cdf7779c87d9fc54cd90258",
+  "tokenizer_class": "TokenizersBackend",
+  "bos_token": "<s>",
+  "eos_token": "<|im_end|>",
+  "label_ids": {
+   "A": 32,
+   "B": 33,
+   "A_decoded": "A",
+   "B_decoded": "B",
+   "naive_A": [
+    32
+   ],
+   "naive_B": [
+    33
+   ]
+  },
+  "rendered_wrapper_example": "<|im_start|>system\n<|im_end|>\n<|im_start|>user\n<USER MESSAGE><|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "render_manifest_sha256": "f6e7cfed30c69d136ba15f32d19e54cf47d40efee62cdf59c4babc50afdba752",
+  "n_prompt_tokens": {
+   "min": 140,
+   "median": 280.0,
+   "max": 289
+  },
+  "gpu": "NVIDIA H100 PCIe",
+  "gpu_mem_free_before_load_gib": 78.73,
+  "model_load_seconds": 208.6,
+  "param_dtypes": [
+   "torch.bfloat16"
+  ],
+  "attn_implementation": "sdpa",
+  "n_params": 29276770304,
+  "gpu_mem_allocated_gib": 54.53,
+  "seconds_per_row": 0.2287,
+  "gpu_mem_peak_gib": 54.75,
+  "versions": {
+   "torch": "2.13.0",
+   "transformers": "5.16.1",
+   "tokenizers": "0.23.2",
+   "accelerate": null,
+   "safetensors": "0.8.0"
+  }
+ },
+ "problems": [],
+ "repeat_scoring": {
+  "n": 128,
+  "max_abs_diff": 0.0,
+  "mean_abs_diff": 0.0,
+  "verdict_flips": 0,
+  "order": "forward then reversed, one prompt per forward pass"
+ },
+ "logit_logprob_identity": {
+  "max_abs_diff": 4.6938657760620117e-07,
+  "note": "margin (logit diff) vs log-softmax diff, same logits"
+ },
+ "readout_position": {
+  "rows_top_token_is_A_or_B": 92,
+  "n": 128
+ },
+ "finished": "2026-11-27T03:41:37Z",
+ "status": "PASS"
+}

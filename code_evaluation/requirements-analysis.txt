@@ -1,0 +1,5 @@
+# Recorded scientific runtime for historical and post-hoc analyses; Python 3.12.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.2
+matplotlib==3.10.1

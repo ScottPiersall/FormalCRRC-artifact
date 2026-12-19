@@ -1,0 +1,19 @@
+{
+ "utc": "2026-11-27T04:51:23Z",
+ "wall_s": 850.4,
+ "stats": {
+  "sent": 5832,
+  "ok": 5832,
+  "failed": 0,
+  "model_mismatch": 0,
+  "budget_stop": false
+ },
+ "requests_with_record": 5832,
+ "requests_ok": 5832,
+ "expected": 5832,
+ "complete": true,
+ "spent_usd": 13.7278,
+ "cap_usd": 300.0,
+ "responses_sha256": "f10fe563fb7901edf5faf4818dc571164eb98fb9699739ff97984910190ecf03",
+ "protocol_sha256": "2577ed33a2fc760a0b75a7777c7a695f11c46bcb008068066e16cff79ede7436"
+}

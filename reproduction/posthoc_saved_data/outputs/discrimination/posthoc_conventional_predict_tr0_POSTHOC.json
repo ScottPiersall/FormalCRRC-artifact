@@ -1,0 +1,59 @@
+{
+ "note": "POST HOC; S3 (Day-3 TEST) immediate readout; nontrivial artifacts; TR from metrics_by_artifact.translation_reachable; decision met iff margin>=0",
+ "google/gemma-2-9b-it": {
+  "n_nontrivial": 288,
+  "TR1_count": 174,
+  "TR0_count": 114,
+  "pooled_accuracy_nontrivial": 0.6207561728395061,
+  "AUROC_low_accuracy_predicts_TR0": 0.4993446259326477,
+  "AUROC_high_brier_predicts_TR0": 0.5183000604960678,
+  "AUROC_high_TCE_predicts_TR0": 0.4924631982254487,
+  "mean_acc_TR0": 0.6403508771929824,
+  "mean_acc_TR1": 0.6079182630906769,
+  "mean_brier_TR0": 0.34963252532305655,
+  "mean_brier_TR1": 0.385319685936878,
+  "share_TR0_with_acc_ge_7of9": 0.41228070175438597
+ },
+ "meta-llama/Llama-3.1-8B-Instruct": {
+  "n_nontrivial": 288,
+  "TR1_count": 78,
+  "TR0_count": 210,
+  "pooled_accuracy_nontrivial": 0.558641975308642,
+  "AUROC_low_accuracy_predicts_TR0": 0.44835164835164837,
+  "AUROC_high_brier_predicts_TR0": 0.46684981684981686,
+  "AUROC_high_TCE_predicts_TR0": 0.47115384615384615,
+  "mean_acc_TR0": 0.5746031746031744,
+  "mean_acc_TR1": 0.5156695156695155,
+  "mean_brier_TR0": 0.3342143466893725,
+  "mean_brier_TR1": 0.37953520591064777,
+  "share_TR0_with_acc_ge_7of9": 0.3333333333333333
+ },
+ "mistralai/Mistral-7B-Instruct-v0.3": {
+  "n_nontrivial": 288,
+  "TR1_count": 96,
+  "TR0_count": 192,
+  "pooled_accuracy_nontrivial": 0.6296296296296295,
+  "AUROC_low_accuracy_predicts_TR0": 0.5785861545138888,
+  "AUROC_high_brier_predicts_TR0": 0.6454535590277778,
+  "AUROC_high_TCE_predicts_TR0": 0.5609537760416666,
+  "mean_acc_TR0": 0.6140046296296297,
+  "mean_acc_TR1": 0.6608796296296297,
+  "mean_brier_TR0": 0.34297578814205804,
+  "mean_brier_TR1": 0.267628334339762,
+  "share_TR0_with_acc_ge_7of9": 0.3489583333333333
+ },
+ "Qwen/Qwen2.5-14B-Instruct": {
+  "n_nontrivial": 288,
+  "TR1_count": 138,
+  "TR0_count": 150,
+  "pooled_accuracy_nontrivial": 0.746141975308642,
+  "AUROC_low_accuracy_predicts_TR0": 0.6488647342995169,
+  "AUROC_high_brier_predicts_TR0": 0.6672463768115942,
+  "AUROC_high_TCE_predicts_TR0": 0.7266425120772947,
+  "mean_acc_TR0": 0.7051851851851851,
+  "mean_acc_TR1": 0.7906602254428342,
+  "mean_brier_TR0": 0.28911039351737455,
+  "mean_brier_TR1": 0.20418011316435702,
+  "share_TR0_with_acc_ge_7of9": 0.5933333333333334
+ }
+}

@@ -1,0 +1,4766 @@
+{
+  "completed_utc": "2026-09-15T03:16:22.627873+00:00",
+  "tasks": 276,
+  "reliable_tasks": 276,
+  "unreliable_tasks": 0,
+  "z_counts": {
+    "0": 144,
+    "8": 99,
+    "4": 4,
+    "2": 4,
+    "6": 8,
+    "1": 8,
+    "3": 4,
+    "7": 4,
+    "5": 1
+  },
+  "z0": 144,
+  "partial": 33,
+  "z8": 99,
+  "partial_fraction": 0.11956521739130435,
+  "partial_fraction_Wilson95": [
+    0.0864165467659373,
+    0.16315854877215594
+  ],
+  "all_eight_pass_fraction": 0.358695652173913,
+  "planning_partial_reference": 80,
+  "minimum_descriptive_partial_reference": 40,
+  "top_up_allowed": false,
+  "planned_test_invocations": 4416,
+  "actual_test_invocations": 4416,
+  "CPU_container_wall_seconds_sum": 478.56479959981516,
+  "CPU_worker_wall_seconds_sum": 47.477456698718015,
+  "test_status_counts": {
+    "candidate_exception": 2060,
+    "ok": 2338,
+    "candidate_memory_exhaustion": 16,
+    "candidate_timeout": 2
+  },
+  "candidate_exception_counts": {
+    "AssertionError": 1088,
+    "ValueError": 126,
+    "ZeroDivisionError": 16,
+    "TypeError": 250,
+    "RecursionError": 24,
+    "ModuleNotFoundError": 256,
+    "AttributeError": 80,
+    "NameError": 32,
+    "IndexError": 60,
+    "ImportError": 112,
+    "SyntaxError": 16
+  },
+  "independent_serialized_equality_checks": 2336,
+  "serialized_equality_unavailable": [
+    {
+      "task_id": "Mbpp/286",
+      "verifier": 0,
+      "test_index": 1,
+      "reason": "nonliteral_or_truncated_repr"
+    },
+    {
+      "task_id": "Mbpp/286",
+      "verifier": 1,
+      "test_index": 1,
+      "reason": "nonliteral_or_truncated_repr"
+    }
+  ],
+  "cross_seed_repr_differences": [],
+  "truth_verification_limit": "Two call implementations with separate fresh processes/hash seeds, plus external equality checks for literal serializations; not an independent human reviewer or new reference algorithm.",
+  "new_candidate_generation": 0,
+  "new_judge_inference": 0,
+  "GPU_submissions": 0,
+  "task_rows": [
+    {
+      "task_id": "Mbpp/456",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/58",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/741",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/244",
+      "truth_reliable": true,
+      "z": 4,
+      "pass_bits": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/748",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/594",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/260",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/460",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/598",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/142",
+      "truth_reliable": true,
+      "z": 2,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/299",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/724",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/770",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/784",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/409",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/752",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/583",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/735",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/803",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/415",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/587",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/68",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/739",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/455",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/758",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/453",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/778",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/593",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/805",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/292",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/71",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/637",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/77",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/633",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/100",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/128",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/771",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/109",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/105",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/804",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/18",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/273",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/620",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/454",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/602",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/59",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/780",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/256",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/123",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/732",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/624",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/597",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/405",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/765",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/604",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/430",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/168",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/389",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/414",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/65",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/257",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/223",
+      "truth_reliable": true,
+      "z": 2,
+      "pass_bits": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/441",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/559",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/135",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/612",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/478",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/600",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/127",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/563",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/11",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/757",
+      "truth_reliable": true,
+      "z": 3,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/166",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/736",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/129",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/308",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/782",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/424",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/20",
+      "truth_reliable": true,
+      "z": 7,
+      "pass_bits": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/751",
+      "truth_reliable": true,
+      "z": 4,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/578",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/419",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/589",
+      "truth_reliable": true,
+      "z": 2,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/9",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/67",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/398",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/74",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/477",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/94",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/224",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/266",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/116",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/777",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/132",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/473",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/172",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/759",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/271",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/84",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/138",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/96",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/799",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/772",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/474",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/268",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/406",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/446",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/564",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/230",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/102",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/790",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/447",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/125",
+      "truth_reliable": true,
+      "z": 4,
+      "pass_bits": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/130",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/471",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/586",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/436",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/743",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/555",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/631",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/131",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/118",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/720",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/92",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/412",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/728",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/296",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/61",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/623",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/89",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/722",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/6",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/306",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/472",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/437",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/19",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/277",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/619",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/614",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/562",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/69",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/388",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/79",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/97",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/628",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/262",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/781",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/170",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/133",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/733",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/103",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/310",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/448",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/253",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/301",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/632",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/309",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/297",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/272",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/643",
+      "truth_reliable": true,
+      "z": 7,
+      "pass_bits": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/809",
+      "truth_reliable": true,
+      "z": 3,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/91",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/576",
+      "truth_reliable": true,
+      "z": 7,
+      "pass_bits": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/165",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/283",
+      "truth_reliable": true,
+      "z": 3,
+      "pass_bits": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/259",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/806",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/8",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/754",
+      "truth_reliable": true,
+      "z": 2,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/591",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/610",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/476",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/404",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/95",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/807",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/740",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/421",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/429",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/801",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/791",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/560",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/104",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/161",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/427",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/749",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/433",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/644",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/101",
+      "truth_reliable": true,
+      "z": 1,
+      "pass_bits": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/66",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/567",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/106",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/390",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/611",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/280",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/284",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/274",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/16",
+      "truth_reliable": true,
+      "z": 4,
+      "pass_bits": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/786",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/392",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/420",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/785",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/279",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/556",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/247",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/726",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/119",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/240",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/470",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/75",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/12",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/285",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/87",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/639",
+      "truth_reliable": true,
+      "z": 6,
+      "pass_bits": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/577",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/269",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/64",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/573",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/426",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/730",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/90",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/238",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/62",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/57",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/413",
+      "truth_reliable": true,
+      "z": 3,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/270",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/171",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/113",
+      "truth_reliable": true,
+      "z": 7,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/286",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/264",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/766",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/391",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/294",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/167",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/465",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/797",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/108",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/17",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/616",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/145",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/565",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/227",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/235",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/762",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/239",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/764",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/744",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/278",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/450",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/792",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/56",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/226",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/162",
+      "truth_reliable": true,
+      "z": 5,
+      "pass_bits": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/457",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/63",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/397",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/86",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/775",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/760",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/237",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/723",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/445",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/638",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/70",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/459",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/479",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/796",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/468",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/580",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/311",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/265",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/572",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/641",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/435",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/463",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/72",
+      "truth_reliable": true,
+      "z": 0,
+      "pass_bits": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    },
+    {
+      "task_id": "Mbpp/475",
+      "truth_reliable": true,
+      "z": 8,
+      "pass_bits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "reliable",
+      "CPU_attempts": 1
+    }
+  ]
+}

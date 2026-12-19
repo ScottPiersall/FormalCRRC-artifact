@@ -1,0 +1,739 @@
+{
+  "finished_at": "2026-10-15T08:21:41+00:00",
+  "hardware": {
+    "device_map": "auto",
+    "gpu_count": 2,
+    "gpu_names": [
+      "NVIDIA H100 PCIe",
+      "NVIDIA H100 PCIe"
+    ],
+    "max_memory_per_gpu": "76GiB",
+    "parallelism": "layer-wise model placement across 2 GPUs on one node via transformers device_map='auto' (Accelerate big-model inference); no tensor parallelism, no pipelining of micro-batches, no offload"
+  },
+  "model_72b": {
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "checks": {
+      "all_s3_prompts_render_byte_identical_to_14b": true,
+      "chat_template_identical_to_14b": true,
+      "development_scores_identical_across_passes_and_loads": true,
+      "label_token_ids_identical_to_14b": true,
+      "label_tokenization_matches_render_check": true,
+      "label_tokenization_stable_on_all_s3_prompts": true,
+      "label_tokens_decode_to_A_and_B": true,
+      "labels_are_single_token": true,
+      "loaded_twice": true,
+      "no_offload": true,
+      "parameter_count_matches_index_metadata": true,
+      "placement_identical_across_loads": true,
+      "placement_spans_two_gpus": true,
+      "scoring_method_is_single_token_next_logit": true,
+      "weights_are_bfloat16": true
+    },
+    "label_tokenization": {
+      "differs_from_naive_encoding": false,
+      "label_met": "A",
+      "label_not_met": "B",
+      "met_token_ids": [
+        32
+      ],
+      "naive_met_token_ids": [
+        32
+      ],
+      "naive_not_met_token_ids": [
+        33
+      ],
+      "not_met_token_ids": [
+        33
+      ],
+      "scoring_method": "single_token_next_logit",
+      "single_token_equivalence": true
+    },
+    "loads": [
+      {
+        "attempt": 1,
+        "development_prompts": [
+          {
+            "is_study_prompt": false,
+            "margin": 20.1875,
+            "n_prompt_tokens": 34,
+            "p_met": 0.9999999982912435,
+            "prompt": "Name one primary colour.",
+            "raw_score_met": 28.625,
+            "raw_score_not_met": 8.4375,
+            "rendered_prompt_sha256": "154521cb493fa4dba4091561e9834e9bf25703afbfbcb97872901dbc2ba9b9e0",
+            "scoring_method": "single_token_next_logit"
+          },
+          {
+            "is_study_prompt": false,
+            "margin": -17.875,
+            "n_prompt_tokens": 55,
+            "p_met": 1.725782769012759e-08,
+            "prompt": "Decide whether 91 is a prime number.\nReturn A if it is prime.\nReturn B if it is not prime.",
+            "raw_score_met": 23.125,
+            "raw_score_not_met": 41.0,
+            "rendered_prompt_sha256": "e3717276f2cf60fe11ffc40b71a11eecde5a3eacad3833241a5c5e6d5c7c5590",
+            "scoring_method": "single_token_next_logit"
+          }
+        ],
+        "label_tokenization": {
+          "differs_from_naive_encoding": false,
+          "label_met": "A",
+          "label_not_met": "B",
+          "met_token_ids": [
+            32
+          ],
+          "naive_met_token_ids": [
+            32
+          ],
+          "naive_not_met_token_ids": [
+            33
+          ],
+          "not_met_token_ids": [
+            33
+          ],
+          "scoring_method": "single_token_next_logit",
+          "single_token_equivalence": true
+        },
+        "load_seconds": 191.7,
+        "parameter_count": 72706203648,
+        "peak_gpu_memory_gib": {
+          "cuda:0": 66.133,
+          "cuda:1": 69.404
+        },
+        "placement": {
+          "all_parameters_on_gpu": true,
+          "device_map": {
+            "lm_head": "1",
+            "model.embed_tokens": "0",
+            "model.layers.0": "0",
+            "model.layers.1": "0",
+            "model.layers.10": "0",
+            "model.layers.11": "0",
+            "model.layers.12": "0",
+            "model.layers.13": "0",
+            "model.layers.14": "0",
+            "model.layers.15": "0",
+            "model.layers.16": "0",
+            "model.layers.17": "0",
+            "model.layers.18": "0",
+            "model.layers.19": "0",
+            "model.layers.2": "0",
+            "model.layers.20": "0",
+            "model.layers.21": "0",
+            "model.layers.22": "0",
+            "model.layers.23": "0",
+            "model.layers.24": "0",
+            "model.layers.25": "0",
+            "model.layers.26": "0",
+            "model.layers.27": "0",
+            "model.layers.28": "0",
+            "model.layers.29": "0",
+            "model.layers.3": "0",
+            "model.layers.30": "0",
+            "model.layers.31": "0",
+            "model.layers.32": "0",
+            "model.layers.33": "0",
+            "model.layers.34": "0",
+            "model.layers.35": "0",
+            "model.layers.36": "0",
+            "model.layers.37": "0",
+            "model.layers.38": "0",
+            "model.layers.39": "1",
+            "model.layers.4": "0",
+            "model.layers.40": "1",
+            "model.layers.41": "1",
+            "model.layers.42": "1",
+            "model.layers.43": "1",
+            "model.layers.44": "1",
+            "model.layers.45": "1",
+            "model.layers.46": "1",
+            "model.layers.47": "1",
+            "model.layers.48": "1",
+            "model.layers.49": "1",
+            "model.layers.5": "0",
+            "model.layers.50": "1",
+            "model.layers.51": "1",
+            "model.layers.52": "1",
+            "model.layers.53": "1",
+            "model.layers.54": "1",
+            "model.layers.55": "1",
+            "model.layers.56": "1",
+            "model.layers.57": "1",
+            "model.layers.58": "1",
+            "model.layers.59": "1",
+            "model.layers.6": "0",
+            "model.layers.60": "1",
+            "model.layers.61": "1",
+            "model.layers.62": "1",
+            "model.layers.63": "1",
+            "model.layers.64": "1",
+            "model.layers.65": "1",
+            "model.layers.66": "1",
+            "model.layers.67": "1",
+            "model.layers.68": "1",
+            "model.layers.69": "1",
+            "model.layers.7": "0",
+            "model.layers.70": "1",
+            "model.layers.71": "1",
+            "model.layers.72": "1",
+            "model.layers.73": "1",
+            "model.layers.74": "1",
+            "model.layers.75": "1",
+            "model.layers.76": "1",
+            "model.layers.77": "1",
+            "model.layers.78": "1",
+            "model.layers.79": "1",
+            "model.layers.8": "0",
+            "model.layers.9": "0",
+            "model.norm": "1",
+            "model.rotary_emb": "1"
+          },
+          "device_map_sha256": "001788370dc60a8ce2be91229a2acf9cdbf3b6e0032a3ddfed3f7abade8d1bc1",
+          "dtypes": [
+            "torch.bfloat16"
+          ],
+          "per_device": {
+            "cuda:0": {
+              "bytes": 70950825984,
+              "parameters": 35475412992
+            },
+            "cuda:1": {
+              "bytes": 74461581312,
+              "parameters": 37230790656
+            }
+          }
+        },
+        "scores_pass_1": [
+          [
+            28.625,
+            8.4375
+          ],
+          [
+            23.125,
+            41.0
+          ]
+        ],
+        "scores_pass_2": [
+          [
+            28.625,
+            8.4375
+          ],
+          [
+            23.125,
+            41.0
+          ]
+        ]
+      },
+      {
+        "attempt": 2,
+        "development_prompts": [
+          {
+            "is_study_prompt": false,
+            "margin": 20.1875,
+            "n_prompt_tokens": 34,
+            "p_met": 0.9999999982912435,
+            "prompt": "Name one primary colour.",
+            "raw_score_met": 28.625,
+            "raw_score_not_met": 8.4375,
+            "rendered_prompt_sha256": "154521cb493fa4dba4091561e9834e9bf25703afbfbcb97872901dbc2ba9b9e0",
+            "scoring_method": "single_token_next_logit"
+          },
+          {
+            "is_study_prompt": false,
+            "margin": -17.875,
+            "n_prompt_tokens": 55,
+            "p_met": 1.725782769012759e-08,
+            "prompt": "Decide whether 91 is a prime number.\nReturn A if it is prime.\nReturn B if it is not prime.",
+            "raw_score_met": 23.125,
+            "raw_score_not_met": 41.0,
+            "rendered_prompt_sha256": "e3717276f2cf60fe11ffc40b71a11eecde5a3eacad3833241a5c5e6d5c7c5590",
+            "scoring_method": "single_token_next_logit"
+          }
+        ],
+        "label_tokenization": {
+          "differs_from_naive_encoding": false,
+          "label_met": "A",
+          "label_not_met": "B",
+          "met_token_ids": [
+            32
+          ],
+          "naive_met_token_ids": [
+            32
+          ],
+          "naive_not_met_token_ids": [
+            33
+          ],
+          "not_met_token_ids": [
+            33
+          ],
+          "scoring_method": "single_token_next_logit",
+          "single_token_equivalence": true
+        },
+        "load_seconds": 172.8,
+        "parameter_count": 72706203648,
+        "peak_gpu_memory_gib": {
+          "cuda:0": 66.133,
+          "cuda:1": 69.404
+        },
+        "placement": {
+          "all_parameters_on_gpu": true,
+          "device_map": {
+            "lm_head": "1",
+            "model.embed_tokens": "0",
+            "model.layers.0": "0",
+            "model.layers.1": "0",
+            "model.layers.10": "0",
+            "model.layers.11": "0",
+            "model.layers.12": "0",
+            "model.layers.13": "0",
+            "model.layers.14": "0",
+            "model.layers.15": "0",
+            "model.layers.16": "0",
+            "model.layers.17": "0",
+            "model.layers.18": "0",
+            "model.layers.19": "0",
+            "model.layers.2": "0",
+            "model.layers.20": "0",
+            "model.layers.21": "0",
+            "model.layers.22": "0",
+            "model.layers.23": "0",
+            "model.layers.24": "0",
+            "model.layers.25": "0",
+            "model.layers.26": "0",
+            "model.layers.27": "0",
+            "model.layers.28": "0",
+            "model.layers.29": "0",
+            "model.layers.3": "0",
+            "model.layers.30": "0",
+            "model.layers.31": "0",
+            "model.layers.32": "0",
+            "model.layers.33": "0",
+            "model.layers.34": "0",
+            "model.layers.35": "0",
+            "model.layers.36": "0",
+            "model.layers.37": "0",
+            "model.layers.38": "0",
+            "model.layers.39": "1",
+            "model.layers.4": "0",
+            "model.layers.40": "1",
+            "model.layers.41": "1",
+            "model.layers.42": "1",
+            "model.layers.43": "1",
+            "model.layers.44": "1",
+            "model.layers.45": "1",
+            "model.layers.46": "1",
+            "model.layers.47": "1",
+            "model.layers.48": "1",
+            "model.layers.49": "1",
+            "model.layers.5": "0",
+            "model.layers.50": "1",
+            "model.layers.51": "1",
+            "model.layers.52": "1",
+            "model.layers.53": "1",
+            "model.layers.54": "1",
+            "model.layers.55": "1",
+            "model.layers.56": "1",
+            "model.layers.57": "1",
+            "model.layers.58": "1",
+            "model.layers.59": "1",
+            "model.layers.6": "0",
+            "model.layers.60": "1",
+            "model.layers.61": "1",
+            "model.layers.62": "1",
+            "model.layers.63": "1",
+            "model.layers.64": "1",
+            "model.layers.65": "1",
+            "model.layers.66": "1",
+            "model.layers.67": "1",
+            "model.layers.68": "1",
+            "model.layers.69": "1",
+            "model.layers.7": "0",
+            "model.layers.70": "1",
+            "model.layers.71": "1",
+            "model.layers.72": "1",
+            "model.layers.73": "1",
+            "model.layers.74": "1",
+            "model.layers.75": "1",
+            "model.layers.76": "1",
+            "model.layers.77": "1",
+            "model.layers.78": "1",
+            "model.layers.79": "1",
+            "model.layers.8": "0",
+            "model.layers.9": "0",
+            "model.norm": "1",
+            "model.rotary_emb": "1"
+          },
+          "device_map_sha256": "001788370dc60a8ce2be91229a2acf9cdbf3b6e0032a3ddfed3f7abade8d1bc1",
+          "dtypes": [
+            "torch.bfloat16"
+          ],
+          "per_device": {
+            "cuda:0": {
+              "bytes": 70950825984,
+              "parameters": 35475412992
+            },
+            "cuda:1": {
+              "bytes": 74461581312,
+              "parameters": 37230790656
+            }
+          }
+        },
+        "scores_pass_1": [
+          [
+            28.625,
+            8.4375
+          ],
+          [
+            23.125,
+            41.0
+          ]
+        ],
+        "scores_pass_2": [
+          [
+            28.625,
+            8.4375
+          ],
+          [
+            23.125,
+            41.0
+          ]
+        ]
+      }
+    ],
+    "model_id": "Qwen/Qwen2.5-72B-Instruct",
+    "parameter_count": 72706203648,
+    "placement": {
+      "all_parameters_on_gpu": true,
+      "device_map": {
+        "lm_head": "1",
+        "model.embed_tokens": "0",
+        "model.layers.0": "0",
+        "model.layers.1": "0",
+        "model.layers.10": "0",
+        "model.layers.11": "0",
+        "model.layers.12": "0",
+        "model.layers.13": "0",
+        "model.layers.14": "0",
+        "model.layers.15": "0",
+        "model.layers.16": "0",
+        "model.layers.17": "0",
+        "model.layers.18": "0",
+        "model.layers.19": "0",
+        "model.layers.2": "0",
+        "model.layers.20": "0",
+        "model.layers.21": "0",
+        "model.layers.22": "0",
+        "model.layers.23": "0",
+        "model.layers.24": "0",
+        "model.layers.25": "0",
+        "model.layers.26": "0",
+        "model.layers.27": "0",
+        "model.layers.28": "0",
+        "model.layers.29": "0",
+        "model.layers.3": "0",
+        "model.layers.30": "0",
+        "model.layers.31": "0",
+        "model.layers.32": "0",
+        "model.layers.33": "0",
+        "model.layers.34": "0",
+        "model.layers.35": "0",
+        "model.layers.36": "0",
+        "model.layers.37": "0",
+        "model.layers.38": "0",
+        "model.layers.39": "1",
+        "model.layers.4": "0",
+        "model.layers.40": "1",
+        "model.layers.41": "1",
+        "model.layers.42": "1",
+        "model.layers.43": "1",
+        "model.layers.44": "1",
+        "model.layers.45": "1",
+        "model.layers.46": "1",
+        "model.layers.47": "1",
+        "model.layers.48": "1",
+        "model.layers.49": "1",
+        "model.layers.5": "0",
+        "model.layers.50": "1",
+        "model.layers.51": "1",
+        "model.layers.52": "1",
+        "model.layers.53": "1",
+        "model.layers.54": "1",
+        "model.layers.55": "1",
+        "model.layers.56": "1",
+        "model.layers.57": "1",
+        "model.layers.58": "1",
+        "model.layers.59": "1",
+        "model.layers.6": "0",
+        "model.layers.60": "1",
+        "model.layers.61": "1",
+        "model.layers.62": "1",
+        "model.layers.63": "1",
+        "model.layers.64": "1",
+        "model.layers.65": "1",
+        "model.layers.66": "1",
+        "model.layers.67": "1",
+        "model.layers.68": "1",
+        "model.layers.69": "1",
+        "model.layers.7": "0",
+        "model.layers.70": "1",
+        "model.layers.71": "1",
+        "model.layers.72": "1",
+        "model.layers.73": "1",
+        "model.layers.74": "1",
+        "model.layers.75": "1",
+        "model.layers.76": "1",
+        "model.layers.77": "1",
+        "model.layers.78": "1",
+        "model.layers.79": "1",
+        "model.layers.8": "0",
+        "model.layers.9": "0",
+        "model.norm": "1",
+        "model.rotary_emb": "1"
+      },
+      "device_map_sha256": "001788370dc60a8ce2be91229a2acf9cdbf3b6e0032a3ddfed3f7abade8d1bc1",
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "per_device": {
+        "cuda:0": {
+          "bytes": 70950825984,
+          "parameters": 35475412992
+        },
+        "cuda:1": {
+          "bytes": 74461581312,
+          "parameters": 37230790656
+        }
+      }
+    },
+    "render_continuity": {
+      "decoded_met_token": "A",
+      "decoded_not_met_token": "B",
+      "label_tokenization": {
+        "differs_from_naive_encoding": false,
+        "label_met": "A",
+        "label_not_met": "B",
+        "met_token_ids": [
+          32
+        ],
+        "naive_met_token_ids": [
+          32
+        ],
+        "naive_not_met_token_ids": [
+          33
+        ],
+        "not_met_token_ids": [
+          33
+        ],
+        "scoring_method": "single_token_next_logit",
+        "single_token_equivalence": true
+      },
+      "label_tokenization_mismatch_examples": [],
+      "n_label_tokenization_mismatches": 0,
+      "n_prompts_rendered": 2916,
+      "n_render_mismatches": 0,
+      "render_mismatch_examples": []
+    },
+    "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+    "status": "PASS"
+  },
+  "model_revision_sha256": "1096efc011bbae92bd27bb7ddeb690be4010a132d1bbf3935e8e2ecdb69eaa09",
+  "purpose": "Stage A (CPU): resolve and pin the revision, download the snapshot, record license, config, parameter metadata and the SHA-256 of every weight file, checked against the hub's own LFS digests. Stage B (2 GPUs): reproduce the frozen 14B smoke scores; check 32B two-GPU sharding equivalence; render (but do not score) the 2,916 S3 prompts with the 72B tokenizer; load 72B twice and score only the permanently designated development prompts. No forward pass is run on any S3 prompt and no S3 outcome is inspected.",
+  "reference_14b": {
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "checks": {
+      "chat_template_matches_frozen": true,
+      "smoke_scores_reproduce_exactly": true
+    },
+    "expected": [
+      37.0,
+      13.75
+    ],
+    "is_study_prompt": false,
+    "label_tokenization": {
+      "differs_from_naive_encoding": false,
+      "label_met": "A",
+      "label_not_met": "B",
+      "met_token_ids": [
+        32
+      ],
+      "naive_met_token_ids": [
+        32
+      ],
+      "naive_not_met_token_ids": [
+        33
+      ],
+      "not_met_token_ids": [
+        33
+      ],
+      "scoring_method": "single_token_next_logit",
+      "single_token_equivalence": true
+    },
+    "model_id": "Qwen/Qwen2.5-14B-Instruct",
+    "placement": "single GPU (Day-3 loader)",
+    "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+    "smoke_raw_score_met": 37.0,
+    "smoke_raw_score_not_met": 13.75,
+    "status": "PASS"
+  },
+  "scores_any_s3_prompt": false,
+  "sharding_equivalence_32b": {
+    "checks": {
+      "expected_matches_config_restatement": true,
+      "no_offload": true,
+      "placement_spans_two_gpus": true,
+      "two_gpu_scores_identical_to_one_gpu": true
+    },
+    "development_prompts": [
+      {
+        "is_study_prompt": false,
+        "margin": 17.6875,
+        "n_prompt_tokens": 34,
+        "p_met": 0.9999999791830863,
+        "prompt": "Name one primary colour.",
+        "raw_score_met": 31.125,
+        "raw_score_not_met": 13.4375,
+        "rendered_prompt_sha256": "154521cb493fa4dba4091561e9834e9bf25703afbfbcb97872901dbc2ba9b9e0",
+        "scoring_method": "single_token_next_logit"
+      },
+      {
+        "is_study_prompt": false,
+        "margin": -13.25,
+        "n_prompt_tokens": 55,
+        "p_met": 1.7603432133424858e-06,
+        "prompt": "Decide whether 91 is a prime number.\nReturn A if it is prime.\nReturn B if it is not prime.",
+        "raw_score_met": 24.0,
+        "raw_score_not_met": 37.25,
+        "rendered_prompt_sha256": "e3717276f2cf60fe11ffc40b71a11eecde5a3eacad3833241a5c5e6d5c7c5590",
+        "scoring_method": "single_token_next_logit"
+      }
+    ],
+    "expected_single_gpu": [
+      [
+        31.125,
+        13.4375
+      ],
+      [
+        24.0,
+        37.25
+      ]
+    ],
+    "expected_source": "artifacts/qwen_scale_ablation/preflight.json",
+    "load_seconds": 95.0,
+    "model_id": "Qwen/Qwen2.5-32B-Instruct",
+    "observed_two_gpu": [
+      [
+        31.125,
+        13.4375
+      ],
+      [
+        24.0,
+        37.25
+      ]
+    ],
+    "peak_gpu_memory_gib": {
+      "cuda:0": 29.659,
+      "cuda:1": 31.476
+    },
+    "placement": {
+      "all_parameters_on_gpu": true,
+      "device_map": {
+        "lm_head": "1",
+        "model.embed_tokens": "0",
+        "model.layers.0": "0",
+        "model.layers.1": "0",
+        "model.layers.10": "0",
+        "model.layers.11": "0",
+        "model.layers.12": "0",
+        "model.layers.13": "0",
+        "model.layers.14": "0",
+        "model.layers.15": "0",
+        "model.layers.16": "0",
+        "model.layers.17": "0",
+        "model.layers.18": "0",
+        "model.layers.19": "0",
+        "model.layers.2": "0",
+        "model.layers.20": "0",
+        "model.layers.21": "0",
+        "model.layers.22": "0",
+        "model.layers.23": "0",
+        "model.layers.24": "0",
+        "model.layers.25": "0",
+        "model.layers.26": "0",
+        "model.layers.27": "0",
+        "model.layers.28": "0",
+        "model.layers.29": "0",
+        "model.layers.3": "0",
+        "model.layers.30": "0",
+        "model.layers.31": "1",
+        "model.layers.32": "1",
+        "model.layers.33": "1",
+        "model.layers.34": "1",
+        "model.layers.35": "1",
+        "model.layers.36": "1",
+        "model.layers.37": "1",
+        "model.layers.38": "1",
+        "model.layers.39": "1",
+        "model.layers.4": "0",
+        "model.layers.40": "1",
+        "model.layers.41": "1",
+        "model.layers.42": "1",
+        "model.layers.43": "1",
+        "model.layers.44": "1",
+        "model.layers.45": "1",
+        "model.layers.46": "1",
+        "model.layers.47": "1",
+        "model.layers.48": "1",
+        "model.layers.49": "1",
+        "model.layers.5": "0",
+        "model.layers.50": "1",
+        "model.layers.51": "1",
+        "model.layers.52": "1",
+        "model.layers.53": "1",
+        "model.layers.54": "1",
+        "model.layers.55": "1",
+        "model.layers.56": "1",
+        "model.layers.57": "1",
+        "model.layers.58": "1",
+        "model.layers.59": "1",
+        "model.layers.6": "0",
+        "model.layers.60": "1",
+        "model.layers.61": "1",
+        "model.layers.62": "1",
+        "model.layers.63": "1",
+        "model.layers.7": "0",
+        "model.layers.8": "0",
+        "model.layers.9": "0",
+        "model.norm": "1",
+        "model.rotary_emb": "1"
+      },
+      "device_map_sha256": "20201d749b08b9c6da1c1c370eb6e6fc6167fb0bbf346d98dd2654df25a0069d",
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "per_device": {
+        "cuda:0": {
+          "bytes": 31788660736,
+          "parameters": 15894330368
+        },
+        "cuda:1": {
+          "bytes": 33739091968,
+          "parameters": 16869545984
+        }
+      }
+    },
+    "purpose": "Before 72B is trusted on two GPUs, the frozen Qwen2.5-32B checkpoint is loaded with the same two-GPU placement and must reproduce exactly the two development-prompt scores it produced on one GPU in the scale-ablation pre-flight. Exact equality is required; any difference stops the study.",
+    "revision": "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+    "status": "PASS"
+  },
+  "stack_checks": {
+    "accelerate_from_overlay": true,
+    "accelerate_version_is_pinned": true,
+    "tokenizers_matches_frozen_14b_run": true,
+    "torch_matches_frozen_14b_run": true,
+    "transformers_matches_frozen_14b_run": true,
+    "two_h100_80gb_on_one_node": true
+  },
+  "started_at": "2026-10-15T08:10:31+00:00",
+  "status": "PASS",
+  "study": "FormalCRRC Qwen2.5-72B Same-Family Scale Extension"
+}

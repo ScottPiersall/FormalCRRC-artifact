@@ -1,0 +1,107 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-2: proprietary frontier judge, direct (P0) vs reason-then-score (P1)",
+ "label": "POST-SUBMISSION, PROSPECTIVELY FROZEN, NOT BLINDED, NOT FRESH-PANEL VALIDATION",
+ "utc": "2026-11-27T04:34:24Z",
+ "model": "gpt-5.5-2026-04-23",
+ "params": {
+  "reasoning_effort": "none",
+  "temperature": 0,
+  "logprobs": true,
+  "store": false,
+  "seed": 42,
+  "top_logprobs": 5
+ },
+ "max_completion_tokens": {
+  "P0": 16,
+  "P1": 4096
+ },
+ "subset_rule": "2 artifacts per family by sha256 tag, all 9 thresholds, both arms",
+ "subset_artifacts": [
+  {
+   "artifact_id": "D3T-B-L5-I09",
+   "family": "max_violation"
+  },
+  {
+   "artifact_id": "D3T-C-L2-I00",
+   "family": "numeric_tolerance"
+  },
+  {
+   "artifact_id": "D3T-A-L0-I09",
+   "family": "coverage"
+  },
+  {
+   "artifact_id": "D3T-B-L3-I00",
+   "family": "max_violation"
+  },
+  {
+   "artifact_id": "D3T-C-L1-I02",
+   "family": "numeric_tolerance"
+  },
+  {
+   "artifact_id": "D3T-A-L8-I07",
+   "family": "coverage"
+  }
+ ],
+ "n_requests": 108,
+ "wall_s": 17.2,
+ "arms": {
+  "P0": {
+   "n": 54,
+   "http_ok": 54,
+   "parsed": 54,
+   "finish_reasons": {
+    "stop": 54
+   },
+   "refusals": 0,
+   "returned_models": [
+    "gpt-5.5-2026-04-23"
+   ],
+   "margin_status": {
+    "alternative_missing": 54
+   },
+   "prompt_tokens_median": 245.0,
+   "completion_tokens_median": 4.0,
+   "completion_tokens_max": 4,
+   "reasoning_tokens_total": 0,
+   "cost_usd": 0.06115,
+   "latency_median_s": 0.7895000000000001,
+   "retries": 0,
+   "unparsed_examples": []
+  },
+  "P1": {
+   "n": 54,
+   "http_ok": 54,
+   "parsed": 54,
+   "finish_reasons": {
+    "stop": 54
+   },
+   "refusals": 0,
+   "returned_models": [
+    "gpt-5.5-2026-04-23"
+   ],
+   "margin_status": {
+    "alternative_missing": 54
+   },
+   "prompt_tokens_median": 292.0,
+   "completion_tokens_median": 65.5,
+   "completion_tokens_max": 179,
+   "reasoning_tokens_total": 0,
+   "cost_usd": 0.19963,
+   "latency_median_s": 1.5135,
+   "retries": 0,
+   "parse_reasons": {
+    "ok": 54
+   },
+   "multiple_markers": 0,
+   "unparsed_examples": []
+  }
+ },
+ "projected_main_run_usd": {
+  "P0": 3.3,
+  "P1": 10.78,
+  "total": 14.08,
+  "total_with_2x_contingency": 28.16
+ },
+ "request_manifest_sha256": "1128b22edc16b815965a2b7ea4a30e1f557df610a9f7c33f01d59a85b6305c75",
+ "note": "Compatibility only. No accuracy, TCE, TRR or between-arm comparison computed."
+}

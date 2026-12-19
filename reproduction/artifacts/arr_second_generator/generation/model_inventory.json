@@ -1,0 +1,65 @@
+{
+ "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+ "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "path": "/home/<USER>/<PROJECT>/hf_cache/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+ "files": {
+  "config.json": {
+   "bytes": 855,
+   "sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+   "resolved_basename": "0bb6fd75b3ad2fe988565929f329945262c2814e"
+  },
+  "generation_config.json": {
+   "bytes": 184,
+   "sha256": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+   "resolved_basename": "cc7276afd599de091142c6ed3005faf8a74aa257"
+  },
+  "model.safetensors.index.json": {
+   "bytes": 23950,
+   "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+   "resolved_basename": "0fd8120f1c6acddc268ebc2583058efaf699a771"
+  },
+  "tokenizer.json": {
+   "bytes": 9085657,
+   "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+   "resolved_basename": "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8"
+  },
+  "tokenizer_config.json": {
+   "bytes": 55351,
+   "sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+   "resolved_basename": "db88166e2bc4c799fd5d1ae643b75e84d03ee70e"
+  },
+  "special_tokens_map.json": {
+   "bytes": 296,
+   "sha256": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+   "resolved_basename": "02ee80b6196926a5ad790a004d9efd6ab1ba6542"
+  }
+ },
+ "shards": [
+  {
+   "name": "model-00001-of-00004.safetensors",
+   "bytes": 4976698672,
+   "resolved_basename": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+  },
+  {
+   "name": "model-00002-of-00004.safetensors",
+   "bytes": 4999802720,
+   "resolved_basename": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+  },
+  {
+   "name": "model-00003-of-00004.safetensors",
+   "bytes": 4915916176,
+   "resolved_basename": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+  },
+  {
+   "name": "model-00004-of-00004.safetensors",
+   "bytes": 1168138808,
+   "resolved_basename": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+  }
+ ],
+ "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+ "chat_template_source": "tokenizer_config.json",
+ "versions": {
+  "tokenizers": "0.23.2",
+  "jinja2": "3.1.6"
+ }
+}

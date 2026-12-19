@@ -1,0 +1,106 @@
+{
+ "note": "Model revisions used in the paper. Each revision string appears verbatim in every listed evidence file (paths relative to the repository root). No weights are distributed.",
+ "models": [
+  {
+   "model_id": "Qwen/Qwen2.5-14B-Instruct",
+   "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+   "role": "judge",
+   "studies": "S1-S3, label swap, original RTS, scale ablation (14B rung), controlled RTS ablation, MBPP+/HumanEval+ judge",
+   "evidence": [
+    "reproduction/artifacts/day3/model_provenance.json",
+    "reproduction/artifacts/arr_rts_component_ablation/frozen/preregistration.json"
+   ]
+  },
+  {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "role": "judge; second code generator",
+   "studies": "S1-S3, label swap, HumanEval+ panel; MBPP+ second generator",
+   "evidence": [
+    "reproduction/artifacts/day3/model_provenance.json",
+    "reproduction/artifacts/arr_second_generator/selection/model_selection.json"
+   ]
+  },
+  {
+   "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+   "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+   "role": "judge; original code generator",
+   "studies": "S1-S3, label swap; MBPP+/HumanEval+ generator and judge",
+   "evidence": [
+    "reproduction/artifacts/day3/model_provenance.json",
+    "code_evaluation/inference/mbpp/configs/judge_model_inventory.json"
+   ]
+  },
+  {
+   "model_id": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "role": "judge",
+   "studies": "S1-S3, label swap, HumanEval+ panel",
+   "evidence": [
+    "reproduction/artifacts/day3/model_provenance.json"
+   ]
+  },
+  {
+   "model_id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+   "revision": "144afc2f379b542fdd4e85a1fcd5e1f79112d95d",
+   "role": "judge (native reasoning anchor)",
+   "studies": "Qwen3 anchor; HumanEval+ panel",
+   "evidence": [
+    "reproduction/artifacts/reasoning_anchor/model_provenance.json"
+   ]
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "role": "judge",
+   "studies": "scale ablation",
+   "evidence": [
+    "reproduction/artifacts/qwen_scale_ablation/model_revisions.json"
+   ]
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-32B-Instruct",
+   "revision": "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+   "role": "judge",
+   "studies": "scale ablation",
+   "evidence": [
+    "reproduction/artifacts/qwen_scale_ablation/model_revisions.json"
+   ]
+  },
+  {
+   "model_id": "Qwen/Qwen2.5-72B-Instruct",
+   "revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+   "role": "judge",
+   "studies": "72B extension (paper abbreviation 495f3936...be31)",
+   "evidence": [
+    "reproduction/artifacts/qwen72_scale_extension/model_revision.json",
+    "reproduction/artifacts/qwen72_scale_extension/preregistration.json",
+    "reproduction/artifacts/qwen72_scale_extension/results_72b_run.json"
+   ],
+   "weights": "37 safetensors shard files, 145,412,519,312 bytes (index total_size of tensor data 145,412,407,296), bf16; every shard's SHA-256 matched the Hugging Face LFS hash at pin time (recorded in model_revision.json)",
+   "tokenizer_revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+   "licence": "Qwen License Agreement (2024-09-19); LICENSE SHA-256 8aff84e2629edb092f195c1d91bc368d8bb40eeb5fcedce2df19e405ee2cc876",
+   "provenance_record": "provenance/qwen2.5-72b-instruct.json",
+   "upstream_check": "Revision confirmed against the Hugging Face model API on 2026-12-19"
+  },
+  {
+   "model_id": "ibm-granite/granite-4.2-30b",
+   "revision": "9e668ce1c538387ef24d3644e9b0606647762636",
+   "role": "judge",
+   "studies": "contemporary open-weight judge",
+   "evidence": [
+    "reproduction/artifacts/arr_contemporary_judges/track_2c1_open_weight/selection/model_selection.json",
+    "reproduction/artifacts/arr_contemporary_judges/track_2c1_open_weight/frozen/c1_protocol.json"
+   ]
+  },
+  {
+   "model_id": "openai/gpt-5.5-2026-04-23",
+   "revision": "gpt-5.5-2026-04-23",
+   "role": "judge (text verdicts; API snapshot, not a weight revision)",
+   "studies": "proprietary judge",
+   "evidence": [
+    "reproduction/artifacts/arr_contemporary_judges/track_2c2_proprietary/frozen/c2_protocol.json"
+   ]
+  }
+ ]
+}

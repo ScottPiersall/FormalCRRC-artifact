@@ -1,0 +1,33 @@
+{
+  "utc": "2026-11-27T05:32:54.266958+00:00",
+  "environment": {
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "versions": {
+      "torch": "2.13.0",
+      "transformers": "5.16.1",
+      "tokenizers": "0.23.2",
+      "safetensors": "0.8.0"
+    },
+    "torch_cuda": "13.0",
+    "gpu": "NVIDIA H100 PCIe",
+    "load_seconds": 37.8,
+    "eos_token_id": 128009,
+    "generation_config_eos": [
+      128001,
+      128008,
+      128009
+    ],
+    "slurm_job": "1254254",
+    "node": "<COMPUTE_NODE>"
+  },
+  "mock_prompt": "Complete the following Python function. Return the full Python code, including required standard-library imports, in one Python code block.\n\n\"\"\"\nWrite a function that returns the sum of two integers.\nassert add_two(2, 3)==5\n\"\"\"\n\ndef add_two(a, b):\n    pass\n",
+  "mock_generated_tokens": 239,
+  "mock_raw": "```python\n# Required standard-library imports\nimport unittest\n\n# Function to return the sum of two integers\ndef add_two(a, b):\n    \"\"\"\n    Returns the sum of two integers.\n\n    Args:\n        a (int): The first integer.\n        b (int): The second integer.\n\n    Returns:\n        int: The sum of a and b.\n    \"\"\"\n    return a + b\n\n# Test the function using a unit test\nclass TestAddTwoFunction(unittest.TestCase):\n\n    def test_add_two(self):\n        self.assertEqual(add_two(2, 3), 5)\n\nif __name__ == '__main__':\n    unittest.main()\n```\n\nIn this code, we define a function `add_two` that takes two integers `a` and `b` as input and returns their sum. We also include a unit test to verify that the function works correctly. The `unittest` module is a built-in Python module for unit testing. The `assertEqual` method is used to check if the result of the function call is equal to the expected value. If the function works correctly, the test will pass; otherwise, it will fail and display an error message.",
+  "mock_extracted": "# Required standard-library imports\nimport unittest\n\n# Function to return the sum of two integers\ndef add_two(a, b):\n    \"\"\"\n    Returns the sum of two integers.\n\n    Args:\n        a (int): The first integer.\n        b (int): The second integer.\n\n    Returns:\n        int: The sum of a and b.\n    \"\"\"\n    return a + b\n\n# Test the function using a unit test\nclass TestAddTwoFunction(unittest.TestCase):\n\n    def test_add_two(self):\n        self.assertEqual(add_two(2, 3), 5)\n\nif __name__ == '__main__':\n    unittest.main()\n",
+  "mock_seconds": 42.65,
+  "mock_repeat_identical": false,
+  "study_prompts_generated": 0,
+  "renderings_verified": 276,
+  "max_cuda_allocated_gib": 15.03
+}

@@ -1,0 +1,6 @@
+0a1
+> # AMENDMENT A2 (non-material): byte-identical to the frozen analyze.py except line 188 (C4 merge selects prompt_id, margin).
+187c188
+<     r4 = M["C4"].merge(don[["recipient_prompt_id", "truth_concordant"]], left_on="prompt_id",
+---
+>     r4 = M["C4"][["prompt_id", "margin"]].merge(don[["recipient_prompt_id", "truth_concordant"]], left_on="prompt_id",

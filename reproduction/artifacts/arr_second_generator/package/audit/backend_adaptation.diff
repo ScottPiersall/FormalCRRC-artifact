@@ -1,0 +1,11 @@
+--- original/backend.py
++++ phase2d/backend.py
+@@ -7,7 +7,7 @@
+ def verify_cache(root,judge):
+     root=Path(root);info=read(root/'configs/judge_model_inventory.json')[judge];p=Path(info['path'])
+     versions={k:importlib.metadata.version(k) for k in ['torch','transformers','vllm','tokenizers']}
+-    if versions!={'torch':'2.13.0+cu130','transformers':'5.16.1','vllm':'0.28.0','tokenizers':'0.23.2'}:raise RuntimeError('Pinned inference versions differ')
++    if versions!={'torch':'2.13.0','transformers':'5.16.1','vllm':'0.28.0','tokenizers':'0.23.2'} or __import__('torch').version.cuda!='13.0':raise RuntimeError('Pinned inference versions differ')
+     if p.name!=info['revision']:raise RuntimeError('Model revision path differs')
+     for name,meta in info['files'].items():
+         if sha(p/name)!=meta['sha256']:raise RuntimeError('Model metadata changed: '+name)

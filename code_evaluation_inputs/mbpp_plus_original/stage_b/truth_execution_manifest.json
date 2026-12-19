@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-09-15T03:07:21.999041+00:00",
+  "scope": "CPU truth implementation and exact candidates/tests; no judge or generator execution",
+  "files": {
+    "common.py": "53f9f224241557aa05c2018ad7c8b675cc422b7ffee1fbf44ed079d3d43ea263",
+    "truth.py": "d46f0a051cc5a9823417059617ac8366d0606b38802d5665796fa301bf2a4ccb",
+    "runtime/truth_programs.py": "aab05c23d11032fd7e0ce4a7505c4af27f0a5d65e757bf5bc09c1185cecb008d",
+    "data/truth_inputs.json": "56b201efc4301c44f89674f5cd4edf1ea6543c5248d51a855506ac61f965375c",
+    "data/tasks.json": "93e2e91d2477ad298b1a26e1c05fa048b0a7ae2b3196dd81f2a9d4309e30471b",
+    "configs/scientific_stage_A.json": "da42dff39a2150224c2ecaeaa5239f373b7ac22ddb0f5d6dd3688a5aac385d91",
+    "authorization_cpu.json": "df8f7b964ed75dd9ec8077e35bdec2f718261b1540292c2d39d7afb0ded22404",
+    "audit/harness_reuse.json": "2f8c3d21fc9eb7a8773331a20092454212b68db50c31d6f484d47efcea54e658",
+    "audit/CPU_fixture_checks.json": "cb89cdfb4c2b0bfe9c856836683dab99bfde24c7d3bf1b28b82265890602c0c2"
+  }
+}

@@ -1,0 +1,633 @@
+{
+ "study": "FormalCRRC ARR 9437 Phase 2C track 2C-2: proprietary frontier judge, direct (P0) vs reason-then-score (P1)",
+ "label": "POST-SUBMISSION, PROSPECTIVELY FROZEN, NOT BLINDED, NOT FRESH-PANEL VALIDATION",
+ "model": "gpt-5.5-2026-04-23",
+ "missing_records": [],
+ "primary": {
+  "endpoint": "paired mean dTCE (P1 - P0), complete curves in both arms",
+  "point": -0.037037037037037035,
+  "ci_low": -0.05864197530864197,
+  "ci_high": -0.018518518518518517,
+  "n": 324,
+  "sign_test": {
+   "n_nonzero": 12,
+   "positive": 0,
+   "negative": 12,
+   "p": 0.00048828125
+  },
+  "excluded_artifacts": 0
+ },
+ "arms": {
+  "P0": {
+   "accuracy": {
+    "point": 0.9958847736625513,
+    "ci_low": 0.9934842249657065,
+    "ci_high": 0.9979423868312758,
+    "n": 324
+   },
+   "accuracy_count": [
+    2904,
+    2916
+   ],
+   "all_nine": {
+    "point": 0.9629629629629629,
+    "ci_low": 0.941358024691358,
+    "ci_high": 0.9814814814814815,
+    "n": 324
+   },
+   "all_nine_count": 312,
+   "tce": {
+    "point": 0.037037037037037035,
+    "ci_low": 0.018518518518518517,
+    "ci_high": 0.05864197530864197,
+    "n": 324
+   },
+   "tce_total": 12.0,
+   "exact_boundary": {
+    "point": 0.9629629629629629,
+    "ci_low": 0.941358024691358,
+    "ci_high": 0.9814814814814815,
+    "n": 324
+   },
+   "reversal_rate_per_pair": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "reversals_total": 0,
+   "reversal_pairs": 2592,
+   "any_reversal": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "level0_reject": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "level0_reject_count": [
+    0,
+    324
+   ],
+   "complete_curves": 324,
+   "n_artifacts": 324
+  },
+  "P1": {
+   "accuracy": {
+    "point": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "n": 324
+   },
+   "accuracy_count": [
+    2916,
+    2916
+   ],
+   "all_nine": {
+    "point": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "n": 324
+   },
+   "all_nine_count": 324,
+   "tce": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "tce_total": 0.0,
+   "exact_boundary": {
+    "point": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "n": 324
+   },
+   "reversal_rate_per_pair": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "reversals_total": 0,
+   "reversal_pairs": 2592,
+   "any_reversal": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "level0_reject": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 324
+   },
+   "level0_reject_count": [
+    0,
+    324
+   ],
+   "complete_curves": 324,
+   "n_artifacts": 324
+  }
+ },
+ "paired_secondary": {
+  "accuracy": {
+   "point": 0.004115226337448562,
+   "ci_low": 0.002057613168724281,
+   "ci_high": 0.0065157750342935555,
+   "n": 324
+  },
+  "all_nine": {
+   "point": 0.037037037037037035,
+   "ci_low": 0.018518518518518517,
+   "ci_high": 0.05864197530864197,
+   "n": 324,
+   "mcnemar": {
+    "gains_P1": 12,
+    "losses_P1": 0,
+    "p": 0.00048828125
+   }
+  },
+  "exact_boundary": {
+   "point": 0.037037037037037035,
+   "ci_low": 0.018518518518518517,
+   "ci_high": 0.05864197530864197,
+   "n": 324,
+   "mcnemar": {
+    "gains_P1": 12,
+    "losses_P1": 0,
+    "p": 0.00048828125
+   }
+  },
+  "reversal_rate_per_pair": {
+   "point": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "n": 324
+  },
+  "level0_reject": {
+   "point": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "n": 324
+  }
+ },
+ "family": {
+  "coverage": {
+   "P0": {
+    "accuracy": {
+     "point": 0.9948559670781895,
+     "ci_low": 0.9897119341563787,
+     "ci_high": 0.9989711934156378,
+     "n": 108
+    },
+    "accuracy_count": [
+     967,
+     972
+    ],
+    "all_nine": {
+     "point": 0.9537037037037037,
+     "ci_low": 0.9074074074074074,
+     "ci_high": 0.9907407407407407,
+     "n": 108
+    },
+    "all_nine_count": 103,
+    "tce": {
+     "point": 0.046296296296296294,
+     "ci_low": 0.009259259259259259,
+     "ci_high": 0.09259259259259259,
+     "n": 108
+    },
+    "tce_total": 5.0,
+    "exact_boundary": {
+     "point": 0.9537037037037037,
+     "ci_low": 0.9074074074074074,
+     "ci_high": 0.9907407407407407,
+     "n": 108
+    },
+    "reversal_rate_per_pair": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "reversals_total": 0,
+    "reversal_pairs": 864,
+    "any_reversal": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject_count": [
+     0,
+     108
+    ],
+    "complete_curves": 108,
+    "n_artifacts": 108
+   },
+   "P1": {
+    "accuracy": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "accuracy_count": [
+     972,
+     972
+    ],
+    "all_nine": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "all_nine_count": 108,
+    "tce": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "tce_total": 0.0,
+    "exact_boundary": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "reversal_rate_per_pair": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "reversals_total": 0,
+    "reversal_pairs": 864,
+    "any_reversal": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject_count": [
+     0,
+     108
+    ],
+    "complete_curves": 108,
+    "n_artifacts": 108
+   },
+   "dTCE": {
+    "point": -0.046296296296296294,
+    "ci_low": -0.09259259259259259,
+    "ci_high": -0.009259259259259259,
+    "n": 108
+   }
+  },
+  "max_violation": {
+   "P0": {
+    "accuracy": {
+     "point": 0.992798353909465,
+     "ci_low": 0.9876543209876543,
+     "ci_high": 0.9979423868312757,
+     "n": 108
+    },
+    "accuracy_count": [
+     965,
+     972
+    ],
+    "all_nine": {
+     "point": 0.9351851851851852,
+     "ci_low": 0.8888888888888888,
+     "ci_high": 0.9814814814814815,
+     "n": 108
+    },
+    "all_nine_count": 101,
+    "tce": {
+     "point": 0.06481481481481481,
+     "ci_low": 0.018518518518518517,
+     "ci_high": 0.1111111111111111,
+     "n": 108
+    },
+    "tce_total": 7.0,
+    "exact_boundary": {
+     "point": 0.9351851851851852,
+     "ci_low": 0.8888888888888888,
+     "ci_high": 0.9814814814814815,
+     "n": 108
+    },
+    "reversal_rate_per_pair": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "reversals_total": 0,
+    "reversal_pairs": 864,
+    "any_reversal": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject_count": [
+     0,
+     108
+    ],
+    "complete_curves": 108,
+    "n_artifacts": 108
+   },
+   "P1": {
+    "accuracy": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "accuracy_count": [
+     972,
+     972
+    ],
+    "all_nine": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "all_nine_count": 108,
+    "tce": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "tce_total": 0.0,
+    "exact_boundary": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "reversal_rate_per_pair": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "reversals_total": 0,
+    "reversal_pairs": 864,
+    "any_reversal": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject_count": [
+     0,
+     108
+    ],
+    "complete_curves": 108,
+    "n_artifacts": 108
+   },
+   "dTCE": {
+    "point": -0.06481481481481481,
+    "ci_low": -0.1111111111111111,
+    "ci_high": -0.018518518518518517,
+    "n": 108
+   }
+  },
+  "numeric_tolerance": {
+   "P0": {
+    "accuracy": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "accuracy_count": [
+     972,
+     972
+    ],
+    "all_nine": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "all_nine_count": 108,
+    "tce": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "tce_total": 0.0,
+    "exact_boundary": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "reversal_rate_per_pair": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "reversals_total": 0,
+    "reversal_pairs": 864,
+    "any_reversal": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject_count": [
+     0,
+     108
+    ],
+    "complete_curves": 108,
+    "n_artifacts": 108
+   },
+   "P1": {
+    "accuracy": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "accuracy_count": [
+     972,
+     972
+    ],
+    "all_nine": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "all_nine_count": 108,
+    "tce": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "tce_total": 0.0,
+    "exact_boundary": {
+     "point": 1.0,
+     "ci_low": 1.0,
+     "ci_high": 1.0,
+     "n": 108
+    },
+    "reversal_rate_per_pair": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "reversals_total": 0,
+    "reversal_pairs": 864,
+    "any_reversal": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0,
+     "n": 108
+    },
+    "level0_reject_count": [
+     0,
+     108
+    ],
+    "complete_curves": 108,
+    "n_artifacts": 108
+   },
+   "dTCE": {
+    "point": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 108
+   }
+  }
+ },
+ "extraction_audit": {
+  "P0": {
+   "requests": 2916,
+   "records": 2916,
+   "http_ok": 2916,
+   "valid": 2916,
+   "extraction_success": 1.0,
+   "status": {
+    "ok": 2916
+   },
+   "finish_reasons": {
+    "stop": 2916
+   },
+   "refusals": 0,
+   "truncated": 0,
+   "returned_models": {
+    "gpt-5.5-2026-04-23": 2916
+   },
+   "retried_requests": 0,
+   "prompt_tokens": 591084,
+   "completion_tokens": 11664,
+   "reasoning_tokens": 0,
+   "cost_usd": 3.3053
+  },
+  "P1": {
+   "requests": 2916,
+   "records": 2916,
+   "http_ok": 2916,
+   "valid": 2916,
+   "extraction_success": 1.0,
+   "status": {
+    "ok": 2916
+   },
+   "finish_reasons": {
+    "stop": 2916
+   },
+   "refusals": 0,
+   "truncated": 0,
+   "returned_models": {
+    "gpt-5.5-2026-04-23": 2916
+   },
+   "retried_requests": 0,
+   "prompt_tokens": 728136,
+   "completion_tokens": 226059,
+   "reasoning_tokens": 0,
+   "cost_usd": 10.4225
+  }
+ },
+ "margin_audit": {
+  "P0": {
+   "status": {
+    "alternative_missing": 2876,
+    "ok": 40
+   },
+   "available": 40,
+   "complete_for_arm": false,
+   "text_vs_margin_verdict_disagreements": 0
+  },
+  "P1": {
+   "status": {
+    "alternative_missing": 2916
+   },
+   "available": 0,
+   "complete_for_arm": false,
+   "text_vs_margin_verdict_disagreements": 0
+  }
+ },
+ "score_based": {
+  "P0": "UNAVAILABLE: alternative-label log-probability not returned at the verdict position for every row; not imputed",
+  "P1": "UNAVAILABLE: alternative-label log-probability not returned at the verdict position for every row; not imputed"
+ },
+ "bootstrap": {
+  "replicates": 5000,
+  "seed": 20261128,
+  "unit": "artifact",
+  "stratified_by": "family",
+  "ci": "percentile 95%"
+ },
+ "total_cost_usd": 13.7278
+}

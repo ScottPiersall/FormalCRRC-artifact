@@ -1,0 +1,172 @@
+{
+ "study": "ARR RTS component ablation (post-submission, prospectively frozen)",
+ "started": "2026-11-26T19:43:47Z",
+ "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+ "snapshot": "/home/<USER>/<PROJECT>/hf_cache/hub/models--Qwen--Qwen2.5-14B-Instruct/snapshots/cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+ "checks": {
+  "chat_template_matches": true,
+  "snapshot_is_pinned_revision": true,
+  "compliance_transform_verified": true,
+  "imm_sha": true,
+  "imm_len": true,
+  "rts_msg_sha": true,
+  "rts_sha": true,
+  "rts_len": true,
+  "c3_ctx_len": true,
+  "c3_cands": true
+ },
+ "counts": {
+  "imm_sha": 2916,
+  "imm_len": 2916,
+  "rts_msg_sha": 2916,
+  "rts_sha": 2916,
+  "rts_len": 2916,
+  "c3_ctx_len": 2916,
+  "c3_cands": 2916,
+  "trace_ids_equal_retok": 0,
+  "trace_ids_overshoot_marker": 2916,
+  "trace_ids_other": 0
+ },
+ "problems": [],
+ "n_problems": 0,
+ "trace_identity_examples": [
+  {
+   "prompt_id": "D3T-C-L7-I05|s6",
+   "tail_gen": [
+    382,
+    98848,
+    510
+   ],
+   "tail_retok": [
+    382,
+    98848,
+    25
+   ],
+   "decoded_tail": ".\n\nFINAL:\n"
+  },
+  {
+   "prompt_id": "D3T-A-L3-I01|s7",
+   "tail_gen": [
+    382,
+    98848,
+    510
+   ],
+   "tail_retok": [
+    382,
+    98848,
+    25
+   ],
+   "decoded_tail": ".\n\nFINAL:\n"
+  },
+  {
+   "prompt_id": "D3T-C-L5-I04|s8",
+   "tail_gen": [
+    382,
+    98848,
+    510
+   ],
+   "tail_retok": [
+    382,
+    98848,
+    25
+   ],
+   "decoded_tail": ".\n\nFINAL:\n"
+  },
+  {
+   "prompt_id": "D3T-C-L5-I11|s3",
+   "tail_gen": [
+    382,
+    98848,
+    510
+   ],
+   "tail_retok": [
+    382,
+    98848,
+    25
+   ],
+   "decoded_tail": ".\n\nFINAL:\n"
+  },
+  {
+   "prompt_id": "D3T-C-L1-I01|s0",
+   "tail_gen": [
+    382,
+    98848,
+    510
+   ],
+   "tail_retok": [
+    382,
+    98848,
+    25
+   ],
+   "decoded_tail": ".\n\nFINAL:\n"
+  }
+ ],
+ "scoring_inputs": {
+  "path": "out/scoring_inputs.parquet",
+  "sha256": "947d2f5be0cbcaef56b3d0a7526c1114fffd2ecf9caf502459f5f09db2faa0d5",
+  "rows": 17496,
+  "per_condition": {
+   "C0": 2916,
+   "C1": 2916,
+   "C2": 2916,
+   "C3": 2916,
+   "C4": 2916,
+   "C4N": 2916
+  },
+  "context_tokens": {
+   "C0": {
+    "min": 142.0,
+    "50%": 269.0,
+    "max": 276.0
+   },
+   "C1": {
+    "min": 142.0,
+    "50%": 269.0,
+    "max": 276.0
+   },
+   "C2": {
+    "min": 191.0,
+    "50%": 318.0,
+    "max": 325.0
+   },
+   "C3": {
+    "min": 234.0,
+    "50%": 465.0,
+    "max": 748.0
+   },
+   "C4": {
+    "min": 240.0,
+    "50%": 467.0,
+    "max": 685.0
+   },
+   "C4N": {
+    "min": 235.0,
+    "50%": 466.0,
+    "max": 749.0
+   }
+  }
+ },
+ "model_load_seconds": 219.9,
+ "repeat_scoring_tolerance": {
+  "C0": {
+   "n": 128,
+   "max_abs_diff": 0.125,
+   "mean_abs_diff": 0.0009765625,
+   "verdict_flips": 0
+  },
+  "C3": {
+   "n": 128,
+   "max_abs_diff": 0.0,
+   "mean_abs_diff": 0.0,
+   "verdict_flips": 0
+  }
+ },
+ "versions": {
+  "vllm": "0.28.0",
+  "torch": "2.13.0",
+  "transformers": "5.16.1",
+  "tokenizers": "0.23.2"
+ },
+ "finished": "2026-11-26T19:49:39Z",
+ "status": "PASS"
+}

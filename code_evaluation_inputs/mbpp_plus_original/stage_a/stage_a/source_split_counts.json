@@ -1,0 +1,11 @@
+{
+  "classification": "Original MBPP ID split, descriptive only; not a new inclusion rule",
+  "counts": {
+    "test": 173,
+    "training": 75,
+    "validation": 25,
+    "prompting": 3
+  },
+  "model_pretraining_exposure_verified": false,
+  "raw_source_sha256": "b54e762755248ca411b523c917fa9f93c07b5ff2966bf60b3917b853926a3dad"
+}

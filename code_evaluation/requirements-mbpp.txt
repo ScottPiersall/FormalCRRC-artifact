@@ -1,0 +1,2 @@
+# Recorded MBPP statistical runtime; Python 3.14.
+numpy==2.4.6

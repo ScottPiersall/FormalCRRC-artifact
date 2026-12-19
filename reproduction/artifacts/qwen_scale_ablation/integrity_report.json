@@ -1,0 +1,304 @@
+{
+  "ab_semantics_unchanged": {
+    "32b": {
+      "differs_from_naive_encoding": false,
+      "label_met": "A",
+      "label_not_met": "B",
+      "met_token_ids": [
+        32
+      ],
+      "naive_met_token_ids": [
+        32
+      ],
+      "naive_not_met_token_ids": [
+        33
+      ],
+      "not_met_token_ids": [
+        33
+      ],
+      "scoring_method": "single_token_next_logit",
+      "single_token_equivalence": true
+    },
+    "7b": {
+      "differs_from_naive_encoding": false,
+      "label_met": "A",
+      "label_not_met": "B",
+      "met_token_ids": [
+        32
+      ],
+      "naive_met_token_ids": [
+        32
+      ],
+      "naive_not_met_token_ids": [
+        33
+      ],
+      "not_met_token_ids": [
+        33
+      ],
+      "scoring_method": "single_token_next_logit",
+      "single_token_equivalence": true
+    }
+  },
+  "checked_at": "2026-10-11T15:45:29+00:00",
+  "completeness": {
+    "32b": {
+      "carried_from_partial": 0,
+      "completed": 2916,
+      "failed": 0,
+      "missing": 0,
+      "planned": 2916,
+      "scored_this_invocation": 2916
+    },
+    "7b": {
+      "carried_from_partial": 0,
+      "completed": 2916,
+      "failed": 0,
+      "missing": 0,
+      "planned": 2916,
+      "scored_this_invocation": 2916
+    }
+  },
+  "dataset": {
+    "dataset_file_matches_manifest": true,
+    "frozen_14b_raw_scores_unchanged": true,
+    "prompt_manifest_matches_manifest": true
+  },
+  "frozen_record": {
+    "added": [],
+    "changed": [],
+    "checked_at": "2026-10-11T15:45:32+00:00",
+    "combined_sha256_after": "2fef9550b04e043d725a2e2473748e0f3083de2b24a58236f9cdba2a77589bac",
+    "combined_sha256_before": "2fef9550b04e043d725a2e2473748e0f3083de2b24a58236f9cdba2a77589bac",
+    "missing": [],
+    "n_recorded": 205,
+    "status": "PASS"
+  },
+  "independent_recomputation": {
+    "14b": {
+      "checks": {
+        "artifact_ids": true,
+        "brier": true,
+        "fsr_iff_zero_oracle_errors": true,
+        "full_sequence_recovered": true,
+        "j_hat": true,
+        "mvr_05_violations": true,
+        "mvr_0_violations": true,
+        "n_correct": true,
+        "nontrivial": true,
+        "oracle_min_errors": true,
+        "otce": true,
+        "reachable_count": true,
+        "tce": true,
+        "translation_reachable": true,
+        "true_first_fail_index": true,
+        "truth_and_j_star_match_s3": true
+      },
+      "source": "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet",
+      "status": "PASS"
+    },
+    "32b": {
+      "checks": {
+        "artifact_ids": true,
+        "brier": true,
+        "fsr_iff_zero_oracle_errors": true,
+        "full_sequence_recovered": true,
+        "j_hat": true,
+        "mvr_05_violations": true,
+        "mvr_0_violations": true,
+        "n_correct": true,
+        "nontrivial": true,
+        "oracle_min_errors": true,
+        "otce": true,
+        "reachable_count": true,
+        "tce": true,
+        "translation_reachable": true,
+        "true_first_fail_index": true,
+        "truth_and_j_star_match_s3": true
+      },
+      "source": "artifacts/qwen_scale_ablation/results_32b.parquet",
+      "status": "PASS"
+    },
+    "7b": {
+      "checks": {
+        "artifact_ids": true,
+        "brier": true,
+        "fsr_iff_zero_oracle_errors": true,
+        "full_sequence_recovered": true,
+        "j_hat": true,
+        "mvr_05_violations": true,
+        "mvr_0_violations": true,
+        "n_correct": true,
+        "nontrivial": true,
+        "oracle_min_errors": true,
+        "otce": true,
+        "reachable_count": true,
+        "tce": true,
+        "translation_reachable": true,
+        "true_first_fail_index": true,
+        "truth_and_j_star_match_s3": true
+      },
+      "source": "artifacts/qwen_scale_ablation/results_7b.parquet",
+      "status": "PASS"
+    }
+  },
+  "panel": {
+    "checks": {
+      "every_artifact_has_exactly_9_thresholds": true,
+      "j_star_matches_truth_labels": true,
+      "n_artifacts_is_324": true,
+      "n_nontrivial_is_288": true,
+      "n_rows_is_2916": true,
+      "nine_latent_levels": true,
+      "prompt_ids_unique": true,
+      "three_families": true,
+      "truth_is_a_single_step": true,
+      "twelve_per_cell": true
+    },
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "n_rows": 2916,
+    "status": "PASS"
+  },
+  "preregistration": {
+    "amendments": 1,
+    "analysis_code_unchanged": true,
+    "checksum_verifies": true,
+    "frozen_at": "2026-10-11T14:55:19+00:00",
+    "frozen_copy_matches_document": true,
+    "model_revisions_checksum_verifies": true,
+    "pinned_code_source": "amendment 001",
+    "runs_used_pinned_revisions": true
+  },
+  "reference_14b": {
+    "checks": {
+      "accuracy_count_matches": true,
+      "frozen_day3_artifact_ids_match": true,
+      "frozen_day3_j_hat_raw_matches": true,
+      "frozen_day3_otce_matches": true,
+      "frozen_day3_reachable_count_matches": true,
+      "frozen_day3_tce_raw_matches": true,
+      "frozen_day3_translation_reachable_matches": true,
+      "fsr_iff_zero_oracle_errors_on_nontrivial": true,
+      "fsrr_count_matches": true,
+      "fsrr_is_136_over_288": true,
+      "full_sequence_recovery_implies_reachability": true,
+      "mvr_05_count_matches": true,
+      "mvr_0_count_matches": true,
+      "n_artifacts_is_324": true,
+      "n_nontrivial_is_288": true,
+      "oracle_errors_all_count_matches": true,
+      "oracle_errors_count_matches": true,
+      "tce_count_matches": true,
+      "trr_count_matches": true
+    },
+    "counts": {
+      "accuracy": [
+        2239,
+        2916
+      ],
+      "fsrr": [
+        136,
+        288
+      ],
+      "mvr_0": [
+        798,
+        2592
+      ],
+      "mvr_05": [
+        151,
+        2592
+      ],
+      "oracle_errors": [
+        201,
+        288
+      ],
+      "oracle_errors_all": [
+        201,
+        324
+      ],
+      "tce": [
+        1093,
+        324
+      ],
+      "trr": [
+        138,
+        288
+      ]
+    },
+    "expected_counts": {
+      "accuracy": [
+        2239,
+        2916
+      ],
+      "fsrr": [
+        136,
+        288
+      ],
+      "mvr_0": [
+        798,
+        2592
+      ],
+      "mvr_05": [
+        151,
+        2592
+      ],
+      "oracle_errors": [
+        201,
+        288
+      ],
+      "oracle_errors_all": [
+        201,
+        324
+      ],
+      "tce": [
+        1093,
+        324
+      ],
+      "trr": [
+        138,
+        288
+      ]
+    },
+    "status": "PASS"
+  },
+  "row_integrity": {
+    "32b": {
+      "checks": {
+        "all_scores_finite": true,
+        "artifact_ids_match_s3_panel": true,
+        "decision_agrees_with_margin_sign": true,
+        "exactly_2916_rows": true,
+        "inference_order_identical_to_14b": true,
+        "margin_is_met_minus_not_met": true,
+        "nine_thresholds_per_artifact": true,
+        "no_duplicate_rows": true,
+        "prompt_ids_match_s3_panel": true,
+        "prompt_token_counts_identical_to_14b": true,
+        "rendered_prompts_byte_identical_to_14b": true,
+        "single_revision": true,
+        "single_scoring_method": true
+      },
+      "status": "PASS"
+    },
+    "7b": {
+      "checks": {
+        "all_scores_finite": true,
+        "artifact_ids_match_s3_panel": true,
+        "decision_agrees_with_margin_sign": true,
+        "exactly_2916_rows": true,
+        "inference_order_identical_to_14b": true,
+        "margin_is_met_minus_not_met": true,
+        "nine_thresholds_per_artifact": true,
+        "no_duplicate_rows": true,
+        "prompt_ids_match_s3_panel": true,
+        "prompt_token_counts_identical_to_14b": true,
+        "rendered_prompts_byte_identical_to_14b": true,
+        "single_revision": true,
+        "single_scoring_method": true
+      },
+      "status": "PASS"
+    }
+  },
+  "status": "PASS",
+  "study": "FormalCRRC Qwen2.5 Same-Family Model-Scale Ablation"
+}

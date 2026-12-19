@@ -1,0 +1,56 @@
+{
+  "files": {
+    "baseline_by_partition": {
+      "path": "artifacts/poststudy_baselines/baseline_by_partition.csv",
+      "present": true,
+      "sha256": "0ae29b2d0b28edab558628341db2519dd057e9096371a406b7861c26ec6138cc",
+      "size_bytes": 1584
+    },
+    "baseline_summary": {
+      "path": "artifacts/poststudy_baselines/baseline_summary.json",
+      "present": true,
+      "sha256": "7b457de35022451556c9d15a1ac20326234780594363753f96f868f15a645f30",
+      "size_bytes": 31150
+    },
+    "final_console_block": {
+      "path": "artifacts/poststudy_baselines/final_console_block.txt",
+      "present": true,
+      "sha256": "8b9df0aa557698079dd386d0a541ee617c54b8ee3f73245f342c3991ff25a2d0",
+      "size_bytes": 679
+    }
+  },
+  "generated_utc": "2026-09-08T20:52:58+00:00",
+  "git": {
+    "available": true,
+    "clean": false,
+    "commit": "086e970d8aeb13e83d202a09dcc964adaf05de6e",
+    "dirty_paths": [
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "artifacts/poststudy_baselines/",
+      "docs/DEVLOG.md",
+      "docs/POSTSTUDY_BASELINE_AUDIT.md",
+      "scripts/compute_reference_baselines.py",
+      "src/formalcrrc/baselines.py",
+      "tests/test_poststudy_baselines.py"
+    ]
+  },
+  "inputs_read_only": [
+    "artifacts/day1/formal_dataset.parquet",
+    "artifacts/day2/calibration_dataset.parquet",
+    "artifacts/day2/test_dataset.parquet",
+    "artifacts/day3/test_dataset.parquet",
+    "artifacts/day1/metrics_by_artifact.parquet",
+    "artifacts/day2/metrics_by_artifact.parquet",
+    "artifacts/day3/metrics_by_artifact.parquet"
+  ],
+  "note": "Covers only the additive post-study baseline outputs. Prior integrity manifests are untouched and are not restated here.",
+  "source_manifest": {
+    "files": {
+      "scripts/compute_reference_baselines.py": "91a077b375806947bb846d7033f9711ed76b856340087c8b20dee23ebde62f23",
+      "src/formalcrrc/baselines.py": "b87321852811e9c20259d5de66ce3ad133d0dad8097abd078e330c2863ee4013"
+    },
+    "tree_sha256": "d09f8764bdc11a46d91d907211653f711bc2c34d084720ee44e9ddac7eb26606"
+  }
+}

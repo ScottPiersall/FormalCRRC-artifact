@@ -1,0 +1,659 @@
+{
+  "audited_at": "2026-10-14T23:36:51+00:00",
+  "context_conditions": {
+    "anchor_qwen3_30b": {
+      "checks": {
+        "accuracy_matches_frozen_artifact_accuracy": true,
+        "artifact_ids_match": true,
+        "tce_matches_frozen_tce_raw": true,
+        "translation_reachable_matches_frozen_translation_reachable": true
+      },
+      "conditions_in_file": [
+        "RANCHOR"
+      ],
+      "counts": {
+        "correct_conditions": 2670,
+        "fs_nonrecoverable": 0,
+        "fs_recoverable": 288,
+        "mvr_05_violations": 247,
+        "mvr_0_violations": 1083,
+        "n_adjacent_steps": 2592,
+        "n_conditions": 2916,
+        "n_nontrivial": 288,
+        "oracle_errors_total_all": 0,
+        "oracle_errors_total_nontrivial": 0,
+        "tce_total": 130,
+        "tr_reachable": 288,
+        "tr_unreachable": 0
+      },
+      "metrics": {
+        "accuracy": 0.9156378600823046,
+        "fsrr": 1.0,
+        "oracle_errors": 0.0,
+        "tce": 0.4012345679012346,
+        "trr": 1.0
+      },
+      "model_id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+      "source": "artifacts/reasoning_anchor/raw_rows.parquet",
+      "status": "PASS"
+    },
+    "rts_14b": {
+      "checks": {
+        "accuracy_matches_frozen_accuracy_r": true,
+        "artifact_ids_match": true,
+        "tce_matches_frozen_tce_r": true,
+        "translation_reachable_matches_frozen_reachable_r": true
+      },
+      "conditions_in_file": [
+        "reason_then_score"
+      ],
+      "counts": {
+        "correct_conditions": 2814,
+        "fs_nonrecoverable": 44,
+        "fs_recoverable": 244,
+        "mvr_05_violations": 89,
+        "mvr_0_violations": 1163,
+        "n_adjacent_steps": 2592,
+        "n_conditions": 2916,
+        "n_nontrivial": 288,
+        "oracle_errors_total_all": 46,
+        "oracle_errors_total_nontrivial": 46,
+        "tce_total": 493,
+        "tr_reachable": 258,
+        "tr_unreachable": 30
+      },
+      "metrics": {
+        "accuracy": 0.9650205761316873,
+        "fsrr": 0.8472222222222222,
+        "oracle_errors": 0.1597222222222222,
+        "tce": 1.521604938271605,
+        "trr": 0.8958333333333334
+      },
+      "model_id": "Qwen/Qwen2.5-14B-Instruct",
+      "source": "artifacts/reason_then_score_ablation/raw_rows.parquet",
+      "status": "PASS"
+    }
+  },
+  "historical_counts": {
+    "14b": {
+      "correct_conditions": 2239,
+      "fs_nonrecoverable": 152,
+      "fs_recoverable": 136,
+      "mvr_05_violations": 151,
+      "mvr_0_violations": 798,
+      "n_adjacent_steps": 2592,
+      "n_conditions": 2916,
+      "n_nontrivial": 288,
+      "oracle_errors_total_all": 201,
+      "oracle_errors_total_nontrivial": 201,
+      "tce_total": 1093,
+      "tr_reachable": 138,
+      "tr_unreachable": 150
+    },
+    "32b": {
+      "correct_conditions": 2465,
+      "fs_nonrecoverable": 71,
+      "fs_recoverable": 217,
+      "mvr_05_violations": 20,
+      "mvr_0_violations": 738,
+      "n_adjacent_steps": 2592,
+      "n_conditions": 2916,
+      "n_nontrivial": 288,
+      "oracle_errors_total_all": 102,
+      "oracle_errors_total_nontrivial": 102,
+      "tce_total": 459,
+      "tr_reachable": 225,
+      "tr_unreachable": 63
+    },
+    "7b": {
+      "correct_conditions": 1887,
+      "fs_nonrecoverable": 119,
+      "fs_recoverable": 169,
+      "mvr_05_violations": 153,
+      "mvr_0_violations": 669,
+      "n_adjacent_steps": 2592,
+      "n_conditions": 2916,
+      "n_nontrivial": 288,
+      "oracle_errors_total_all": 155,
+      "oracle_errors_total_nontrivial": 155,
+      "tce_total": 1323,
+      "tr_reachable": 182,
+      "tr_unreachable": 106
+    }
+  },
+  "historical_intervals": {
+    "14b": {
+      "accuracy": {
+        "ci_high": 0.7866941015089163,
+        "ci_low": 0.7482767489711933,
+        "point": 0.7678326474622771
+      },
+      "fsrr": {
+        "ci_high": 0.5223367697594502,
+        "ci_low": 0.4239084377302874,
+        "point": 0.4722222222222222
+      },
+      "mvr_0": {
+        "ci_high": 0.32600308641975306,
+        "ci_low": 0.29012345679012347,
+        "point": 0.30787037037037035
+      },
+      "mvr_05": {
+        "ci_high": 0.06674382716049383,
+        "ci_low": 0.050540123456790126,
+        "point": 0.058256172839506175
+      },
+      "oracle_errors": {
+        "ci_high": 0.7781572970244677,
+        "ci_low": 0.6190476190476191,
+        "point": 0.6979166666666666
+      },
+      "tce": {
+        "ci_high": 3.626543209876543,
+        "ci_low": 3.123456790123457,
+        "point": 3.373456790123457
+      },
+      "trr": {
+        "ci_high": 0.5286243793870912,
+        "ci_low": 0.43109388327037895,
+        "point": 0.4791666666666667
+      }
+    },
+    "32b": {
+      "accuracy": {
+        "ci_high": 0.8624828532235939,
+        "ci_low": 0.8281893004115227,
+        "point": 0.8453360768175582
+      },
+      "fsrr": {
+        "ci_high": 0.7979103026108538,
+        "ci_low": 0.7058774345858745,
+        "point": 0.7534722222222222
+      },
+      "mvr_0": {
+        "ci_high": 0.3028549382716049,
+        "ci_low": 0.26773726851851853,
+        "point": 0.2847222222222222
+      },
+      "mvr_05": {
+        "ci_high": 0.011959876543209876,
+        "ci_low": 0.0038580246913580245,
+        "point": 0.007716049382716049
+      },
+      "oracle_errors": {
+        "ci_high": 0.42663178798294715,
+        "ci_low": 0.2842465753424658,
+        "point": 0.3541666666666667
+      },
+      "tce": {
+        "ci_high": 1.5741512345679003,
+        "ci_low": 1.259182098765432,
+        "point": 1.4166666666666667
+      },
+      "trr": {
+        "ci_high": 0.8245659251220835,
+        "ci_low": 0.734896021264824,
+        "point": 0.78125
+      }
+    },
+    "7b": {
+      "accuracy": {
+        "ci_high": 0.6704389574759946,
+        "ci_low": 0.6237911522633743,
+        "point": 0.647119341563786
+      },
+      "fsrr": {
+        "ci_high": 0.6423611111111112,
+        "ci_low": 0.532871972318339,
+        "point": 0.5868055555555556
+      },
+      "mvr_0": {
+        "ci_high": 0.2762345679012346,
+        "ci_low": 0.24074074074074073,
+        "point": 0.25810185185185186
+      },
+      "mvr_05": {
+        "ci_high": 0.06790123456790123,
+        "ci_low": 0.05092592592592592,
+        "point": 0.059027777777777776
+      },
+      "oracle_errors": {
+        "ci_high": 0.6241379310344828,
+        "ci_low": 0.4564459930313589,
+        "point": 0.5381944444444444
+      },
+      "tce": {
+        "ci_high": 4.361111111111111,
+        "ci_low": 3.8117283950617282,
+        "point": 4.083333333333333
+      },
+      "trr": {
+        "ci_high": 0.6843971631205674,
+        "ci_low": 0.5780141843971631,
+        "point": 0.6319444444444444
+      }
+    }
+  },
+  "historical_raw_scores": {
+    "14b": {
+      "expected_sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6",
+      "matches": true,
+      "path": "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet",
+      "revision": [
+        "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8"
+      ],
+      "revision_matches": true,
+      "sha256": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6"
+    },
+    "32b": {
+      "expected_sha256": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613",
+      "matches": true,
+      "path": "artifacts/qwen_scale_ablation/results_32b.parquet",
+      "revision": [
+        "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd"
+      ],
+      "revision_matches": true,
+      "sha256": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613"
+    },
+    "7b": {
+      "expected_sha256": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5",
+      "matches": true,
+      "path": "artifacts/qwen_scale_ablation/results_7b.parquet",
+      "revision": [
+        "a09a35458c702b33eeacc393d103063234e8bc28"
+      ],
+      "revision_matches": true,
+      "sha256": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5"
+    }
+  },
+  "manuscript_note": "No manuscript source exists in this repository. The manuscript-facing record is tables/qwen_scale_ablation.tex and docs/QWEN_SCALE_ABLATION_RESULTS.md; every cell of the table was regenerated from saved margins and compared.",
+  "manuscript_table_agreement": {
+    "checks": {
+      "14b_accuracy": true,
+      "14b_fsrr": true,
+      "14b_mvr_0": true,
+      "14b_mvr_05": true,
+      "14b_oracle_errors": true,
+      "14b_tce": true,
+      "14b_trr": true,
+      "32b_accuracy": true,
+      "32b_fsrr": true,
+      "32b_mvr_0": true,
+      "32b_mvr_05": true,
+      "32b_oracle_errors": true,
+      "32b_tce": true,
+      "32b_trr": true,
+      "7b_accuracy": true,
+      "7b_fsrr": true,
+      "7b_mvr_0": true,
+      "7b_mvr_05": true,
+      "7b_oracle_errors": true,
+      "7b_tce": true,
+      "7b_trr": true
+    },
+    "path": "tables/qwen_scale_ablation.tex",
+    "status": "PASS"
+  },
+  "panel": {
+    "checks": {
+      "96_nontrivial_per_family": true,
+      "dataset_content_matches_manifest": true,
+      "dataset_file_matches_manifest": true,
+      "every_artifact_has_exactly_9_thresholds": true,
+      "j_star_matches_truth_labels": true,
+      "n_artifacts_is_324": true,
+      "n_nontrivial_is_288": true,
+      "n_rows_is_2916": true,
+      "nine_latent_levels": true,
+      "prompt_ids_unique": true,
+      "prompt_manifest_matches_manifest": true,
+      "prompt_template_matches_manifest": true,
+      "seed_is_45": true,
+      "three_families": true,
+      "truth_is_a_single_step": true,
+      "twelve_per_cell": true
+    },
+    "hashes": {
+      "dataset_content_sha256": "9700960d6f3aa130fa259500aeadbdfa9f511bcc943dd5fdf3401330ee8009d6",
+      "dataset_file_sha256": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+      "prompt_manifest_file_sha256": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+      "prompt_set_sha256": "8a2536bec15e6c7556d4cf929f0485d290c218c3095ac2a2d197be7056e04e2e",
+      "prompt_template_sha256": "e5f3c5ba3dfd1ccaca0655307d8ad254598a17184c7ae40dfde63c1f660cae14"
+    },
+    "n_artifacts": 324,
+    "n_nontrivial": 288,
+    "n_rows": 2916,
+    "nontrivial_by_family": {
+      "coverage": 96,
+      "max_violation": 96,
+      "numeric_tolerance": 96
+    },
+    "status": "PASS"
+  },
+  "reference_14b": {
+    "checks": {
+      "accuracy_count_matches": true,
+      "frozen_day3_artifact_ids_match": true,
+      "frozen_day3_j_hat_raw_matches": true,
+      "frozen_day3_otce_matches": true,
+      "frozen_day3_reachable_count_matches": true,
+      "frozen_day3_tce_raw_matches": true,
+      "frozen_day3_translation_reachable_matches": true,
+      "fsr_iff_zero_oracle_errors_on_nontrivial": true,
+      "fsrr_count_matches": true,
+      "fsrr_is_136_over_288": true,
+      "full_sequence_recovery_implies_reachability": true,
+      "mvr_05_count_matches": true,
+      "mvr_0_count_matches": true,
+      "n_artifacts_is_324": true,
+      "n_nontrivial_is_288": true,
+      "oracle_errors_all_count_matches": true,
+      "oracle_errors_count_matches": true,
+      "tce_count_matches": true,
+      "trr_count_matches": true
+    },
+    "counts": {
+      "accuracy": [
+        2239,
+        2916
+      ],
+      "fsrr": [
+        136,
+        288
+      ],
+      "mvr_0": [
+        798,
+        2592
+      ],
+      "mvr_05": [
+        151,
+        2592
+      ],
+      "oracle_errors": [
+        201,
+        288
+      ],
+      "oracle_errors_all": [
+        201,
+        324
+      ],
+      "tce": [
+        1093,
+        324
+      ],
+      "trr": [
+        138,
+        288
+      ]
+    },
+    "expected_counts": {
+      "accuracy": [
+        2239,
+        2916
+      ],
+      "fsrr": [
+        136,
+        288
+      ],
+      "mvr_0": [
+        798,
+        2592
+      ],
+      "mvr_05": [
+        151,
+        2592
+      ],
+      "oracle_errors": [
+        201,
+        288
+      ],
+      "oracle_errors_all": [
+        201,
+        324
+      ],
+      "tce": [
+        1093,
+        324
+      ],
+      "trr": [
+        138,
+        288
+      ]
+    },
+    "status": "PASS"
+  },
+  "rendered_prompts_7b_32b_identical_to_14b": {
+    "32b": true,
+    "7b": true
+  },
+  "reused_code": {
+    "files": {
+      "scripts/run_day3_inference.py": "f5576be477db475fae7328b8bccbb0243f0588d57f78f95912072d2c7475bf79",
+      "scripts/verify_qwen_scale_integrity.py": "fddd432090b6441fdbf24f3da8373467e083f69573415ec1c608920faf9af791",
+      "src/formalcrrc/config.py": "4558ccfdcdd55e2ffd7cd30dbd0b06d07fbbcf659dd1bbf5d8dbef7e209efa52",
+      "src/formalcrrc/dataset.py": "8a6cb27c91c8d05ab3c9ca29ec7808ed067b0c7d215044c892bb3e059c240d2d",
+      "src/formalcrrc/day2.py": "5b61a03e18610a3cd646fad4028f89e0c3b95056297c33caf1c89782d087de32",
+      "src/formalcrrc/day2_bootstrap.py": "fd3062c196add2e7af00a227294d95de92c0642ce893f75a26961fa7dfb58993",
+      "src/formalcrrc/day3.py": "213fcd331a67d73b8ec5cdcd30dafa778da9b7d22107c8cd756b8a6ada713cc5",
+      "src/formalcrrc/day3_config.py": "1c9c2cb1aa4462ee29fcc0215078f99acc2de518d74994efe3169620494cbb5c",
+      "src/formalcrrc/metrics.py": "7f9e7909272c7bcbe6f0971d140027088ac8cc7a98a582563c08b8fce570ed39",
+      "src/formalcrrc/predicates.py": "5c119021ffa69d2dc875bb931a249e5f12811fda791227bc0716cb075fc56b68",
+      "src/formalcrrc/prompts.py": "a5350ba6687fecb2d7526677bb31ad12373df58064e1096d1a15603a03308dd4",
+      "src/formalcrrc/provenance.py": "34e1c06f91514642b0bcc1beb946997ad275d2b69030f80d83b6e7df9920bd55",
+      "src/formalcrrc/qwen_scale.py": "0294434fdafad873f72b3e97b240ea575eeefb90964dfa52efc796cdf1496e06",
+      "src/formalcrrc/qwen_scale_config.py": "d267b298b84584947fe587675999f2e54948dce8cf7e880ec01b3deb7d195750",
+      "src/formalcrrc/rts_ablation.py": "aab7694a8564fd5fb8645f3e65552bb07f8f35fe731b0baa4821788b482df2d6",
+      "src/formalcrrc/rts_ablation_bootstrap.py": "ec4fcb12e3414c6c2eeee189bb634b5b0e2f18e3aab61d45c256c0e2f5902a53",
+      "src/formalcrrc/rts_ablation_config.py": "df020c365e4e73d1b3d48868d19967f70b60a9f9c987d903aad6537add2e21f8",
+      "src/formalcrrc/scoring.py": "e9dea77babcb60820ad679226d2d826265fe0d844948163296c71be56510c8d4"
+    },
+    "tree_sha256": "407fb853961f4234706042ffb156a732a991f788edabe103b25dd0b8781a40b5"
+  },
+  "reused_files": {
+    "files": {
+      "artifacts/day3/metrics_by_artifact.parquet": "2879a3cdd2374f7d2ef654b41a7dc38836746e71be704cbe4a0c759e4f7f034a",
+      "artifacts/day3/prompt_manifest.parquet": "b348872573347fdd14ab2af7c080294052798a16977cf41c0ea8eb6243e35850",
+      "artifacts/day3/raw_scores/qwen2_5_14b_instruct.parquet": "10420978b17f61d2d6717d4ba1f2f7ab16ee4a445996bea3c2bfb7fc1630dbb6",
+      "artifacts/day3/raw_scores/qwen2_5_14b_instruct_run.json": "1b2f3fd201d6c491ae88ba2ce5973144416effdd859383961a2ff15d99e7c21b",
+      "artifacts/day3/test_dataset.parquet": "2160b662fa527498c6bd245e173f0ead9030a7d69633869233b76e5184647a34",
+      "artifacts/day3/test_manifest.json": "ec5a1408c6acba75daf9e8c84680c099262aa68f106dd2803437e54482837c0b",
+      "artifacts/qwen_scale_ablation/artifact_level_metrics.csv": "c2feaade215d9efbaa61fb6a1207b0fdd2a6b69eeae9f4e7bf321c66bc209a8b",
+      "artifacts/qwen_scale_ablation/model_revisions.json": "91478b5caa2145c2fc586bf8fbd9ceb85a1cd26929e7ac38d34fa1568112e8b6",
+      "artifacts/qwen_scale_ablation/preflight.json": "549e402667650fd36eaad15e36f6c24f578290b104e9083e6f15eb852aacbb0d",
+      "artifacts/qwen_scale_ablation/preregistration.json": "e943462cf99b992cc742ce0a1572a9011593ebcbe8f9440020de7350f5130209",
+      "artifacts/qwen_scale_ablation/results_32b.parquet": "51587c7a1ad8050bffb9edb248d56234be1c44b909b1896aa63c9a812ca09613",
+      "artifacts/qwen_scale_ablation/results_32b_run.json": "73602e5a4ae2170a92e7d3b78b04dc5991af341682f16f8a9521f1e0e9edf7c4",
+      "artifacts/qwen_scale_ablation/results_7b.parquet": "23b637816fb7ea8bcc7c3eab35d4c8a4b67997f7ebcd88f3b3517498edf166b5",
+      "artifacts/qwen_scale_ablation/results_7b_run.json": "54541063681a46c21efdec73a98d7722621b23d9bc31f124186e2ce67ed5fe45",
+      "artifacts/qwen_scale_ablation/summary.json": "ff6e3d92ead26b69969a16decc71ea7945c9792c4d20231becc2d51276bad651",
+      "artifacts/reason_then_score_ablation/metrics_by_artifact.parquet": "05350a618eb60480f8309833d332f26d30d32d16c4cb861d07bb153ebdb0cbee",
+      "artifacts/reason_then_score_ablation/raw_rows.parquet": "bcf590c30d1478edf7ac632d099f39b655d31804b51432dad1b14e916ec7c421",
+      "artifacts/reasoning_anchor/metrics_by_artifact.parquet": "0baa5e201879ee4943330ca13af20d7d61eecffac0e15f6a0269f1925ec65ed8",
+      "artifacts/reasoning_anchor/raw_rows.parquet": "27c29f219731b10fb71fc8d7af4d97e1bf621f0747f3eca8da1aacbb2ede945d",
+      "tables/qwen_scale_ablation.tex": "a59ba01aa65058660c11f90b8e168efffe33bb68ff46e029b0af65389d3564e8"
+    },
+    "tree_sha256": "591d1d68e897ef9ef8afc5bb106713f68f4b0c3892e8e5cd87855c7972e8b84e"
+  },
+  "runs_any_model": false,
+  "scale_reproduction": {
+    "checks": {
+      "14b_artifact_table_matches_frozen_csv": true,
+      "14b_counts_match_frozen_summary": true,
+      "14b_metrics_match_frozen_summary": true,
+      "14b_reference_reproduces_frozen_day3": true,
+      "32b_accuracy_equals_0.845": true,
+      "32b_artifact_table_matches_frozen_csv": true,
+      "32b_counts_match_frozen_summary": true,
+      "32b_fsrr_equals_0.753": true,
+      "32b_metrics_match_frozen_summary": true,
+      "32b_minus_14b_trr_interval_reproduces_exactly": true,
+      "32b_mvr_05_equals_0.008": true,
+      "32b_mvr_0_equals_0.285": true,
+      "32b_oracle_errors_equals_0.354": true,
+      "32b_tce_equals_1.417": true,
+      "32b_trr_equals_0.781": true,
+      "32b_unreachable_is_63_of_288": true,
+      "7b_artifact_table_matches_frozen_csv": true,
+      "7b_counts_match_frozen_summary": true,
+      "7b_metrics_match_frozen_summary": true,
+      "historical_bootstrap_intervals_reproduce_exactly": true
+    },
+    "frozen_artifact_table": "artifacts/qwen_scale_ablation/artifact_level_metrics.csv",
+    "frozen_summary": "artifacts/qwen_scale_ablation/summary.json",
+    "recomputed": {
+      "14b": {
+        "counts": {
+          "accuracy": [
+            2239,
+            2916
+          ],
+          "fsrr": [
+            136,
+            288
+          ],
+          "mvr_0": [
+            798,
+            2592
+          ],
+          "mvr_05": [
+            151,
+            2592
+          ],
+          "oracle_errors": [
+            201,
+            288
+          ],
+          "oracle_errors_all": [
+            201,
+            324
+          ],
+          "tce": [
+            1093,
+            324
+          ],
+          "trr": [
+            138,
+            288
+          ]
+        },
+        "metrics": {
+          "accuracy": 0.7678326474622771,
+          "brier": 0.22683374650488405,
+          "exact_boundary_rate": 0.18518518518518517,
+          "fsrr": 0.4722222222222222,
+          "mvr_0": 0.30787037037037035,
+          "mvr_05": 0.058256172839506175,
+          "oracle_errors": 0.6979166666666666,
+          "oracle_errors_all": 0.6203703703703703,
+          "otce": 0.8858024691358025,
+          "reachable_count": 4.962962962962963,
+          "tce": 3.373456790123457,
+          "trr": 0.4791666666666667
+        }
+      },
+      "32b": {
+        "counts": {
+          "accuracy": [
+            2465,
+            2916
+          ],
+          "fsrr": [
+            217,
+            288
+          ],
+          "mvr_0": [
+            738,
+            2592
+          ],
+          "mvr_05": [
+            20,
+            2592
+          ],
+          "oracle_errors": [
+            102,
+            288
+          ],
+          "oracle_errors_all": [
+            102,
+            324
+          ],
+          "tce": [
+            459,
+            324
+          ],
+          "trr": [
+            225,
+            288
+          ]
+        },
+        "metrics": {
+          "accuracy": 0.8453360768175582,
+          "brier": 0.15155627821307677,
+          "exact_boundary_rate": 0.44135802469135804,
+          "fsrr": 0.7534722222222222,
+          "mvr_0": 0.2847222222222222,
+          "mvr_05": 0.007716049382716049,
+          "oracle_errors": 0.3541666666666667,
+          "oracle_errors_all": 0.3148148148148148,
+          "otce": 0.22530864197530864,
+          "reachable_count": 6.216049382716049,
+          "tce": 1.4166666666666667,
+          "trr": 0.78125
+        }
+      },
+      "7b": {
+        "counts": {
+          "accuracy": [
+            1887,
+            2916
+          ],
+          "fsrr": [
+            169,
+            288
+          ],
+          "mvr_0": [
+            669,
+            2592
+          ],
+          "mvr_05": [
+            153,
+            2592
+          ],
+          "oracle_errors": [
+            155,
+            288
+          ],
+          "oracle_errors_all": [
+            155,
+            324
+          ],
+          "tce": [
+            1323,
+            324
+          ],
+          "trr": [
+            182,
+            288
+          ]
+        },
+        "metrics": {
+          "accuracy": 0.647119341563786,
+          "brier": 0.34022443741341973,
+          "exact_boundary_rate": 0.07407407407407407,
+          "fsrr": 0.5868055555555556,
+          "mvr_0": 0.25810185185185186,
+          "mvr_05": 0.059027777777777776,
+          "oracle_errors": 0.5381944444444444,
+          "oracle_errors_all": 0.4783950617283951,
+          "otce": 0.5740740740740741,
+          "reachable_count": 5.87962962962963,
+          "tce": 4.083333333333333,
+          "trr": 0.6319444444444444
+        }
+      }
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "study": "FormalCRRC Qwen2.5-72B Same-Family Scale Extension"
+}

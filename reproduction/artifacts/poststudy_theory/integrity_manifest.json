@@ -1,0 +1,39 @@
+{
+  "files": {
+    "audit": {
+      "path": "artifacts/poststudy_theory/step_proposition_audit.json",
+      "present": true,
+      "sha256": "7b1146d482c3f440ee40f3a9a2e484af72fb0f68dd423968db445700087617dd",
+      "size_bytes": 13769
+    },
+    "reachability_by_model": {
+      "path": "artifacts/poststudy_theory/reachability_by_model.csv",
+      "present": true,
+      "sha256": "f70ce17cbc39e2d7043442b9affcbca66807fcc1a002f0c3d8ec42867dd54ef8",
+      "size_bytes": 900
+    }
+  },
+  "generated_utc": "2026-09-09T02:47:02+00:00",
+  "git": {
+    "available": true,
+    "clean": false,
+    "commit": "c6654a9ab313ca4aa02e463889fe94474a72878a",
+    "dirty_paths": [
+      ".gitignore",
+      "LICENSE",
+      "artifacts/poststudy_baselines/baseline_by_partition.csv",
+      "artifacts/poststudy_theory/",
+      "scripts/audit_step_proposition.py",
+      "src/formalcrrc/step_proposition.py",
+      "tests/test_step_proposition.py"
+    ]
+  },
+  "note": "Covers only the additive post-study theory outputs. Prior integrity manifests are untouched and are not restated here.",
+  "source_manifest": {
+    "files": {
+      "scripts/audit_step_proposition.py": "a63256d109fd6c0432a4d842a5e3f6b84c97da4d2e60ef2f204cab15a2d5b339",
+      "src/formalcrrc/step_proposition.py": "d9075f07e41733e8701df04e422880c71195a2b7b64bd8db5449fb535967b2f3"
+    },
+    "tree_sha256": "ef316cf53294ab08aed5cdc48e637229b91cd4338c14723a4eaab22bf2740f36"
+  }
+}

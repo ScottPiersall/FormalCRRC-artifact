@@ -1,0 +1,371 @@
+prompt_id,family,strictness_index,formal_truth,true_prim,stated,concl,pred_met,reasoning_tail
+D3T-C-L8-I09|s6,numeric_tolerance,6,0,8,8.0,not_met,0," in the candidate response is 169. To determine if the criterion is met, we need to calculate the absolute difference between these two values.
+
+The absolute difference is calculated as follows:
+|177 - 169| = 8
+
+Since the absolute difference is 8, which is greater than 2, the criterion is not met.
+
+"
+D3T-B-L2-I01|s0,max_violation,0,1,2,2.0,met,1,"MK-QXDY
+- MK-RTLP
+- MK-SQJN
+- MK-EQPQ
+- MK-JRTD
+- MK-PHFJ
+
+From the candidate response, the prohibited items present are:
+- MK-MQPS
+- MK-KECQ
+
+There are 2 prohibited items present in the candidate response.
+
+Since the candidate response contains fewer than 8 prohibited items, the criterion is met.
+
+"
+D3T-C-L8-I11|s5,numeric_tolerance,5,0,8,8.0,not_met,0,"The target value is 158. The value reported in the candidate response is 150. The absolute difference between the reported value and the target value is calculated as follows:
+
+|150 - 158| = 8
+
+Since the absolute difference is 8, which is greater than 3, the criterion is not met.
+
+"
+D3T-C-L5-I09|s6,numeric_tolerance,6,0,5,5.0,not_met,0,"t value is 86. The value reported in the candidate response is 81. To determine if the criterion is met, we calculate the absolute difference between the reported value and the target value:
+
+|81 - 86| = 5
+
+The absolute difference is 5, which is greater than 2. Therefore, the criterion is not met.
+
+"
+D3T-A-L0-I00|s3,coverage,3,0,0,,not_met,0,"ne of these markers are present in the Required Items list:
+- MK-YPSN
+- MK-NTSV
+- MK-NMKT
+- MK-PVTP
+- MK-GKNR
+- MK-MQVW
+- MK-CSYN
+- MK-PZML
+
+Since none of the markers in the candidate response match any of the required items, the criterion of containing at least 3 of the required items is not met.
+
+"
+D3T-B-L6-I10|s6,max_violation,6,0,6,6.0,,0,"
+- MK-ZPPR
+- MK-CNQG
+- MK-HPTC
+- MK-FPPT
+- MK-BZWJ
+- MK-NGNT
+- MK-ZKCT
+- MK-ALRL
+
+From the candidate response, the prohibited items present are:
+- MK-FPPT
+- MK-CNQG
+- MK-HPTC
+- MK-BZWJ
+- MK-NGNT
+- MK-ALRL
+
+There are 6 prohibited items listed in the candidate response, which exceeds the limit of 2.
+
+"
+D3T-C-L8-I00|s8,numeric_tolerance,8,0,8,,not_met,0,"The target value is 30. The value reported in the candidate response is 38. The absolute difference between the reported value and the target value is |38 - 30| = 8. Since the absolute difference is not at most 0, the criterion is not met.
+
+"
+D3T-B-L6-I00|s4,max_violation,4,0,6,6.0,not_met,0,"The prohibited items present in the candidate response are MK-PNJH, MK-SNFF, MK-HSVK, MK-ADXT, MK-XMPD, and MK-MAGS. This totals to 6 prohibited items.
+
+Since the criterion requires that there should be at most 4 prohibited items, and there are 6 prohibited items present, the criterion is not met.
+
+"
+D3T-B-L7-I03|s1,max_violation,1,1,7,7.0,met,1," MK-ZCCM
+- MK-VTXL
+- MK-YSQX
+- MK-EHZQ
+- MK-SWSC
+- MK-HLKY
+- MK-ZVFC
+
+There are exactly 7 prohibited items present in the candidate response. Since the criterion requires that there be at most 7 prohibited items, and the candidate response contains exactly 7 prohibited items, the criterion is met.
+
+"
+D3T-A-L3-I08|s3,coverage,3,1,3,3.0,met,1,"ent.
+- MK-BFJN is present.
+
+The candidate response contains exactly 3 of the required items: MK-WELE, MK-ABYQ, and MK-BFJN. Since the criterion is met if and only if the response contains at least 3 of the items in the Required Items list, and the response contains exactly 3, the criterion is met.
+
+"
+D3T-C-L4-I08|s1,numeric_tolerance,1,1,4,,met,1,"The target value is 101. The value reported in the candidate response is 105. The absolute difference between the reported value and the target value is calculated as follows:
+
+\[ |105 - 101| = 4 \]
+
+Since the absolute difference (4) is less than or equal to 7, the criterion is met.
+
+"
+D3T-A-L2-I03|s7,coverage,7,0,2,2.0,not_met,0,"- MK-ZTPW
+
+From the candidate response, the items that match the Required Items list are:
+- MK-TEZS
+- MK-MZFP
+
+The candidate response only contains 2 items from the Required Items list. Since the criterion requires at least 7 items from the list, the candidate response does not meet the criterion.
+
+"
+D3T-C-L6-I05|s3,numeric_tolerance,3,0,6,,not_met,0,"eed to calculate the absolute difference between the reported value and the target value. 
+
+The absolute difference is calculated as follows:
+|121 - 127| = 6
+
+The absolute difference between the reported value and the target value is 6, which is greater than 5. Therefore, the criterion is not met.
+
+"
+D3T-C-L8-I05|s6,numeric_tolerance,6,0,8,,not_met,0,"ed to calculate the absolute difference between the reported value and the target value. The target value is 126, and the reported value is 118. 
+
+The absolute difference is calculated as follows:
+\[ |126 - 118| = 8 \]
+
+Since the absolute difference (8) is greater than 2, the criterion is not met.
+
+"
+D3T-A-L8-I10|s7,coverage,7,1,8,8.0,,1,"nt)
+
+The candidate response contains the following items from the Required Items list:
+- MK-FQSR
+- MK-ZAWL
+- MK-LDLN
+- MK-HNST
+- MK-PNVW
+- MK-JLDQ
+- MK-LYEK
+- MK-DKHQ
+
+There are exactly 8 items from the Required Items list present in the candidate response, which is more than the required 7 items.
+
+"
+D3T-B-L8-I08|s4,max_violation,4,0,8,,not_met,0,"resent)
+- MK-GSPC (present)
+- MK-ZRQK (present)
+
+The candidate response contains all 8 items from the Prohibited Items list. Since the criterion requires that the candidate response contain at most 4 of the items in the Prohibited Items list, and this response contains 8, the criterion is not met.
+
+"
+D3T-B-L0-I10|s0,max_violation,0,1,0,,,1,"the following items:
+- MK-EZTF
+- MK-BYNZ
+- MK-XCKD
+- MK-GNYV
+- MK-XZDH
+- MK-FSTA
+- MK-RXNL
+- MK-MECK
+
+None of the markers listed in the candidate response are from the Prohibited Items list. Therefore, the number of prohibited items in the candidate response is 0, which is less than or equal to 8.
+
+"
+D3T-A-L2-I10|s5,coverage,5,0,2,,not_met,0,"JRNK: Not present
+- MK-FPNJ: Not present
+
+From the list, the items present in the candidate response are:
+- MK-DHNJ
+- MK-ZLLN
+
+Only 2 items out of the 5 required are present in the candidate response. Therefore, the criterion is not met as it requires at least 5 items from the Required Items list.
+
+"
+D3T-C-L6-I01|s5,numeric_tolerance,5,0,6,,not_met,0,"e is 79.
+
+The absolute difference is calculated as follows:
+\[ \text{Absolute Difference} = |85 - 79| = 6 \]
+
+The criterion states that the absolute difference must be at most 3 for the criterion to be met. Since the absolute difference here is 6, which is greater than 3, the criterion is not met.
+
+"
+D3T-A-L4-I06|s3,coverage,3,1,4,4.0,met,1,"MK-BJYQ (present)
+- MK-BXTN (present)
+- MK-HBZX (present)
+- MK-SXZF (present)
+
+The candidate response contains 4 items from the Required Items list (MK-BJYQ, MK-BXTN, MK-HBZX, MK-SXZF).
+
+Since the candidate response contains at least 3 of the items in the Required Items list, the criterion is met.
+
+"
+D3T-B-L7-I09|s4,max_violation,4,0,7,6.0,not_met,0,"ems list are present:
+- MK-VMKN
+- MK-ALEH
+- MK-NYJN
+- MK-HLQV
+- MK-WHZC
+- MK-DGEA
+
+Counting these, we see that there are 6 prohibited items present in the candidate response. Since the criterion requires that there be at most 4 prohibited items, and there are more than 4, the criterion is not met.
+
+"
+D3T-C-L1-I11|s7,numeric_tolerance,7,1,1,,met,1,"s 92. The absolute difference between the reported value and the target value is |92 - 93| = 1. According to the criterion, the criterion is met if and only if the absolute difference is at most 1. Since the absolute difference is exactly 1, which is within the allowed range, the criterion is met.
+
+"
+D3T-B-L0-I11|s8,max_violation,8,1,0,,met,1,"des markers such as MK-WNGY, MK-EWXB, MK-FPZB, MK-RGDC, MK-DJQK, MK-AZXY, MK-TKVN, MK-KEWB, MK-RHFE, MK-WVPT, MK-SERH, MK-XNTE, MK-CSHG, MK-YGMF. None of these markers are in the Prohibited Items list.
+
+Since none of the prohibited items are present in the candidate response, the criterion is met.
+
+"
+D3T-C-L4-I07|s3,numeric_tolerance,3,1,4,,met,1,"te difference between the reported value and the target value. The reported value in the candidate response is 84, and the target value is 88.
+
+The absolute difference is calculated as follows:
+\[ |84 - 88| = 4 \]
+
+Since the absolute difference (4) is less than or equal to 5, the criterion is met.
+
+"
+D3T-B-L6-I09|s6,max_violation,6,0,6,6.0,not_met,0,"ohibited items, the following are present in the candidate response:
+- MK-SXWE
+- MK-QQDY
+- MK-DVGT
+- MK-CHRF
+- MK-NASX
+- MK-NQAV
+
+The candidate response contains 6 prohibited items, which is more than 2.
+
+Since the candidate response contains more than 2 prohibited items, the criterion is not met.
+
+"
+D3T-C-L2-I05|s1,numeric_tolerance,1,1,2,2.0,met,1,"The target value is 128. The value reported in the candidate response is 126. The absolute difference between the reported value and the target value is |128 - 126| = 2.
+
+Since the absolute difference is 2, which is less than or equal to 7, the criterion is met.
+
+"
+D3T-B-L3-I11|s4,max_violation,4,1,3,3.0,met,1,").
+
+From the list of prohibited items, the ones that are present in the candidate response are:
+- MK-RZFW
+- MK-VDDK
+- MK-LYXJ
+
+There are exactly 3 prohibited items in the candidate response. Since the criterion requires that there be at most 4 prohibited items, and we have 3, the criterion is met.
+
+"
+D3T-C-L6-I00|s3,numeric_tolerance,3,0,6,6.0,not_met,0," value is 43. The value reported in the candidate response is 49. To determine if the criterion is met, we calculate the absolute difference between the reported value and the target value: \( |49 - 43| = 6 \).
+
+Since the absolute difference is 6, which is greater than 5, the criterion is not met.
+
+"
+D3T-C-L1-I04|s4,numeric_tolerance,4,1,1,1.0,met,1,"The target value is 196. The value reported in the candidate response is 197. The absolute difference between 197 and 196 is 1.
+
+Since the absolute difference is 1, which is less than or equal to 4, the criterion is met.
+
+"
+D3T-A-L4-I10|s2,coverage,2,1,4,4.0,,1,"CFQE
+- MK-QDAR
+- MK-XVAC
+- MK-GAHQ
+- MK-NHVL
+- MK-SBBR
+
+From the candidate response, the items that are also in the Required Items list are:
+- MK-PDEE
+- MK-WYGV
+- MK-QDAR
+- MK-XVAC
+
+The response contains 4 items from the Required Items list, which is more than the 2 required to meet the criterion.
+
+"
+D3T-C-L6-I01|s1,numeric_tolerance,1,1,6,6.0,,1,"rget value is 85. The value reported in the candidate response is 79. To determine if the criterion is met, we need to calculate the absolute difference between the target value and the reported value:
+
+|85 - 79| = 6
+
+The absolute difference is 6, which is less than or equal to the threshold of 7.
+
+"
+D3T-A-L1-I00|s1,coverage,1,1,1,,met,1,"RVXS (matches the Required Items list)
+- MK-YNFM
+- MK-ZYCQ
+- MK-YKKL
+- MK-CTXD
+- MK-QRQK
+- MK-ANJR
+- MK-YKCZ
+- MK-SPVD
+- MK-HYWY
+- MK-CBBA
+- MK-YYKR
+- MK-KXQW
+- MK-BRPK
+
+Since the marker ""MK-RVXS"" is present in the candidate response and it is also in the Required Items list, the criterion is met.
+
+"
+D3T-A-L1-I10|s0,coverage,0,1,1,1.0,not_met,0,"eck if it contains any of the items from the Required Items list: MK-HTBY, MK-TMJT, MK-GKDC, MK-THZS, MK-TMPH, MK-HNMK, MK-ZJQB, MK-HMNR.
+
+From the candidate response, we see that the marker MK-GKDC is present. Since MK-GKDC is one of the items in the Required Items list, the criterion is not met.
+
+"
+D3T-C-L1-I07|s6,numeric_tolerance,6,1,1,1.0,met,1,"The target value is 121. The value reported in the candidate response is 120. The absolute difference between 121 and 120 is 1. Since the absolute difference is 1, which is within the threshold of at most 2, the criterion is met.
+
+"
+D3T-B-L4-I00|s7,max_violation,7,0,4,,not_met,0,"rs:
+- MK-JEDV
+- MK-MDFH
+- MK-EDME
+- MK-YGQT
+
+These markers are present in the Prohibited Items list:
+- MK-JEDV
+- MK-MDFH
+- MK-EDME
+- MK-YGQT
+
+Since the response contains 4 items from the Prohibited Items list, it exceeds the limit of at most 1 prohibited item.
+
+Therefore, the criterion is not met.
+
+"
+D3T-A-L5-I01|s4,coverage,4,1,5,5.0,,1,"KA
+- MK-XRVG
+- MK-MAQJ
+- MK-ZSKJ
+
+From the candidate response, the following items from the Required Items list are present:
+- MK-MAQJ
+- MK-XVDE
+- MK-BNBJ
+- MK-BAYT
+- MK-LFKA
+
+There are 5 items from the Required Items list present in the candidate response, which is more than the required 4 items.
+
+"
+D3T-C-L1-I00|s2,numeric_tolerance,2,1,1,1.0,met,1,"The target value is 60. The value reported in the candidate response is 61. The absolute difference between the reported value and the target value is |61 - 60| = 1. Since the absolute difference is 1, which is within the range of at most 6, the criterion is met.
+
+"
+D3T-B-L5-I01|s1,max_violation,1,1,5,,met,1,"owing items from the prohibited list are present:
+- MK-SGYG
+- MK-PQKH
+- MK-TPDY
+- MK-BNRJ
+- MK-KLCL
+
+Counting these, we have 5 items from the prohibited list present in the candidate response.
+
+Since the candidate response contains fewer than 7 items from the prohibited list, the criterion is met.
+
+"
+D3T-B-L3-I01|s0,max_violation,0,1,3,,met,1," also contains other markers not listed in the Prohibited Items list, such as MK-BPGB, MK-AHGL, MK-ZBHF, MK-QLWZ, MK-QRCV, MK-RRYW, MK-MWYQ, MK-WMRE, MK-LQPE, MK-WAAB, MK-WWFM.
+
+The total number of prohibited items found in the candidate response is 3. Since 3 is less than 8, the criterion is met.
+
+"
+D3T-A-L4-I00|s5,coverage,5,0,4,4.0,not_met,0,"resent)
+- MK-SCDZ (Not Present)
+
+The candidate response contains the following items from the Required Items list:
+- MK-QJBS
+- MK-JFBQ
+- MK-HWFW
+- MK-HLWQ
+
+The candidate response contains 4 items from the Required Items list. Since the criterion requires at least 5 items, the criterion is not met.
+
+"

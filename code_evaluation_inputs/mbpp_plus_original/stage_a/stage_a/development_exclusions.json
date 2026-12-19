@@ -1,0 +1,13 @@
+{
+  "task_ids": [
+    "Mbpp/410",
+    "Mbpp/4",
+    "Mbpp/763",
+    "Mbpp/222",
+    "Mbpp/568",
+    "Mbpp/425"
+  ],
+  "use": "Permanently excluded development generation and judge smoke, completed jobs 813840/813849/814629",
+  "old_history_exclusions_path": "../acl_main_extension_planning_v1/task_screening_v2/historical_task_exclusions.csv",
+  "formal_overlap": []
+}
