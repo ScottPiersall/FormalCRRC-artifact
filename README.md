@@ -27,6 +27,18 @@ python reproduction/reproduce_all.py --work ../formalcrrc_check --python312 .ven
 
 **Expected result** (with `--python312`): every step PASS except one that is BLOCKED by design, the raw-record re-validation of the second-generator study, whose records embed benchmark tests (without `--python312`, the HumanEval+ step is also BLOCKED). All 1,549 checked paper numbers MATCH the final paper; three table cells corrected between the pre-publication draft and the final paper are listed in [docs/VALIDATION_SUMMARY.md](docs/VALIDATION_SUMMARY.md). The run also verifies the frozen file inventories, runs the frozen test suite, regenerates Figures 2–6 and checks every relative link.
 
+## Panel names: S1–S3 in the paper, `day1`–`day3` in the files
+
+The paper calls its three synthetic panels S1, S2 and S3. The files use the names the panels had when the studies were run:
+
+| Paper | Folder in this repository | Contents |
+|---|---|---|
+| S1 | `reproduction/artifacts/day1/` | First synthetic partition (seed 42) |
+| S2 | `reproduction/artifacts/day2/` | Calibration (CAL, seed 43) and held-out test (TEST, seed 44) partitions |
+| S3 | `reproduction/artifacts/day3/` | Third synthetic partition (seed 45); reused by the label swap, Qwen3 anchor, RTS, scale and later extensions |
+
+The same names appear in script, test and record file names (for example `scripts/analyze_day3.py`, `RESULTS_DAY2.md`) and inside the saved records. They are kept unchanged because the frozen preregistrations, integrity manifests and test fixtures bind these exact paths and bytes by SHA-256; renaming them would break those checks. Release documentation uses S1–S3 throughout.
+
 ## What is where
 
 | Path | Contents |

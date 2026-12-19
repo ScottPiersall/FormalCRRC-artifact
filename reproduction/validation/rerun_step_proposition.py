@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import audit_step_proposition as A  # noqa: E402
 from formalcrrc import step_proposition as sp  # noqa: E402
 
+# The key "day3_conventions" (panel S3) is the frozen record's own key name and must match it exactly.
 saved = json.loads((ROOT / "artifacts/poststudy_theory/step_proposition_audit.json").read_text(encoding="utf-8"))
 regen = {"canonicalization": sp.verify_canonicalization(), "day3_conventions": A.convention_checks(),
          "empirical": A.empirical_counts(), "synthetic": A.synthetic_cases()}

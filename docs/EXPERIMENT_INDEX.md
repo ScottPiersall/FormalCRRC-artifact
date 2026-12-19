@@ -12,7 +12,13 @@ The evidence falls into three classes. Do not read them as interchangeable.
 | Original candidate programs, bindings and configurations | `code_evaluation_inputs/` |
 | Paths cited in the paper's appendices | `protocols/`, `posthoc/diagnostics/` (identical copies of the files in `code_evaluation/`) |
 
-`day1`, `day2` and `day3` are the original folder names of S1, S2 and S3. They are kept because the frozen records and scripts refer to them.
+Panel folder names (the frozen records, scripts and tests bind these exact paths, so they are not renamed):
+
+| Paper | Folder in this repository | Contents |
+|---|---|---|
+| S1 | `reproduction/artifacts/day1/` | First synthetic partition (seed 42) |
+| S2 | `reproduction/artifacts/day2/` | Calibration (CAL, seed 43) and held-out test (TEST, seed 44) partitions |
+| S3 | `reproduction/artifacts/day3/` | Third synthetic partition (seed 45); reused by the label swap, Qwen3 anchor, RTS, scale and later extensions |
 
 ## 2. Prospectively specified extensions (protocol frozen before the inference run; baseline outcomes known)
 

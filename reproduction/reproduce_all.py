@@ -33,6 +33,12 @@ ap.add_argument("--skip-code-evaluation", action="store_true")
 ap.add_argument("--skip-tests", action="store_true")
 ap.add_argument("--python312", help="Python 3.12 interpreter with code_evaluation/requirements-analysis.txt installed")
 args = ap.parse_args()
+if args.python312:
+    # Steps run with cwd inside the work copy, so a relative interpreter path must be made absolute here.
+    # abspath (not resolve) keeps a virtual environment's own launcher path.
+    args.python312 = os.path.abspath(args.python312)
+    if not (os.path.isfile(args.python312) or os.path.isfile(args.python312 + ".exe")):
+        raise SystemExit(f"--python312: interpreter not found: {args.python312}")
 WORK = Path(args.work).resolve()
 if WORK.exists():
     raise SystemExit(f"{WORK} already exists; choose a new directory")

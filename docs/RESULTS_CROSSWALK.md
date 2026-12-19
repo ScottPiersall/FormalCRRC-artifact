@@ -1,6 +1,6 @@
 # Results crosswalk
 
-Where each table and figure of the paper comes from, and how many of its numbers `reproduction/reproduce_all.py` checks against recomputed values. Paths are relative to the repository root; scripts are relative to `reproduction/` unless shown otherwise.
+Where each table and figure of the paper comes from, and how many of its numbers `reproduction/reproduce_all.py` checks against recomputed values. Paths are relative to the repository root; scripts are relative to `reproduction/` unless shown otherwise. Folders and scripts named `day1`, `day2` and `day3` hold panels S1, S2 and S3 (see the README's panel-name table).
 
 | Item | Content | Data | Script | Numbers checked | Mismatches |
 |---|---|---|---|---:|---:|

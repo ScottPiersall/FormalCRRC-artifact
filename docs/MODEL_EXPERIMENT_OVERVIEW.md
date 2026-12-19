@@ -2,7 +2,7 @@
 
 Evidence classes: **O** = original experiment; **P** = prospectively specified extension, frozen before its inference run (not blinded, reused panels); **H** = post hoc analysis of saved data.
 
-Synthetic panels: each has 324 artifacts x 9 thresholds = 2,916 conditions; 288 artifacts have a nontrivial boundary. S2 uses separate CAL and TEST panels. `R/` = `reproduction/`, `CE/` = `code_evaluation/`.
+Synthetic panels: each has 324 artifacts x 9 thresholds = 2,916 conditions; 288 artifacts have a nontrivial boundary. S2 uses separate CAL and TEST panels. Panel folders keep their original names: `day1` = S1, `day2` = S2, `day3` = S3. `R/` = `reproduction/`, `CE/` = `code_evaluation/`.
 
 | Class | Experiment | Model (role) | Revision | Data and sample size | Scoring | Data | Script |
 |---|---|---|---|---|---|---|---|
