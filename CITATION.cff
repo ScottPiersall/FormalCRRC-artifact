@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this artifact, please cite the paper. Release candidate: repository URL and version to be finalised at publication."
+message: "If you use this artifact, please cite the paper."
 title: "FormalCRRC: Locating and Repairing Rubric Decision Boundaries in LLM Judges"
 type: software
 authors:
@@ -11,5 +11,7 @@ authors:
     family-names: Liu
   - given-names: Liqiang
     family-names: Wang
-version: "1.0.0-rc1"
+version: "1.0.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/ScottPiersall/FormalCRRC-artifact"
 license: MIT

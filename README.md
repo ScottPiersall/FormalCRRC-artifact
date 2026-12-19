@@ -74,4 +74,4 @@ Original code: MIT ([LICENSE](LICENSE)). Original synthetic data and saved resul
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+If you use this artifact, please cite the paper. Software citation metadata for release `v1.0.0` of <https://github.com/ScottPiersall/FormalCRRC-artifact> is in [CITATION.cff](CITATION.cff).
